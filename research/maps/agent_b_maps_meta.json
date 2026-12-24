@@ -1,0 +1,80 @@
+{
+  "agent": "agent-b-geodata",
+  "task": "task-2",
+  "access_date": "2026-12-24",
+  "generated_at": "2026-12-24T21:38:16+08:00",
+  "origin": {
+    "lon": 120.15196745,
+    "lat": 30.3209689
+  },
+  "crs": "local tangent plane equirectangular approx per data/schema.md; +X east, +Y north, m",
+  "maps": [
+    {
+      "file": "research/maps/01_osm_campus_buildings.png",
+      "format": "PNG",
+      "size_px": [
+        3960,
+        4290
+      ],
+      "bytes": 1024892,
+      "sha256": "51595c9fcf1ab9ab6504e9367cfe0eb5be554191c2cd2dea5bd834bc484c1a44",
+      "content": "OSM 南/北校区边界、48 栋建筑轮廓与稳定 ID（北 HZ-N-01..15；南 HZ-S-01..33），含校内道路、leisure=pitch、图例、比例尺、指北针、面积统计。",
+      "generated_by": "data/raw/build_maps.py 01"
+    },
+    {
+      "file": "research/maps/02_satellite_overlay.jpg",
+      "format": "JPEG",
+      "size_px": [
+        3400,
+        3900
+      ],
+      "bytes": 4098403,
+      "sha256": "3118ea0aa048f725d69eba3095f08c512f96728ff400e4220ebd372c98fc98f4",
+      "basemap": "Esri World Imagery z19",
+      "access_date": "2026-12-24",
+      "attribution": "Source: Esri, Vantor, Earthstar Geographics, and the GIS User Community",
+      "tile_range": {
+        "x": [
+          437122,
+          437133
+        ],
+        "y": [
+          215761,
+          215773
+        ],
+        "count": 156,
+        "tiles_ok": 156
+      },
+      "warp": "Web Mercator tiles resampled (bilinear) to local equirectangular grid [-394,394] x [-405,405] m at 4 px/m, then OSM vectors overlaid.",
+      "purpose": "仅作 OSM 边界与建筑轮廓位置/形状核对；未从影像提取或修改任何几何。"
+    }
+  ],
+  "remote_sensing_check": {
+    "method": "将 OSM 边界、建筑轮廓按冻结原点/投影叠加到 Esri World Imagery z19 底图，逐区目视核对套合。",
+    "observations": [
+      "48 个 OSM 建筑轮廓均能对应到影像中的建筑屋顶；南校区 S-01..S-24 北部带状区、S-25..S-33 南部院落区及北校区 N-01..N-15 均无整体性偏移。",
+      "北校区大跨度场馆/连体轮廓 N-05、N-04 及南校区中部连体大型轮廓 S-20、东侧 S-14 等与影像总体形状一致。",
+      "个别建筑轮廓在影像上可见屋顶附属部分/阴影边界，OSM 轮廓略为简化（数米级差异），本基线按原始 OSM 保留，不手改。",
+      "影像显示南校区西南侧大型红色田径场及部分球场位于 OSM way 331503475 边界之外；与 osm_landscape.json 中界外 leisure 一致，说明 OSM 校园边界面积（24.05 ha）略低于 25–29 ha 参考区间可能与外围体育用地未纳入有关，需官方资料核对。"
+    ],
+    "no_geometry_from_imagery": true
+  },
+  "deliverables": {
+    "data/buildings.json": {
+      "bytes": 170130,
+      "sha256": "d904662d6a224d1f7dc938dcb7378c7953027af6a5e53bdd43db82e7333ff4d6"
+    },
+    "data/buildings.csv": {
+      "bytes": 13696,
+      "sha256": "b64c3e752666d2b2a0b4b71927fe5328d21a6060432564c6e71bcb91ea14895d"
+    },
+    "data/campus_geography.json": {
+      "bytes": 648962,
+      "sha256": "f97ffdd7a08ae111b94587855eb96c005e92c1d65a7387e43947d4846a339379"
+    },
+    "data/raw/building_exclusions.json": {
+      "bytes": 120890,
+      "sha256": "cf5ccc28b09ab5528877731b5abd671a86839e026a1f81a89719523ea105e7e5"
+    }
+  }
+}

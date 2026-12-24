@@ -1,0 +1,19 @@
+﻿# Python / build caches
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+
+# Research working previews (final views and QA screenshots are kept)
+research/previews/
+research/render_final.log
+
+# Transient browser test captures (curated copies live in qa/screenshots/)
+web/_test_*.png
+web/_dev/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

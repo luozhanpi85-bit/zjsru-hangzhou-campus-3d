@@ -1,0 +1,882 @@
+{
+  "html": "D:\\创造\\hangzhou_campus\\web\\hz_campus_viewer.html",
+  "started_at": "2026-12-24T14:03:17.145Z",
+  "tests": [
+    {
+      "name": "页面以 file:// 加载就绪",
+      "pass": true,
+      "detail": "load 1529 ms"
+    },
+    {
+      "name": "建筑单体数读取（demo 为 48）",
+      "pass": true,
+      "detail": "48/48"
+    },
+    {
+      "name": "三角面数 > 0 且为几何实测",
+      "pass": true,
+      "detail": 287912
+    },
+    {
+      "name": "初始视角为全校鸟瞰且标记 active",
+      "pass": true,
+      "detail": "全校鸟瞰"
+    },
+    {
+      "name": "预设视角按钮 8 个",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "预设视角包含「全校鸟瞰」",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "预设视角包含「南校门入口」",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "预设视角包含「教学核心院落」",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "预设视角包含「图信中心近景」",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "预设视角包含「北校区体育区」",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "预设视角包含「西区生活区」",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "预设视角包含「中轴人视」",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "预设视角包含「北校区鸟瞰」",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "页面含非测绘声明",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "无杨汛桥相关文字",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "右侧信息面板默认展开（桌面）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "信息面板总览渲染",
+      "pass": true,
+      "detail": "南北两校区 · 三维示意总览"
+    },
+    {
+      "name": "北向标存在且显示角度",
+      "pass": true,
+      "detail": "033°"
+    },
+    {
+      "name": "8 个预设点击均切换视角与标题",
+      "pass": true,
+      "detail": "overview→全校鸟瞰 | gate→南校门入口 | courtyard→教学核心院落 | library→图信中心近景 | sports→北校区体育区 | west→西区生活区 | axis→中轴人视 | north→北校区鸟瞰"
+    },
+    {
+      "name": "图层开关存在且已启用：buildings",
+      "pass": true,
+      "detail": "建筑 · 48 单体"
+    },
+    {
+      "name": "图层开关可关闭/恢复：buildings",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "图层开关存在且已启用：roads",
+      "pass": true,
+      "detail": "道路铺装 · 12 网格"
+    },
+    {
+      "name": "图层开关可关闭/恢复：roads",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "图层开关存在且已启用：terrain",
+      "pass": true,
+      "detail": "地形 · 3 网格"
+    },
+    {
+      "name": "图层开关可关闭/恢复：terrain",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "图层开关存在且已启用：landscape",
+      "pass": true,
+      "detail": "景观 · 973 网格"
+    },
+    {
+      "name": "图层开关可关闭/恢复：landscape",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "图层开关存在且已启用：sports",
+      "pass": true,
+      "detail": "体育设施 · 10 网格"
+    },
+    {
+      "name": "图层开关可关闭/恢复：sports",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "图层开关存在且已启用：signage",
+      "pass": true,
+      "detail": "标识设施 · 21 网格"
+    },
+    {
+      "name": "图层开关可关闭/恢复：signage",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "日光阴影开关存在",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "日光阴影可关闭",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "日光阴影可恢复",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "按名称搜索“图信”命中图信中心",
+      "pass": true,
+      "detail": "[\"图信中心（图书馆）\"]"
+    },
+    {
+      "name": "点击名录条目选中并打开详情",
+      "pass": true,
+      "detail": "HZ-S-20"
+    },
+    {
+      "name": "详情显示名称/编号",
+      "pass": true,
+      "detail": "图信中心（图书馆） · HZ-S-20"
+    },
+    {
+      "name": "详情显示 5 项分项证据等级",
+      "pass": true,
+      "detail": "名称,轮廓,层数,高度,立面 / BBBDB"
+    },
+    {
+      "name": "详情含来源摘要、待核实提示与定位说明",
+      "pass": true,
+      "detail": "证据等级 · 分项评定 | 来源摘要 | 待核实提示 | 定位与说明"
+    },
+    {
+      "name": "详情含层数/估高指标",
+      "pass": true,
+      "detail": "11层 / ≈48.0m"
+    },
+    {
+      "name": "选中建筑高亮 pin 可见",
+      "pass": true,
+      "detail": "\n      图信中心HZ-S-20\n    "
+    },
+    {
+      "name": "Esc 取消选中并恢复总览",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "鼠标点选场景中的建筑可选中",
+      "pass": true,
+      "detail": "click(714,484) → HZ-S-20"
+    },
+    {
+      "name": "点击空白处取消选中",
+      "pass": true,
+      "detail": "[{\"fx\":0.06,\"fy\":0.92,\"sel\":null}]"
+    },
+    {
+      "name": "W 键漫游移动相机",
+      "pass": true,
+      "detail": "18.0 m"
+    },
+    {
+      "name": "Shift+E 上升相机",
+      "pass": true,
+      "detail": "15.6 m"
+    },
+    {
+      "name": "手机宽度(<760) 侧栏默认收起、不遮挡主视图",
+      "pass": true,
+      "detail": "\"hidden right=-13\""
+    },
+    {
+      "name": "手机端主视图占满宽度",
+      "pass": true,
+      "detail": "{\"x\":0,\"y\":56,\"w\":390,\"h\":788}"
+    },
+    {
+      "name": "手机端标题与顶部操作可见",
+      "pass": true,
+      "detail": "杭州拱宸桥校区"
+    },
+    {
+      "name": "手机端显示触控提示隐藏鼠标/键盘提示",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "手机端切换到南校门入口预设",
+      "pass": true,
+      "detail": "{\"preset\":\"gate\",\"viewName\":\"南校门入口\",\"fov\":52}"
+    },
+    {
+      "name": "手机端侧栏可展开且不超宽",
+      "pass": true,
+      "detail": "{\"leftOpen\":true,\"vis\":\"visible\",\"left\":0,\"width\":330,\"backdrop\":\"block\"}"
+    },
+    {
+      "name": "手机端搜索仍可用",
+      "pass": true,
+      "detail": "[\"图信中心（图书馆）\"]"
+    },
+    {
+      "name": "手机端选中建筑后显示底部详情并收起抽屉",
+      "pass": true,
+      "detail": "{\"sel\":\"HZ-S-20\",\"name\":\"图信中心（图书馆）\"}"
+    },
+    {
+      "name": "手机端详情为底部抽屉且不遮满屏",
+      "pass": true,
+      "detail": "top=422 h=422 vh=844"
+    },
+    {
+      "name": "手机端抽屉展开时画布自动让出底部（选中建筑不被遮挡）",
+      "pass": true,
+      "detail": "{\"stageBottom\":422,\"stageH\":366,\"sheetTop\":422,\"canvasAspect\":1.07}"
+    },
+    {
+      "name": "手机端 Esc 取消并收起底部详情",
+      "pass": true,
+      "detail": "{\"sel\":null,\"rightOpen\":false}"
+    },
+    {
+      "name": "平板宽度(1024)：左侧常驻、右侧默认收起、主视图不重叠",
+      "pass": true,
+      "detail": "{\"leftOpen\":true,\"rightOpen\":false,\"leftW\":280,\"stageX\":280,\"stageW\":744,\"infoVis\":\"hidden\"}"
+    },
+    {
+      "name": "平板端选中建筑后右侧浮层在视口内",
+      "pass": true,
+      "detail": "{\"rightOpen\":true,\"vis\":\"visible\",\"left\":676,\"right\":1012,\"top\":70,\"bottom\":756,\"vw\":1024,\"vh\":768}"
+    },
+    {
+      "name": "外部网络请求数为 0",
+      "pass": true,
+      "detail": "file:///D:/%E5%88%9B%E9%80%A0/hangzhou_campus/web/hz_campus_viewer.html"
+    },
+    {
+      "name": "控制台无 error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "无未捕获 JS 异常 / 失败请求",
+      "pass": true,
+      "detail": "[]"
+    }
+  ],
+  "errors": [],
+  "requests": [
+    {
+      "url": "file:///D:/%E5%88%9B%E9%80%A0/hangzhou_campus/web/hz_campus_viewer.html",
+      "method": "GET",
+      "type": "Document",
+      "resourceType": "Document"
+    }
+  ],
+  "console": [],
+  "screenshots": [
+    {
+      "name": "_test_desktop.png",
+      "path": "D:\\创造\\hangzhou_campus\\web\\_test_desktop.png",
+      "bytes": 496108
+    },
+    {
+      "name": "_test_view_overview.png",
+      "path": "D:\\创造\\hangzhou_campus\\web\\_test_view_overview.png",
+      "bytes": 496108
+    },
+    {
+      "name": "_test_view_gate.png",
+      "path": "D:\\创造\\hangzhou_campus\\web\\_test_view_gate.png",
+      "bytes": 379419
+    },
+    {
+      "name": "_test_view_courtyard.png",
+      "path": "D:\\创造\\hangzhou_campus\\web\\_test_view_courtyard.png",
+      "bytes": 465501
+    },
+    {
+      "name": "_test_view_library.png",
+      "path": "D:\\创造\\hangzhou_campus\\web\\_test_view_library.png",
+      "bytes": 411882
+    },
+    {
+      "name": "_test_view_sports.png",
+      "path": "D:\\创造\\hangzhou_campus\\web\\_test_view_sports.png",
+      "bytes": 544269
+    },
+    {
+      "name": "_test_view_west.png",
+      "path": "D:\\创造\\hangzhou_campus\\web\\_test_view_west.png",
+      "bytes": 511645
+    },
+    {
+      "name": "_test_view_axis.png",
+      "path": "D:\\创造\\hangzhou_campus\\web\\_test_view_axis.png",
+      "bytes": 368469
+    },
+    {
+      "name": "_test_view_north.png",
+      "path": "D:\\创造\\hangzhou_campus\\web\\_test_view_north.png",
+      "bytes": 518199
+    },
+    {
+      "name": "_test_desktop_selected.png",
+      "path": "D:\\创造\\hangzhou_campus\\web\\_test_desktop_selected.png",
+      "bytes": 544057
+    },
+    {
+      "name": "_test_mobile.png",
+      "path": "D:\\创造\\hangzhou_campus\\web\\_test_mobile.png",
+      "bytes": 630522
+    },
+    {
+      "name": "_test_mobile_gate.png",
+      "path": "D:\\创造\\hangzhou_campus\\web\\_test_mobile_gate.png",
+      "bytes": 289410
+    },
+    {
+      "name": "_test_mobile_menu.png",
+      "path": "D:\\创造\\hangzhou_campus\\web\\_test_mobile_menu.png",
+      "bytes": 297184
+    },
+    {
+      "name": "_test_mobile_detail.png",
+      "path": "D:\\创造\\hangzhou_campus\\web\\_test_mobile_detail.png",
+      "bytes": 544873
+    },
+    {
+      "name": "_test_tablet.png",
+      "path": "D:\\创造\\hangzhou_campus\\web\\_test_tablet.png",
+      "bytes": 309720
+    }
+  ],
+  "load_ms": 1529,
+  "initial_state": {
+    "ready": true,
+    "selectedId": null,
+    "activePreset": "overview",
+    "viewName": "全校鸟瞰",
+    "viewIndex": "01",
+    "buildings": 48,
+    "buildingsFound": 48,
+    "triangles": 287912,
+    "facilities": 226,
+    "meshObjects": 1970,
+    "materials": 132,
+    "instanced": 0,
+    "layers": {
+      "buildings": {
+        "roots": 1,
+        "triangles": 244288,
+        "visible": true
+      },
+      "roads": {
+        "roots": 1,
+        "triangles": 8070,
+        "visible": true
+      },
+      "terrain": {
+        "roots": 1,
+        "triangles": 66,
+        "visible": true
+      },
+      "landscape": {
+        "roots": 1,
+        "triangles": 31738,
+        "visible": true
+      },
+      "sports": {
+        "roots": 1,
+        "triangles": 2518,
+        "visible": true
+      },
+      "signage": {
+        "roots": 1,
+        "triangles": 1232,
+        "visible": true
+      },
+      "misc": {
+        "roots": 0,
+        "triangles": 0,
+        "visible": false
+      }
+    },
+    "axisFix": "none",
+    "rawBBox": {
+      "x": 1880,
+      "y": 75.64,
+      "z": 1583
+    },
+    "radius": 1229.4318209644648,
+    "groundY": -0.040000000000000036,
+    "shadowInfo": {
+      "enabled": true,
+      "type": 2,
+      "sunCast": true,
+      "mapAllocated": true,
+      "mapSize": [
+        2048,
+        2048
+      ],
+      "camHalf": 546.1613586598965,
+      "near": 1,
+      "far": 8606.022746751254,
+      "lightPos": [
+        826,
+        1868,
+        933
+      ],
+      "targetPos": [
+        1,
+        38,
+        3
+      ]
+    },
+    "camera": {
+      "pos": [
+        -604.6354430379747,
+        602.568101265823,
+        975.5670886075952
+      ],
+      "target": [
+        -5,
+        8,
+        55
+      ],
+      "fov": 36,
+      "aspect": 0.947242206235012
+    },
+    "shadowOn": true,
+    "presets": [
+      {
+        "id": "overview",
+        "label": "全校鸟瞰",
+        "idx": "01",
+        "source": "meta",
+        "key": "meta:overview_hero",
+        "fov": 36
+      },
+      {
+        "id": "gate",
+        "label": "南校门入口",
+        "idx": "02",
+        "source": "meta",
+        "key": "anchor:EN-01",
+        "fov": 52
+      },
+      {
+        "id": "courtyard",
+        "label": "教学核心院落",
+        "idx": "03",
+        "source": "meta",
+        "key": "meta:teaching_axis",
+        "fov": 46
+      },
+      {
+        "id": "library",
+        "label": "图信中心近景",
+        "idx": "04",
+        "source": "meta",
+        "key": "meta:library_front",
+        "fov": 43
+      },
+      {
+        "id": "sports",
+        "label": "北校区体育区",
+        "idx": "05",
+        "source": "meta",
+        "key": "meta:north_arena",
+        "fov": 42
+      },
+      {
+        "id": "west",
+        "label": "西区生活区",
+        "idx": "06",
+        "source": "meta",
+        "key": "meta:west_living",
+        "fov": 46
+      },
+      {
+        "id": "axis",
+        "label": "中轴人视",
+        "idx": "07",
+        "source": "fallback",
+        "key": "fallback",
+        "fov": 42
+      },
+      {
+        "id": "north",
+        "label": "北校区鸟瞰",
+        "idx": "08",
+        "source": "meta",
+        "key": "meta:north_campus_overview",
+        "fov": 44
+      }
+    ],
+    "headings": "033°",
+    "canvas": {
+      "w": 790,
+      "h": 834
+    }
+  },
+  "preset_labels": [
+    "全校鸟瞰",
+    "南校门入口",
+    "教学核心院落",
+    "图信中心近景",
+    "北校区体育区",
+    "西区生活区",
+    "中轴人视",
+    "北校区鸟瞰"
+  ],
+  "preset_cameras": [
+    {
+      "pid": "overview",
+      "viewName": "全校鸟瞰",
+      "camera": [
+        -605,
+        603,
+        976
+      ]
+    },
+    {
+      "pid": "gate",
+      "viewName": "南校门入口",
+      "camera": [
+        -30,
+        7,
+        434
+      ]
+    },
+    {
+      "pid": "courtyard",
+      "viewName": "教学核心院落",
+      "camera": [
+        -37,
+        91,
+        515
+      ]
+    },
+    {
+      "pid": "library",
+      "viewName": "图信中心近景",
+      "camera": [
+        -2,
+        36,
+        342
+      ]
+    },
+    {
+      "pid": "sports",
+      "viewName": "北校区体育区",
+      "camera": [
+        52,
+        83,
+        89
+      ]
+    },
+    {
+      "pid": "west",
+      "viewName": "西区生活区",
+      "camera": [
+        -470,
+        88,
+        284
+      ]
+    },
+    {
+      "pid": "axis",
+      "viewName": "中轴人视",
+      "camera": [
+        104,
+        2,
+        212
+      ]
+    },
+    {
+      "pid": "north",
+      "viewName": "北校区鸟瞰",
+      "camera": [
+        -82,
+        341,
+        357
+      ]
+    }
+  ],
+  "layer_rows": [
+    {
+      "id": "buildings",
+      "disabled": false,
+      "checked": true,
+      "meta": "48 单体",
+      "label": "建筑"
+    },
+    {
+      "id": "roads",
+      "disabled": false,
+      "checked": true,
+      "meta": "12 网格",
+      "label": "道路铺装"
+    },
+    {
+      "id": "terrain",
+      "disabled": false,
+      "checked": true,
+      "meta": "3 网格",
+      "label": "地形"
+    },
+    {
+      "id": "landscape",
+      "disabled": false,
+      "checked": true,
+      "meta": "973 网格",
+      "label": "景观"
+    },
+    {
+      "id": "sports",
+      "disabled": false,
+      "checked": true,
+      "meta": "10 网格",
+      "label": "体育设施"
+    },
+    {
+      "id": "signage",
+      "disabled": false,
+      "checked": true,
+      "meta": "21 网格",
+      "label": "标识设施"
+    }
+  ],
+  "search_tu": {
+    "query": "图信",
+    "names": [
+      "图信中心（图书馆）"
+    ],
+    "indexCount": "1 / 48"
+  },
+  "selected_library": {
+    "id": "HZ-S-20",
+    "viewName": "聚焦 · 图信中心"
+  },
+  "detail_snapshot": {
+    "name": "图信中心（图书馆）",
+    "id": "HZ-S-20",
+    "evCount": 5,
+    "evKeys": [
+      "名称",
+      "轮廓",
+      "层数",
+      "高度",
+      "立面"
+    ],
+    "evGrades": [
+      "B",
+      "B",
+      "B",
+      "D",
+      "B"
+    ],
+    "sections": [
+      "证据等级 · 分项评定",
+      "来源摘要",
+      "待核实提示",
+      "定位与说明"
+    ],
+    "metrics": [
+      "11层",
+      "≈48.0m"
+    ],
+    "callout": "官方名称/功能公开介绍；单栋对应为大基底中心轮廓（B级） 南校区中心最大OSM轮廓HZ-S-20（way524374069，7621㎡，带东西两翼），对应官方公众号S05所称“图信中心，十一层建筑”（S30亦称图信中心位于南校区中心；S04沿革、S02官网页、S07生活地图、S10停电名单互证）。建筑显示名按本项目任务名称纪律用功能名“图信中心（图书馆）”；层数11层为官方宣传口径，总高/立面分格/塔楼位置为示意；校徽/题字不复制。 OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。 模型为公开资料/OSM/影像线索的示意重建；形状=OSM轮廓，高度/层数/立面细部为推定或示意",
+    "summary": "图信中心（图书馆）；图书馆；示意11层/约48.0米；风格=library_landmark；官方名称/功能公开介绍；单栋对应为大基底中心轮廓（B级）",
+    "activeItems": 1,
+    "pinHidden": false,
+    "pinText": "\n      图信中心HZ-S-20\n    ",
+    "rightOpen": true
+  },
+  "pick_target": {
+    "id": "HZ-S-20",
+    "name": "图信中心（图书馆）",
+    "x": 714.3376760825935,
+    "y": 483.8927274373436,
+    "probe": [
+      0,
+      4
+    ]
+  },
+  "pick_result": {
+    "selectedId": "HZ-S-20"
+  },
+  "blank_click_tries": [
+    {
+      "fx": 0.06,
+      "fy": 0.92,
+      "sel": null
+    }
+  ],
+  "keyboard_roam": {
+    "before": [
+      -604.64,
+      602.57,
+      975.57
+    ],
+    "after": [
+      -594.81,
+      602.57,
+      960.48
+    ],
+    "moved_m": 18
+  },
+  "keyboard_qe": {
+    "before": [
+      -594.81,
+      602.57,
+      960.48
+    ],
+    "after": [
+      -594.81,
+      618.12,
+      960.48
+    ],
+    "dy": 15.55
+  },
+  "mobile_layout": {
+    "vw": 390,
+    "vh": 844,
+    "bodyClass": "layout-ready",
+    "leftVis": "hidden",
+    "leftRight": -13,
+    "infoVis": "hidden",
+    "infoTop": 869,
+    "infoBottom": 1291,
+    "stage": {
+      "x": 0,
+      "y": 56,
+      "w": 390,
+      "h": 788
+    },
+    "headerH": 56,
+    "title": "杭州拱宸桥校区",
+    "titleVisible": true,
+    "disclaimer": "flex",
+    "toggleLeftVisible": true,
+    "hintTouch": "flex",
+    "hintDesktop": "none"
+  },
+  "mobile_gate_preset": {
+    "preset": "gate",
+    "viewName": "南校门入口",
+    "fov": 52
+  },
+  "mobile_drawer": {
+    "leftOpen": true,
+    "vis": "visible",
+    "left": 0,
+    "width": 330,
+    "backdrop": "block"
+  },
+  "mobile_detail": {
+    "sel": "HZ-S-20",
+    "rightOpen": true,
+    "leftOpen": false,
+    "vis": "visible",
+    "top": 422,
+    "bottom": 844,
+    "height": 422,
+    "vh": 844,
+    "name": "图信中心（图书馆）",
+    "hasClose": true
+  },
+  "mobile_detail_stage": {
+    "stageBottom": 422,
+    "stageH": 366,
+    "sheetTop": 422,
+    "canvasAspect": 1.07
+  },
+  "tablet_layout": {
+    "leftOpen": true,
+    "rightOpen": false,
+    "leftW": 280,
+    "stageX": 280,
+    "stageW": 744,
+    "infoVis": "hidden"
+  },
+  "tablet_detail": {
+    "rightOpen": true,
+    "vis": "visible",
+    "left": 676,
+    "right": 1012,
+    "top": 70,
+    "bottom": 756,
+    "vw": 1024,
+    "vh": 768
+  },
+  "network_summary": {
+    "total_requests": 1,
+    "urls": [
+      "file:///D:/%E5%88%9B%E9%80%A0/hangzhou_campus/web/hz_campus_viewer.html"
+    ],
+    "external_requests": 0,
+    "http_requests": 0
+  },
+  "console_summary": {
+    "errors": 0,
+    "warnings": 0,
+    "total": 0
+  },
+  "finished_at": "2026-12-24T14:04:16.803Z",
+  "assertions": 62,
+  "failed": 0,
+  "pass": true,
+  "html_bytes": 22270690,
+  "edition": "edge-headless-cdp"
+}

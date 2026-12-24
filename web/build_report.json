@@ -1,0 +1,47 @@
+{
+  "built_at": "2026-12-24T22:02:22+08:00",
+  "output": "D:\\创造\\hangzhou_campus\\web\\hz_campus_viewer.html",
+  "output_bytes": 22270690,
+  "output_sha256": "9a82f8c727dd8a2c64481ab7b3aba1e7557201ab5231eb66b3bd29a18df5be0c",
+  "glb_source": "D:\\创造\\hangzhou_campus\\model\\hz_campus.glb",
+  "glb_bytes": 15917972,
+  "glb_info": {
+    "version": 2,
+    "bytes": 15917972,
+    "bin_bytes": 15316656,
+    "nodes": 284,
+    "meshes": 61,
+    "materials": 132,
+    "accessors": 3087,
+    "animations": 0,
+    "extensions_required": [],
+    "extensions_used": [],
+    "scene_root_names": [
+      "HZ_Campus_Root"
+    ],
+    "scene_root_children": [
+      "GRP_00_Terrain",
+      "GRP_01_Roads_and_Paving",
+      "GRP_02_Water",
+      "GRP_03_Sports",
+      "GRP_04_Buildings",
+      "GRP_05_Entrance",
+      "GRP_06_Landscape"
+    ]
+  },
+  "meta_source": "D:\\创造\\hangzhou_campus\\model\\hz_campus_meta.json",
+  "meta_buildings": 48,
+  "meta_views": 9,
+  "inlined": {
+    "template_bytes": 12955,
+    "css_bytes": 35524,
+    "app_js_bytes": 94871,
+    "vendor_bytes": {
+      "three.min.js": 603445,
+      "GLTFLoader.js": 96550,
+      "OrbitControls.js": 26375
+    },
+    "meta_json_bytes": 177151,
+    "glb_base64_bytes": 21223964
+  }
+}

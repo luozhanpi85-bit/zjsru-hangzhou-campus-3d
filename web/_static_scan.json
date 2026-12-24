@@ -1,0 +1,117 @@
+{
+  "file": "D:\\创造\\hangzhou_campus\\web\\hz_campus_viewer.html",
+  "bytes": 22270690,
+  "sha256": "9a82f8c727dd8a2c64481ab7b3aba1e7557201ab5231eb66b3bd29a18df5be0c",
+  "scanned_at": "2026-12-24T22:05:07",
+  "result": "PASS",
+  "checks": {
+    "html_and_css_without_script_bodies": {
+      "script_tags_with_src": 0,
+      "link_tags_with_external_href": 0,
+      "css_import_rules": 0,
+      "css_external_url_rules": 0,
+      "font_face_rules": 0,
+      "img_tags_external": 0,
+      "media_embed_external": 0,
+      "fetch_external": 0,
+      "xhr_open_external": 0,
+      "websocket_external": 0
+    },
+    "app_script_network_or_code_loading": {
+      "fetch_external": 0,
+      "xhr_external": 0,
+      "websocket_external": 0,
+      "importScripts": 0,
+      "dynamic_import": 0
+    },
+    "app_script_http_url_strings": 0
+  },
+  "conclusion": "HTML/CSS/应用脚本无任何外链资源、@font-face、@import、CDN、fetch/XHR/WebSocket 或动态加载；全部请求仅 file:// 单文件本身（CDP Network 实测 1 条文档请求，外部请求 0）。",
+  "script_blocks": [
+    {
+      "label": "embedded-meta",
+      "id": "campus-meta",
+      "attrs": "id=\"campus-meta\" type=\"application/json\"",
+      "chars": 156048,
+      "has_src_attr": false,
+      "http_url_strings": 48,
+      "http_hosts": [
+        "www.openstreetmap.org"
+      ]
+    },
+    {
+      "label": "embedded-glb-base64",
+      "id": "campus-glb",
+      "attrs": "id=\"campus-glb\" type=\"application/octet-stream\"",
+      "chars": 21223964,
+      "has_src_attr": false,
+      "http_url_strings": 0,
+      "http_hosts": []
+    },
+    {
+      "label": "vendor-three.min.js(r132)",
+      "id": "",
+      "attrs": "",
+      "chars": 603445,
+      "has_src_attr": false,
+      "http_url_strings": 4,
+      "http_hosts": [
+        "www.w3.org"
+      ]
+    },
+    {
+      "label": "vendor-GLTFLoader.js",
+      "id": "",
+      "attrs": "",
+      "chars": 96548,
+      "has_src_attr": false,
+      "http_url_strings": 37,
+      "http_hosts": [
+        ",https:",
+        "en.wikipedia.org",
+        "github.com"
+      ]
+    },
+    {
+      "label": "vendor-OrbitControls.js",
+      "id": "",
+      "attrs": "",
+      "chars": 26375,
+      "has_src_attr": false,
+      "http_url_strings": 0,
+      "http_hosts": []
+    },
+    {
+      "label": "app-viewer.js",
+      "id": "",
+      "attrs": "",
+      "chars": 89181,
+      "has_src_attr": false,
+      "http_url_strings": 0,
+      "http_hosts": []
+    }
+  ],
+  "embedded": {
+    "meta_json_chars": 156048,
+    "glb_base64_chars": 21223964,
+    "glb_magic_b64": "Z2xURgIA",
+    "meta_public_source_urls_text_only": {
+      "occurrences_in_meta": 48,
+      "unique_urls": 48,
+      "hosts": [
+        "www.openstreetmap.org"
+      ],
+      "note": "这些网址位于 E 提供的 metadata buildings[].sources[].url 文本字段中，仅作资料出处说明；viewer 以 textContent 渲染为纯文本，不创建链接、不加载资源。"
+    }
+  },
+  "vendor_notes": {
+    "three_r132": "three.min.js (603,445 chars) 内含 http://www.w3.org/... 命名空间常量（SVG/XHTML），仅为字符串常量。",
+    "GLTFLoader": "内嵌通用库注释中含 github.com / en.wikipedia.org 等规范说明链接，不参与运行期请求。",
+    "total_vendor_http_url_strings": 41
+  },
+  "runtime_evidence": {
+    "cdp_network_requests": "仅 file:// 主文档 1 条；外部请求 0（见 _test_report.json）",
+    "console_error": 0,
+    "uncaught_exception": 0
+  }
+}

@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="description" content="浙江树人学院杭州拱宸桥校区三维建筑复原示意（非测绘成果），单文件离线交互浏览。">
+<title>杭州拱宸桥校区 · 三维建筑复原图解</title>
+<style>
+/*__APP_CSS__*/
+</style>
+</head>
+<body class="left-open">
+<div id="app" class="app">
+
+  <!-- ───────────── 顶栏 ───────────── -->
+  <header class="topbar" role="banner">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" width="40" height="40" fill="none">
+          <rect x="1" y="1" width="38" height="38" rx="3" fill="#1f473d"/>
+          <path d="M8 27.5h24M10 27.5V16.5l10-6.5 10 6.5v11" stroke="#f2eadc" stroke-width="1.5" stroke-linejoin="round"/>
+          <path d="M16 27.5v-7.2h8v7.2M20 10v4.5M12.5 19.5h15" stroke="#d8ad78" stroke-width="1.4" stroke-linecap="round"/>
+          <path d="M6.5 30.5h27" stroke="#d8ad78" stroke-width="1.2" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="brand-text">
+        <div class="brand-overline">ZHEJIANG SHUREN UNIVERSITY <span>· HANGZHOU CAMPUS</span></div>
+        <div class="brand-sub-mobile">浙江树人学院 · 三维复原图解</div>
+        <div class="brand-line">
+          <h1 class="brand-title title-full">浙江树人学院 · 杭州拱宸桥校区</h1>
+          <h1 class="brand-title title-short">杭州拱宸桥校区</h1>
+          <span class="edition-tag">三维复原图解</span>
+        </div>
+      </div>
+    </div>
+    <div class="topbar-right">
+      <div class="disclaimer-badge" title="本页为公开资料复原示意，非测绘成果">
+        <svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path d="M8 1.4 13.4 3.6v4.1c0 3.2-2.2 5.6-5.4 6.9-3.2-1.3-5.4-3.7-5.4-6.9V3.6L8 1.4Z" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/><path d="M5.5 8.1 7.2 9.8l3.3-3.6" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>资料复原示意 · 非测绘成果</span>
+      </div>
+      <div class="top-actions" role="group" aria-label="面板开关">
+        <button type="button" id="toggleLeft" class="top-btn" title="展开或收起左侧导航" aria-controls="leftPanel" aria-expanded="true">
+          <svg viewBox="0 0 18 18" width="15" height="15" aria-hidden="true"><path d="M2.5 4.5h13M2.5 9h13M2.5 13.5h13" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+          <span class="btn-label">导航</span>
+        </button>
+        <button type="button" id="toggleRight" class="top-btn" title="展开或收起建筑详情" aria-controls="infoPanel" aria-expanded="false">
+          <svg viewBox="0 0 18 18" width="15" height="15" aria-hidden="true"><rect x="2.5" y="2.5" width="13" height="13" rx="1.6" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M5.6 6h6.8M5.6 9h6.8M5.6 12h3.8" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+          <span class="btn-label">详情</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ───────────── 左侧：视角 / 图层 / 名录 ───────────── -->
+  <aside id="leftPanel" class="panel left-panel" aria-label="视角导航、图层与建筑名录">
+    <div class="left-inner">
+      <div class="panel-scroll" id="leftScroll">
+        <section class="block views-block" aria-labelledby="h-views">
+          <div class="section-head"><h2 id="h-views">视角导航</h2><span class="en">VIEWPOINTS</span></div>
+          <div id="presetGrid" class="preset-grid"></div>
+        </section>
+
+        <section class="block layers-block" aria-labelledby="h-layers">
+          <div class="section-head"><h2 id="h-layers">图层与显示</h2><span class="en">LAYERS</span></div>
+          <div id="layerList" class="layer-list"></div>
+        </section>
+
+        <section class="block index-block" aria-labelledby="h-index">
+          <div class="section-head"><h2 id="h-index">建筑名录</h2><span class="en">INDEX</span><span id="indexCount" class="index-count" aria-live="polite">— / —</span></div>
+          <div class="search-wrap">
+            <svg viewBox="0 0 18 18" width="14" height="14" aria-hidden="true"><circle cx="7.8" cy="7.8" r="4.9" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="m11.6 11.6 3.6 3.6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            <input id="searchInput" type="search" inputmode="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="搜索名称、类别或编号" aria-label="搜索建筑名称、类别或编号" aria-controls="buildingList">
+            <button type="button" id="clearSearch" aria-label="清空搜索" title="清空搜索">×</button>
+          </div>
+          <div id="buildingList" class="building-list" role="listbox" aria-label="建筑名录"></div>
+        </section>
+      </div>
+      <div class="stats-bar" aria-label="模型统计">
+        <div class="stat" title="三维模型中可定位的建筑单体数量"><span id="statBuildings" class="stat-num">—</span><span class="stat-label">建模单体</span></div>
+        <div class="stat" title="场地与景观设施构件统计（依模型 metadata）"><span id="statFacilities" class="stat-num">—</span><span class="stat-label">场地设施</span></div>
+        <div class="stat" title="由内嵌 GLB 几何实际计算，含实例化构件"><span id="statTriangles" class="stat-num">—</span><span class="stat-label">三角面数</span></div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ───────────── 中央：三维舞台 ───────────── -->
+  <main id="stage" class="stage" aria-label="三维校区模型视图">
+    <canvas id="sceneCanvas" tabindex="0" aria-label="可交互三维校园模型。左键旋转，右键平移，滚轮缩放，点击建筑选择，Esc 取消。"></canvas>
+
+    <div class="stage-crumb" id="stageCrumb">
+      <span id="viewIndex" class="crumb-idx">01</span>
+      <span class="crumb-rule" aria-hidden="true"></span>
+      <span id="viewName" class="crumb-name">全校鸟瞰</span>
+    </div>
+
+    <div class="compass-wrap" aria-label="指北针">
+      <div class="compass" title="指北针：N 指向模型正北">
+        <svg viewBox="0 0 72 72" width="100%" height="100%" aria-hidden="true">
+          <circle cx="36" cy="36" r="33" fill="#faf7f0" stroke="#cfc3ae" stroke-width="1.2"/>
+          <circle cx="36" cy="36" r="27.5" fill="none" stroke="#e3dacb" stroke-width="0.8"/>
+          <g stroke="#a99c86" stroke-width="1.1" stroke-linecap="round">
+            <path d="M36 4.5v3.4M36 64.1v3.4M4.5 36h3.4M64.1 36h3.4"/>
+            <path d="M13.7 13.7l2.2 2.2M56.1 56.1l2.2 2.2M58.3 13.7l-2.2 2.2M15.9 56.1l-2.2 2.2" stroke="#c9bea9" stroke-width="0.9"/>
+          </g>
+          <g id="compassNeedle">
+            <text x="36" y="15.2" text-anchor="middle" font-size="8.2" font-weight="700" fill="#8f5f2d" font-family="Georgia, 'Times New Roman', serif">N</text>
+            <path d="M36 19.2 42.6 40 36 35.8 29.4 40Z" fill="#a9743f"/>
+            <path d="M36 55.8 42.6 35 36 39.2 29.4 35Z" fill="#b7c3be"/>
+            <circle cx="36" cy="37.4" r="2.3" fill="#faf7f0" stroke="#1f473d" stroke-width="1.2"/>
+          </g>
+        </svg>
+      </div>
+      <div class="compass-deg" title="当前视线方位角（自正北顺时针）">N · <span id="headingDeg">000°</span></div>
+    </div>
+
+    <div id="selectionPin" class="selection-pin" hidden>
+      <span id="pinName"></span><small id="pinId"></small>
+    </div>
+
+    <div class="stage-bottom">
+      <div class="hints" aria-label="操作说明">
+        <div class="hint-row hint-desktop">
+          <span class="grp"><b>左键</b> 旋转</span><span class="grp"><b>右键</b> 平移</span><span class="grp"><b>滚轮</b> 缩放</span><span class="grp"><b>单击建筑</b> 查看</span><span class="grp"><b>点击空白 / Esc</b> 取消</span>
+        </div>
+        <div class="hint-row hint-desktop">
+          <span class="grp"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> 前后左右漫游</span><span class="grp"><kbd>Q</kbd><kbd>E</kbd> 降 / 升</span><span class="grp"><kbd>Shift</kbd> 加速</span>
+        </div>
+        <div class="hint-row hint-touch">
+          <span class="grp"><b>单指</b> 旋转</span><span class="grp"><b>双指</b> 缩放 / 平移</span><span class="grp"><b>轻点建筑</b> 查看</span>
+        </div>
+      </div>
+      <div class="coord-chip" id="coordChip">单位 <b>m</b> · 模型世界 <b>+X 东 / +Y 北 / +Z 上</b> · 示意基准</div>
+    </div>
+
+    <div class="stage-tools" role="group" aria-label="视图工具">
+      <button type="button" id="btnResetView" class="tool-btn" title="重置到当前视角的初始机位" aria-label="重置视角">
+        <svg viewBox="0 0 18 18" width="15" height="15" aria-hidden="true"><path d="M3.2 8.2A5.2 5.2 0 1 1 4.8 12.7" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path d="M3 4.2v4.1h4.1" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="tool-text">重置视角</span>
+      </button>
+      <button type="button" id="btnFullscreen" class="tool-btn" title="全屏显示" aria-label="全屏显示">
+        <svg viewBox="0 0 18 18" width="15" height="15" aria-hidden="true"><path d="M3 6.8V3h3.8M11.2 3H15v3.8M15 11.2V15h-3.8M6.8 15H3v-3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="tool-text">全屏</span>
+      </button>
+    </div>
+
+    <div id="webglFallback" class="webgl-fallback" hidden>
+      <div class="fallback-card">
+        <h2>当前环境无法启动三维渲染</h2>
+        <p>浏览器未能创建 WebGL 上下文。请使用开启硬件加速的新版 Microsoft Edge / Chrome / Firefox / Safari 打开本页。</p>
+      </div>
+    </div>
+  </main>
+
+  <div id="drawerBackdrop" class="drawer-backdrop" aria-hidden="true"></div>
+
+  <!-- ───────────── 右侧：建筑档案 ───────────── -->
+  <aside id="infoPanel" class="panel info-panel" aria-label="建筑档案与校区总览">
+    <div class="info-inner">
+      <div class="info-head">
+        <div class="info-kicker">建筑档案 <span>· BUILDING RECORD</span></div>
+        <button type="button" id="closeInfo" class="info-close" title="收起详情面板" aria-label="收起详情面板">×</button>
+      </div>
+      <div id="infoBody" class="info-scroll" aria-live="polite"></div>
+    </div>
+  </aside>
+
+</div>
+
+<!-- ───────────── 加载 / 错误遮罩 ───────────── -->
+<div id="loadingOverlay" class="loading-overlay" role="status" aria-live="polite">
+  <div class="loader-card" id="loaderCard">
+    <div class="loader-emblem" aria-hidden="true">
+      <svg viewBox="0 0 48 48" width="46" height="46" fill="none"><rect x="1.5" y="1.5" width="45" height="45" rx="4" fill="#1f473d"/><path d="M9 33.5h30M11.5 33.5V19.5L24 11.5l12.5 8v14" stroke="#f3ecdf" stroke-width="1.7" stroke-linejoin="round"/><path d="M19 33.5v-8.6h10v8.6M24 7.5v5.5M15 23.5h18" stroke="#d8ad78" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </div>
+    <div class="loader-kicker">HANGZHOU CAMPUS · OFFLINE ATLAS</div>
+    <h2 class="loader-title">正在装配三维校区模型</h2>
+    <div class="loader-bar"><div id="loaderFill" class="loader-fill"></div></div>
+    <div class="loader-row"><span id="loaderStage">读取内嵌数据…</span><span id="loaderPct">0%</span></div>
+    <div class="loader-error"><span id="loaderErrorText"></span><code id="loaderErrorCode"></code></div>
+    <div id="loaderHint" class="loader-hint"></div>
+    <div class="loader-note">单文件离线加载 · three.js 实时渲染 · 资料复原示意（非测绘）</div>
+  </div>
+</div>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<noscript>
+  <div class="noscript-note">本页为单文件离线三维交互浏览页，需要启用 JavaScript 才能渲染模型。</div>
+</noscript>
+
+<!-- 内嵌数据与通用库（无任何外部请求） -->
+<script id="campus-meta" type="application/json">/*__HZ_META_JSON__*/</script>
+<script id="campus-glb" type="application/octet-stream">/*__HZ_GLB_BASE64__*/</script>
+<script>/*__VENDOR_THREE__*/</script>
+<script>/*__VENDOR_GLTF_LOADER__*/</script>
+<script>/*__VENDOR_ORBIT_CONTROLS__*/</script>
+<script>/*__APP_JS__*/</script>
+</body>
+</html>

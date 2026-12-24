@@ -1,0 +1,38 @@
+{
+  "service": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+  "layer": "World_Imagery",
+  "access_date": "2026-12-24",
+  "access_timestamp_local": "2026-12-24T21:35:02+08:00",
+  "zoom": 19,
+  "tile_x_range": [
+    437122,
+    437133
+  ],
+  "tile_y_range": [
+    215761,
+    215773
+  ],
+  "tile_count": 156,
+  "tiles_ok": 156,
+  "tiles_cached_before": 0,
+  "tiles_downloaded": 156,
+  "tile_size_px": 256,
+  "tile_format": "JPEG",
+  "local_extent_m": {
+    "xmin": -390.0,
+    "xmax": 390.0,
+    "ymin": -400.0,
+    "ymax": 400.0
+  },
+  "wgs84_extent": {
+    "min_lon": 120.14790886617642,
+    "max_lon": 120.15602603382358,
+    "min_lat": 30.317350300398047,
+    "max_lat": 30.324587499601954
+  },
+  "tile_url_template": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+  "copyright_text_from_service_metadata": "Source: Esri, Vantor, Earthstar Geographics, and the GIS User Community",
+  "purpose": "仅用于 research/maps/02_satellite_overlay.jpg 核对 OSM 边界/建筑位置；不从影像提取几何。",
+  "elapsed_s": 16.1,
+  "errors": []
+}

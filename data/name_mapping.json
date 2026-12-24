@@ -1,0 +1,1316 @@
+{
+  "meta": {
+    "created": "2026-12-24",
+    "disclaimer": "本表为模型显示名与估测参数，不是测绘或校方正式资产台账；名称、层数、高度、材质分别有独立证据等级；详见docs模型说明。",
+    "campus": "浙江树人学院杭州拱宸桥校区",
+    "status_schema": "name_status follows schema enum 已核实/公开介绍/地图线索/待核实; original descriptive status is stored in status_note.",
+    "category_note": "category为项目扩展功能子类；category_schema为schema §4枚举兼容字段，仅作粗分类兼容展示，不用于本模型GLB/HTML的对象筛选（筛选使用category或id前缀）。"
+  },
+  "mapping_correction": "2026-12-24 按OSM way_id与B最终buildings.json对齐；HZ-S-01/02/03、S-07/08/09/10/11、S-31/32相对初稿有重排。",
+  "buildings": {
+    "HZ-S-01": {
+      "id": "HZ-S-01",
+      "name": "西区生活服务楼03（待核）",
+      "short_name": "西区生活服务楼03",
+      "category": "生活服务",
+      "campus": "南校区",
+      "levels": 4,
+      "height_m": 14.6,
+      "style": "dorm_service",
+      "name_status": "待核实",
+      "evidence": {
+        "name": "D",
+        "footprint": "B",
+        "levels": "D",
+        "height": "D",
+        "facade": "D"
+      },
+      "sources": [
+        "OSM"
+      ],
+      "notes": "轮廓来自OSM杭州校区范围；正式名称/层数/高度未获图纸核实，采用中性编号与克制简化。 高度、层数、材质色为示意。",
+      "status": "待核实",
+      "way_id": 524374094,
+      "status_note": "待核实",
+      "category_schema": "其他"
+    },
+    "HZ-S-02": {
+      "id": "HZ-S-02",
+      "name": "西区生活服务楼01（待核）",
+      "short_name": "西区生活服务楼01",
+      "category": "生活服务",
+      "campus": "南校区",
+      "levels": 3,
+      "height_m": 11.2,
+      "style": "dorm_service",
+      "name_status": "待核实",
+      "evidence": {
+        "name": "D",
+        "footprint": "B",
+        "levels": "D",
+        "height": "D",
+        "facade": "D"
+      },
+      "sources": [
+        "OSM"
+      ],
+      "notes": "轮廓来自OSM杭州校区范围；正式名称/层数/高度未获图纸核实，采用中性编号与克制简化。 高度、层数、材质色为示意。",
+      "status": "待核实",
+      "way_id": 524374111,
+      "status_note": "待核实",
+      "category_schema": "其他"
+    },
+    "HZ-S-03": {
+      "id": "HZ-S-03",
+      "name": "西区教学生活楼02（待核）",
+      "short_name": "西区教学生活楼02",
+      "category": "教学辅助",
+      "campus": "南校区",
+      "levels": 3,
+      "height_m": 11.2,
+      "style": "academic_traditional",
+      "name_status": "待核实",
+      "evidence": {
+        "name": "D",
+        "footprint": "B",
+        "levels": "D",
+        "height": "D",
+        "facade": "D"
+      },
+      "sources": [
+        "OSM"
+      ],
+      "notes": "轮廓来自OSM杭州校区范围；正式名称/层数/高度未获图纸核实，采用中性编号与克制简化。 高度、层数、材质色为示意。",
+      "status": "待核实",
+      "way_id": 524374118,
+      "status_note": "待核实",
+      "category_schema": "其他"
+    },
+    "HZ-S-04": {
+      "id": "HZ-S-04",
+      "name": "西区生活服务楼04（待核）",
+      "short_name": "西区生活服务楼04",
+      "category": "生活服务",
+      "campus": "南校区",
+      "levels": 3,
+      "height_m": 11.2,
+      "style": "dorm_service",
+      "name_status": "待核实",
+      "evidence": {
+        "name": "D",
+        "footprint": "B",
+        "levels": "D",
+        "height": "D",
+        "facade": "D"
+      },
+      "sources": [
+        "OSM"
+      ],
+      "notes": "轮廓来自OSM杭州校区范围；正式名称/层数/高度未获图纸核实，采用中性编号与克制简化。 高度、层数、材质色为示意。",
+      "status": "待核实",
+      "way_id": 524374095,
+      "status_note": "待核实",
+      "category_schema": "其他"
+    },
+    "HZ-S-05": {
+      "id": "HZ-S-05",
+      "name": "东区教学辅助楼05（待核）",
+      "short_name": "东区教学辅助楼05",
+      "category": "教学辅助",
+      "campus": "南校区",
+      "levels": 3,
+      "height_m": 12.0,
+      "style": "academic_traditional",
+      "name_status": "待核实",
+      "evidence": {
+        "name": "D",
+        "footprint": "B",
+        "levels": "D",
+        "height": "D",
+        "facade": "D"
+      },
+      "sources": [
+        "OSM"
+      ],
+      "notes": "轮廓来自OSM杭州校区范围；正式名称/层数/高度未获图纸核实，采用中性编号与克制简化。 高度、层数、材质色为示意。",
+      "status": "待核实",
+      "way_id": 524374129,
+      "status_note": "待核实",
+      "category_schema": "其他"
+    },
+    "HZ-S-06": {
+      "id": "HZ-S-06",
+      "name": "东区附属用房06（待核）",
+      "short_name": "东区附属用房06",
+      "category": "附属",
+      "campus": "南校区",
+      "levels": 2,
+      "height_m": 8.0,
+      "style": "ancillary",
+      "name_status": "待核实",
+      "evidence": {
+        "name": "D",
+        "footprint": "B",
+        "levels": "D",
+        "height": "D",
+        "facade": "D"
+      },
+      "sources": [
+        "OSM"
+      ],
+      "notes": "轮廓来自OSM杭州校区范围；正式名称/层数/高度未获图纸核实，采用中性编号与克制简化。 高度、层数、材质色为示意。",
+      "status": "待核实",
+      "way_id": 524374128,
+      "status_note": "待核实",
+      "category_schema": "附属"
+    },
+    "HZ-S-07": {
+      "id": "HZ-S-07",
+      "name": "东区教学办公楼09（待核）",
+      "short_name": "东区教学办公楼09",
+      "category": "教学辅助",
+      "campus": "南校区",
+      "levels": 5,
+      "height_m": 20.5,
+      "style": "academic_traditional",
+      "name_status": "待核实",
+      "evidence": {
+        "name": "D",
+        "footprint": "B",
+        "levels": "D",
+        "height": "D",
+        "facade": "D"
+      },
+      "sources": [
+        "OSM"
+      ],
+      "notes": "轮廓来自OSM杭州校区范围；正式名称/层数/高度未获图纸核实，采用中性编号与克制简化。 高度、层数、材质色为示意。",
+      "status": "待核实",
+      "way_id": 524374132,
+      "status_note": "待核实",
+      "category_schema": "其他"
+    },
+    "HZ-S-08": {
+      "id": "HZ-S-08",
+      "name": "北侧实验楼/接待中心（待核）",
+      "short_name": "北侧实验楼/接待中心",
+      "category": "实验楼",
+      "campus": "南校区",
+      "levels": 5,
+      "height_m": 21.0,
+      "style": "academic_traditional",
+      "name_status": "待核实",
+      "evidence": {
+        "name": "D",
+        "footprint": "B",
+        "levels": "D",
+        "height": "D",
+        "facade": "D"
+      },
+      "sources": [
+        "OSM"
+      ],
+      "notes": "轮廓来自OSM杭州校区范围；正式名称/层数/高度未获图纸核实，采用中性编号与克制简化。 高度、层数、材质色为示意。",
+      "status": "待核实",
+      "way_id": 524374116,
+      "status_note": "待核实",
+      "category_schema": "实验楼"
+    },
+    "HZ-S-09": {
+      "id": "HZ-S-09",
+      "name": "东区行政办公楼（待核）",
+      "short_name": "东区行政办公楼",
+      "category": "行政楼",
+      "campus": "南校区",
+      "levels": 8,
+      "height_m": 32.0,
+      "style": "office_stone",
+      "name_status": "待核实",
+      "evidence": {
+        "name": "D",
+        "footprint": "B",
+        "levels": "D",
+        "height": "D",
+        "facade": "D"
+      },
+      "sources": [
+        "OSM"
+      ],
+      "notes": "轮廓来自OSM杭州校区范围；正式名称/层数/高度未获图纸核实，采用中性编号与克制简化。 高度、层数、材质色为示意。",
+      "status": "待核实",
+      "way_id": 524374124,
+      "status_note": "待核实",
+      "category_schema": "行政楼"
+    },
+    "HZ-S-10": {
+      "id": "HZ-S-10",
+      "name": "树人礼堂（推定对应）",
+      "short_name": "树人礼堂",
+      "category": "礼堂",
+      "campus": "南校区",
+      "levels": 3,
+      "height_m": 22.5,
+      "style": "auditorium",
+      "name_status": "公开介绍",
+      "evidence": {
+        "name": "B",
+        "footprint": "B",
+        "levels": "D",
+        "height": "D",
+        "facade": "C"
+      },
+      "sources": [
+        "S05",
+        "S07",
+        "S08",
+        "S10",
+        "S13"
+      ],
+      "notes": "官方生活地图/公众号提及“礼堂/树人礼堂”，位于图书馆西北侧；OSM HZ-S-10具有半圆后殿轮廓，与礼堂形制吻合，但未获图纸精确对位，标推定。层数、高度、材质色为示意。",
+      "status": "推定",
+      "way_id": 524374113,
+      "status_note": "推定",
+      "category_schema": "公共"
+    },
+    "HZ-S-11": {
+      "id": "HZ-S-11",
+      "name": "东区实验楼10（待核）",
+      "short_name": "东区实验楼10",
+      "category": "实验楼",
+      "campus": "南校区",
+      "levels": 5,
+      "height_m": 20.5,
+      "style": "academic_traditional",
+      "name_status": "待核实",
+      "evidence": {
+        "name": "D",
+        "footprint": "B",
+        "levels": "D",
+        "height": "D",
+        "facade": "D"
+      },
+      "sources": [
+        "OSM"
+      ],
+      "notes": "轮廓来自OSM杭州校区范围；正式名称/层数/高度未获图纸核实，采用中性编号与克制简化。 高度、层数、材质色为示意。",
+      "status": "待核实",
+      "way_id": 524374122,
+      "status_note": "待核实",
+      "category_schema": "实验楼"
+    },
+    "HZ-S-12": {
+      "id": "HZ-S-12",
+      "name": "东区教学辅助楼12（待核）",
+      "short_name": "东区教学辅助楼12",
+      "category": "教学辅助",
+      "campus": "南校区",
+      "levels": 3,
+      "height_m": 11.2,
+      "style": "academic_traditional",
+      "name_status": "待核实",
+      "evidence": {
+        "name": "D",
+        "footprint": "B",
+        "levels": "D",
+        "height": "D",
+        "facade": "D"
+      },
+      "sources": [
+        "OSM"
+      ],
+      "notes": "轮廓来自OSM杭州校区范围；正式名称/层数/高度未获图纸核实，采用中性编号与克制简化。 高度、层数、材质色为示意。",
+      "status": "待核实",
+      "way_id": 524374131,
+      "status_note": "待核实",
+      "category_schema": "其他"
+    },
+    "HZ-S-13": {
+      "id": "HZ-S-13",
+      "name": "树人之家食堂（推定对应）",
+      "short_name": "树人之家食堂",
+      "category": "食堂",
+      "campus": "南校区",
+      "levels": 3,
+      "height_m": 14.0,
+      "style": "canteen",
+      "name_status": "公开介绍",
+      "evidence": {
+        "name": "B",
+        "footprint": "B",
+        "levels": "D",
+        "height": "D",
+        "facade": "D"
+      },
+      "sources": [
+        "S05",
+        "S07",
+        "S08",
+        "S10"
+      ],
+      "notes": "官方生活地图将“树人之家食堂”画在礼堂西侧；OSM HZ-S-13位于礼堂（HZ-S-10）西侧，功能与位置吻合但未获图纸，标推定。",
+      "status": "推定",
+      "way_id": 524374092,
+      "status_note": "推定",
+      "category_schema": "食堂"
+    },
+    "HZ-S-14": {
+      "id": "HZ-S-14",
+      "name": "查济民大厦（行政中心1，推定）",
+      "short_name": "查济民大厦",
+      "category": "行政楼",
+      "campus": "南校区",
+      "levels": 9,
+      "height_m": 36.0,
+      "style": "office_modern",
+      "name_status": "公开介绍",
+      "evidence": {
+        "name": "B",
+        "footprint": "B",
+        "levels": "D",
+        "height": "D",
+        "facade": "D"
+      },
+      "sources": [
+        "S07",
+        "S08",
+        "S15"
+      ],
+      "notes": "官方位置图S08标注“查济民大厦（行政中心1）”，S15确认南校区；OSM东片区HZ-S-14（way524374126，2140㎡）为最大L形轮廓，按相对位置/体量推定对应。层数/高度/立面为示意。",
+      "status": "推定",
+      "way_id": 524374126,
+      "status_note": "推定",
+      "category_schema": "行政楼"
+    },
+    "HZ-S-15": {
+      "id": "HZ-S-15",
+      "name": "东区教学辅助楼15（待核）",
+      "short_name": "东区教学辅助楼15",
+      "category": "教学辅助",
+      "campus": "南校区",
+      "levels": 4,
+      "height_m": 15.0,
+      "style": "academic_traditional",
+      "name_status": "待核实",
+      "evidence": {
+        "name": "D",
+        "footprint": "B",
+        "levels": "D",
+        "height": "D",
+        "facade": "D"
+      },
+      "sources": [
+        "OSM"
+      ],
+      "notes": "轮廓来自OSM杭州校区范围；正式名称/层数/高度未获图纸核实，采用中性编号与克制简化。 高度、层数、材质色为示意。",
+      "status": "待核实",
+      "way_id": 524374133,
+      "status_note": "待核实",
+      "category_schema": "其他"
+    },
+    "HZ-S-16": {
+      "id": "HZ-S-16",
+      "name": "西区宿舍16（待核）",
+      "short_name": "西区宿舍16",
+      "category": "学生宿舍",
+      "campus": "南校区",
+      "levels": 5,
+      "height_m": 17.0,
+      "style": "dorm_service",
+      "name_status": "待核实",
+      "evidence": {
+        "name": "D",
+        "footprint": "B",
+        "levels": "D",
+        "height": "D",
+        "facade": "D"
+      },
+      "sources": [
+        "OSM"
+      ],
+      "notes": "轮廓来自OSM杭州校区范围；正式名称/层数/高度未获图纸核实，采用中性编号与克制简化。 高度、层数、材质色为示意。",
+      "status": "待核实",
+      "way_id": 536283067,
+      "status_note": "待核实",
+      "category_schema": "宿舍"
+    },
+    "HZ-S-17": {
+      "id": "HZ-S-17",
+      "name": "西区生活服务楼17（待核）",
+      "short_name": "西区生活服务楼17",
+      "category": "生活服务",
+      "campus": "南校区",
+      "levels": 4,
+      "height_m": 14.0,
+      "style": "dorm_service",
+      "name_status": "待核实",
+      "evidence": {
+        "name": "D",
+        "footprint": "B",
+        "levels": "D",
+        "height": "D",
+        "facade": "D"
+      },
+      "sources": [
+        "OSM"
+      ],
+      "notes": "轮廓来自OSM杭州校区范围；正式名称/层数/高度未获图纸核实，采用中性编号与克制简化。 高度、层数、材质色为示意。",
+      "status": "待核实",
+      "way_id": 536283065,
+      "status_note": "待核实",
+      "category_schema": "其他"
+    },
+    "HZ-S-18": {
+      "id": "HZ-S-18",
+      "name": "西区宿舍18（待核）",
+      "short_name": "西区宿舍18",
+      "category": "学生宿舍",
+      "campus": "南校区",
+      "levels": 5,
+      "height_m": 17.0,
+      "style": "dorm_service",
+      "name_status": "待核实",
+      "evidence": {
+        "name": "D",
+        "footprint": "B",
+        "levels": "D",
+        "height": "D",
+        "facade": "D"
+      },
+      "sources": [
+        "OSM"
+      ],
+      "notes": "轮廓来自OSM杭州校区范围；正式名称/层数/高度未获图纸核实，采用中性编号与克制简化。 高度、层数、材质色为示意。",
+      "status": "待核实",
+      "way_id": 524374099,
+      "status_note": "待核实",
+      "category_schema": "宿舍"
+    },
+    "HZ-S-19": {
+      "id": "HZ-S-19",
+      "name": "西区实验楼19（待核）",
+      "short_name": "西区实验楼19",
+      "category": "实验楼",
+      "campus": "南校区",
+      "levels": 4,
+      "height_m": 16.0,
+      "style": "lab",
+      "name_status": "待核实",
+      "evidence": {
+        "name": "D",
+        "footprint": "B",
+        "levels": "D",
+        "height": "D",
+        "facade": "D"
+      },
+      "sources": [
+        "OSM"
+      ],
+      "notes": "轮廓来自OSM杭州校区范围；正式名称/层数/高度未获图纸核实，采用中性编号与克制简化。 高度、层数、材质色为示意。",
+      "status": "待核实",
+      "way_id": 524374097,
+      "status_note": "待核实",
+      "category_schema": "实验楼"
+    },
+    "HZ-S-20": {
+      "id": "HZ-S-20",
+      "name": "图信中心（图书馆）",
+      "short_name": "图信中心",
+      "category": "图书馆",
+      "campus": "南校区",
+      "levels": 11,
+      "height_m": 48.0,
+      "style": "library_landmark",
+      "name_status": "公开介绍",
+      "evidence": {
+        "name": "B",
+        "footprint": "B",
+        "levels": "B",
+        "height": "D",
+        "facade": "B"
+      },
+      "sources": [
+        "S02",
+        "S04",
+        "S05",
+        "S07",
+        "S10",
+        "S30"
+      ],
+      "notes": "南校区中心最大OSM轮廓HZ-S-20（way524374069，7621㎡，带东西两翼），对应官方公众号S05所称“图信中心，十一层建筑”（S30亦称图信中心位于南校区中心；S04沿革、S02官网页、S07生活地图、S10停电名单互证）。建筑显示名按本项目任务名称纪律用功能名“图信中心（图书馆）”；层数11层为官方宣传口径，总高/立面分格/塔楼位置为示意；校徽/题字不复制。",
+      "status": "公开介绍/推定对应",
+      "way_id": 524374069,
+      "status_note": "官方名称/功能公开介绍；单栋对应为大基底中心轮廓（B级）",
+      "category_schema": "图书馆"
+    },
+    "HZ-S-21": {
+      "id": "HZ-S-21",
+      "name": "东区教学辅助楼21（待核）",
+      "short_name": "东区教学辅助楼21",
+      "category": "教学辅助",
+      "campus": "南校区",
+      "levels": 4,
+      "height_m": 15.0,
+      "style": "academic_traditional",
+      "name_status": "待核实",
+      "evidence": {
+        "name": "D",
+        "footprint": "B",
+        "levels": "D",
+        "height": "D",
+        "facade": "D"
+      },
+      "sources": [
+        "OSM"
+      ],
+      "notes": "轮廓来自OSM杭州校区范围；正式名称/层数/高度未获图纸核实，采用中性编号与克制简化。 高度、层数、材质色为示意。",
+      "status": "待核实",
+      "way_id": 524374134,
+      "status_note": "待核实",
+      "category_schema": "其他"
+    },
+    "HZ-S-22": {
+      "id": "HZ-S-22",
+      "name": "西区宿舍22（待核）",
+      "short_name": "西区宿舍22",
+      "category": "学生宿舍",
+      "campus": "南校区",
+      "levels": 5,
+      "height_m": 17.0,
+      "style": "dorm_service",
+      "name_status": "待核实",
+      "evidence": {
+        "name": "D",
+        "footprint": "B",
+        "levels": "D",
+        "height": "D",
+        "facade": "D"
+      },
+      "sources": [
+        "OSM"
+      ],
+      "notes": "轮廓来自OSM杭州校区范围；正式名称/层数/高度未获图纸核实，采用中性编号与克制简化。 高度、层数、材质色为示意。",
+      "status": "待核实",
+      "way_id": 536283068,
+      "status_note": "待核实",
+      "category_schema": "宿舍"
+    },
+    "HZ-S-23": {
+      "id": "HZ-S-23",
+      "name": "西区宿舍23（待核）",
+      "short_name": "西区宿舍23",
+      "category": "学生宿舍",
+      "campus": "南校区",
+      "levels": 5,
+      "height_m": 17.0,
+      "style": "dorm_service",
+      "name_status": "待核实",
+      "evidence": {
+        "name": "D",
+        "footprint": "B",
+        "levels": "D",
+        "height": "D",
+        "facade": "D"
+      },
+      "sources": [
+        "OSM"
+      ],
+      "notes": "轮廓来自OSM杭州校区范围；正式名称/层数/高度未获图纸核实，采用中性编号与克制简化。 高度、层数、材质色为示意。",
+      "status": "待核实",
+      "way_id": 536283069,
+      "status_note": "待核实",
+      "category_schema": "宿舍"
+    },
+    "HZ-S-24": {
+      "id": "HZ-S-24",
+      "name": "东区教学辅助楼24（待核）",
+      "short_name": "东区教学辅助楼24",
+      "category": "教学辅助",
+      "campus": "南校区",
+      "levels": 4,
+      "height_m": 15.0,
+      "style": "academic_traditional",
+      "name_status": "待核实",
+      "evidence": {
+        "name": "D",
+        "footprint": "B",
+        "levels": "D",
+        "height": "D",
+        "facade": "D"
+      },
+      "sources": [
+        "OSM"
+      ],
+      "notes": "轮廓来自OSM杭州校区范围；正式名称/层数/高度未获图纸核实，采用中性编号与克制简化。 高度、层数、材质色为示意。",
+      "status": "待核实",
+      "way_id": 524374135,
+      "status_note": "待核实",
+      "category_schema": "其他"
+    },
+    "HZ-S-25": {
+      "id": "HZ-S-25",
+      "name": "教学主楼 B2",
+      "short_name": "教学主楼 B2",
+      "category": "教学楼",
+      "campus": "南校区",
+      "levels": 6,
+      "height_m": 24.6,
+      "style": "teaching_traditional",
+      "name_status": "公开介绍",
+      "evidence": {
+        "name": "B",
+        "footprint": "B",
+        "levels": "D",
+        "height": "D",
+        "facade": "C"
+      },
+      "sources": [
+        "S05",
+        "S07",
+        "S08",
+        "S09",
+        "S10"
+      ],
+      "notes": "官方位置图中南侧教学主楼由北向南西列B2→A4→A2、东列B1→A3→A1；与OSM南校区中轴院落六栋轮廓的空间关系对应，标“官方位置图拓扑推定”。 高度、层数、材质色为示意。",
+      "status": "推定",
+      "way_id": 524374073,
+      "status_note": "官方位置图拓扑推定",
+      "category_schema": "教学楼"
+    },
+    "HZ-S-26": {
+      "id": "HZ-S-26",
+      "name": "教学主楼 B1",
+      "short_name": "教学主楼 B1",
+      "category": "教学楼",
+      "campus": "南校区",
+      "levels": 6,
+      "height_m": 24.6,
+      "style": "teaching_traditional",
+      "name_status": "公开介绍",
+      "evidence": {
+        "name": "B",
+        "footprint": "B",
+        "levels": "D",
+        "height": "D",
+        "facade": "C"
+      },
+      "sources": [
+        "S05",
+        "S07",
+        "S08",
+        "S09",
+        "S10"
+      ],
+      "notes": "同B2说明；对应位置图东列北侧B1。 高度、层数、材质色为示意。",
+      "status": "推定",
+      "way_id": 524374070,
+      "status_note": "官方位置图拓扑推定",
+      "category_schema": "教学楼"
+    },
+    "HZ-S-27": {
+      "id": "HZ-S-27",
+      "name": "教学主楼 A4",
+      "short_name": "教学主楼 A4",
+      "category": "教学楼",
+      "campus": "南校区",
+      "levels": 6,
+      "height_m": 24.6,
+      "style": "teaching_traditional",
+      "name_status": "公开介绍",
+      "evidence": {
+        "name": "B",
+        "footprint": "B",
+        "levels": "D",
+        "height": "D",
+        "facade": "C"
+      },
+      "sources": [
+        "S05",
+        "S07",
+        "S08",
+        "S09",
+        "S10"
+      ],
+      "notes": "对应位置图西列中排A4。 高度、层数、材质色为示意。",
+      "status": "推定",
+      "way_id": 524345450,
+      "status_note": "官方位置图拓扑推定",
+      "category_schema": "教学楼"
+    },
+    "HZ-S-28": {
+      "id": "HZ-S-28",
+      "name": "教学主楼 A3",
+      "short_name": "教学主楼 A3",
+      "category": "教学楼",
+      "campus": "南校区",
+      "levels": 6,
+      "height_m": 24.6,
+      "style": "teaching_traditional",
+      "name_status": "公开介绍",
+      "evidence": {
+        "name": "B",
+        "footprint": "B",
+        "levels": "D",
+        "height": "D",
+        "facade": "C"
+      },
+      "sources": [
+        "S05",
+        "S07",
+        "S08",
+        "S09",
+        "S10"
+      ],
+      "notes": "对应位置图东列中排A3。 高度、层数、材质色为示意。",
+      "status": "推定",
+      "way_id": 524345467,
+      "status_note": "官方位置图拓扑推定",
+      "category_schema": "教学楼"
+    },
+    "HZ-S-29": {
+      "id": "HZ-S-29",
+      "name": "教学区东连廊门厅（待核）",
+      "short_name": "教学区东连廊门厅",
+      "category": "附属",
+      "campus": "南校区",
+      "levels": 2,
+      "height_m": 8.5,
+      "style": "connector",
+      "name_status": "待核实",
+      "evidence": {
+        "name": "D",
+        "footprint": "B",
+        "levels": "D",
+        "height": "D",
+        "facade": "D"
+      },
+      "sources": [
+        "OSM"
+      ],
+      "notes": "轮廓来自OSM杭州校区范围；正式名称/层数/高度未获图纸核实，采用中性编号与克制简化。 高度、层数、材质色为示意。",
+      "status": "待核实",
+      "way_id": 524345469,
+      "status_note": "待核实",
+      "category_schema": "附属"
+    },
+    "HZ-S-30": {
+      "id": "HZ-S-30",
+      "name": "教学区西连廊门厅（待核）",
+      "short_name": "教学区西连廊门厅",
+      "category": "附属",
+      "campus": "南校区",
+      "levels": 2,
+      "height_m": 8.5,
+      "style": "connector",
+      "name_status": "待核实",
+      "evidence": {
+        "name": "D",
+        "footprint": "B",
+        "levels": "D",
+        "height": "D",
+        "facade": "D"
+      },
+      "sources": [
+        "OSM"
+      ],
+      "notes": "轮廓来自OSM杭州校区范围；正式名称/层数/高度未获图纸核实，采用中性编号与克制简化。 高度、层数、材质色为示意。",
+      "status": "待核实",
+      "way_id": 524345451,
+      "status_note": "待核实",
+      "category_schema": "附属"
+    },
+    "HZ-S-31": {
+      "id": "HZ-S-31",
+      "name": "教学主楼 A1",
+      "short_name": "教学主楼 A1",
+      "category": "教学楼",
+      "campus": "南校区",
+      "levels": 6,
+      "height_m": 24.6,
+      "style": "teaching_traditional",
+      "name_status": "公开介绍",
+      "evidence": {
+        "name": "B",
+        "footprint": "B",
+        "levels": "D",
+        "height": "D",
+        "facade": "C"
+      },
+      "sources": [
+        "S05",
+        "S07",
+        "S08",
+        "S09",
+        "S10"
+      ],
+      "notes": "对应位置图东列南排A1；官方位置图拓扑推定。",
+      "status": "推定",
+      "way_id": 524345449,
+      "status_note": "官方位置图拓扑推定",
+      "category_schema": "教学楼"
+    },
+    "HZ-S-32": {
+      "id": "HZ-S-32",
+      "name": "教学主楼 A2",
+      "short_name": "教学主楼 A2",
+      "category": "教学楼",
+      "campus": "南校区",
+      "levels": 6,
+      "height_m": 24.6,
+      "style": "teaching_traditional",
+      "name_status": "公开介绍",
+      "evidence": {
+        "name": "B",
+        "footprint": "B",
+        "levels": "D",
+        "height": "D",
+        "facade": "C"
+      },
+      "sources": [
+        "S05",
+        "S07",
+        "S08",
+        "S09",
+        "S10"
+      ],
+      "notes": "对应位置图西列南排A2；官方位置图拓扑推定。",
+      "status": "推定",
+      "way_id": 524345448,
+      "status_note": "官方位置图拓扑推定",
+      "category_schema": "教学楼"
+    },
+    "HZ-S-33": {
+      "id": "HZ-S-33",
+      "name": "南校区南门门卫室（推定）",
+      "short_name": "南校区南门门卫",
+      "category": "门卫",
+      "campus": "南校区",
+      "levels": 1,
+      "height_m": 4.5,
+      "style": "gatehouse",
+      "name_status": "地图线索",
+      "evidence": {
+        "name": "C",
+        "footprint": "B",
+        "levels": "D",
+        "height": "D",
+        "facade": "D"
+      },
+      "sources": [
+        "S05",
+        "S07",
+        "S08"
+      ],
+      "notes": "HZ-S-33为OSM南边界小轮廓（63㎡，约24.7×2.5m量级），位于官方明确的南校区南门（树人街8号）中轴入口；推定为门卫/传达室，形体按低矮门卫室示意，不主张实测。",
+      "status": "推定",
+      "way_id": 524345458,
+      "status_note": "公开位置图",
+      "category_schema": "附属"
+    },
+    "HZ-N-01": {
+      "id": "HZ-N-01",
+      "name": "致勤北楼（综合主楼）A座（推定）",
+      "short_name": "致勤北楼·A座",
+      "category": "学生宿舍",
+      "campus": "北校区",
+      "levels": 21,
+      "height_m": 75.6,
+      "style": "dorm_tower",
+      "name_status": "公开介绍",
+      "evidence": {
+        "name": "B",
+        "footprint": "B",
+        "levels": "B",
+        "height": "C",
+        "facade": "D"
+      },
+      "sources": [
+        "S06",
+        "S07",
+        "S14",
+        "S32"
+      ],
+      "notes": "官方2019-10-28消息：致勤北楼占地5800㎡、总建面39560㎡（地上34734/地下4825㎡）、地上21层地下1层、新增餐位800、公寓床位近2700。OSM北校区最北HZ-N-01+N-02+N-03总基底1743㎡，与34734/21≈1654㎡/层量级协调；推定为该楼组团。层高3.6m×21=75.6m为示意（未获总高），立面/材质为示意。 命名说明：A/B座仅为本模型对同一21层项目的体量区分，不是官方分楼名称，亦不等于致勤东楼/西楼；21层/规模来自S06项目总体，单座分翼为推定。",
+      "status": "推定",
+      "way_id": 524383325,
+      "status_note": "官方21层+组团推定",
+      "category_schema": "宿舍"
+    },
+    "HZ-N-02": {
+      "id": "HZ-N-02",
+      "name": "致勤北楼（综合主楼）B座（推定）",
+      "short_name": "致勤北楼·B座",
+      "category": "学生宿舍",
+      "campus": "北校区",
+      "levels": 21,
+      "height_m": 75.6,
+      "style": "dorm_tower",
+      "name_status": "公开介绍",
+      "evidence": {
+        "name": "B",
+        "footprint": "B",
+        "levels": "C",
+        "height": "C",
+        "facade": "D"
+      },
+      "sources": [
+        "S06",
+        "S07",
+        "S14",
+        "S32"
+      ],
+      "notes": "官方2019-10-28消息：致勤北楼占地5800㎡、总建面39560㎡（地上34734/地下4825㎡）、地上21层地下1层、新增餐位800、公寓床位近2700。OSM北校区最北HZ-N-01+N-02+N-03总基底1743㎡，与34734/21≈1654㎡/层量级协调；推定为该楼组团。层高3.6m×21=75.6m为示意（未获总高），立面/材质为示意。 命名说明：A/B座仅为本模型对同一21层项目的体量区分，不是官方分楼名称，亦不等于致勤东楼/西楼；21层/规模来自S06项目总体，单座分翼为推定。",
+      "status": "推定",
+      "way_id": 524383326,
+      "status_note": "官方21层+组团推定",
+      "category_schema": "宿舍"
+    },
+    "HZ-N-03": {
+      "id": "HZ-N-03",
+      "name": "致勤北楼入口裙房（推定）",
+      "short_name": "致勤北楼裙房",
+      "category": "附属",
+      "campus": "北校区",
+      "levels": 3,
+      "height_m": 13.0,
+      "style": "connector",
+      "name_status": "地图线索",
+      "evidence": {
+        "name": "C",
+        "footprint": "B",
+        "levels": "D",
+        "height": "D",
+        "facade": "D"
+      },
+      "sources": [
+        "S06",
+        "S07",
+        "S14"
+      ],
+      "notes": "OSM北端小轮廓（123㎡），与HZ-N-01/02相邻，推定为致勤北楼入口/裙房；无图纸，层数与高度为示意。",
+      "status": "推定",
+      "way_id": 524383327,
+      "status_note": "官方21层+组团推定",
+      "category_schema": "附属"
+    },
+    "HZ-N-04": {
+      "id": "HZ-N-04",
+      "name": "田径场西侧看台（位置图线索）",
+      "short_name": "田径场看台",
+      "category": "体育设施",
+      "campus": "北校区",
+      "levels": 2,
+      "height_m": 9.5,
+      "style": "grandstand",
+      "name_status": "地图线索",
+      "evidence": {
+        "name": "C",
+        "footprint": "B",
+        "levels": "D",
+        "height": "D",
+        "facade": "C"
+      },
+      "sources": [
+        "S07",
+        "S10",
+        "S16"
+      ],
+      "notes": "官方生活地图卡通把看台画在操场/体育馆旁；B底图HZ-N-04为紧邻OSM田径场西侧的长条看台轮廓（1388㎡）。仅单一卡通位置线索+形态推断，不主张实测尺寸/座位数/层数。",
+      "status": "推定",
+      "way_id": 524383299,
+      "status_note": "公开生活地图",
+      "category_schema": "体育"
+    },
+    "HZ-N-05": {
+      "id": "HZ-N-05",
+      "name": "体育馆",
+      "short_name": "体育馆",
+      "category": "体育建筑",
+      "campus": "北校区",
+      "levels": 4,
+      "height_m": 28.0,
+      "style": "arena",
+      "name_status": "公开介绍",
+      "evidence": {
+        "name": "B",
+        "footprint": "B",
+        "levels": "D",
+        "height": "D",
+        "facade": "C"
+      },
+      "sources": [
+        "S05",
+        "S07",
+        "S08",
+        "S10",
+        "S16"
+      ],
+      "notes": "官方生活地图把体育馆画在操场西侧，卫星中北校区东侧田径场西邻大跨圆形/拱形馆HZ-N-05，形体互证；层数/高度为示意。 高度、层数、材质色为示意。",
+      "status": "已核实形态",
+      "way_id": 524383324,
+      "status_note": "公开资料+形态互证",
+      "category_schema": "体育"
+    },
+    "HZ-N-06": {
+      "id": "HZ-N-06",
+      "name": "北校区生活服务楼06（待核）",
+      "short_name": "北校区生活服务楼06",
+      "category": "学生宿舍",
+      "campus": "北校区",
+      "levels": 5,
+      "height_m": 17.0,
+      "style": "dorm_service",
+      "name_status": "待核实",
+      "evidence": {
+        "name": "D",
+        "footprint": "B",
+        "levels": "D",
+        "height": "D",
+        "facade": "D"
+      },
+      "sources": [
+        "OSM"
+      ],
+      "notes": "轮廓来自OSM杭州校区范围；正式名称/层数/高度未获图纸核实，采用中性编号与克制简化。 高度、层数、材质色为示意。",
+      "status": "待核实",
+      "way_id": 524383330,
+      "status_note": "待核实",
+      "category_schema": "宿舍"
+    },
+    "HZ-N-07": {
+      "id": "HZ-N-07",
+      "name": "北校区教学辅助楼07（待核）",
+      "short_name": "北校区教学辅助楼07",
+      "category": "教学辅助",
+      "campus": "北校区",
+      "levels": 4,
+      "height_m": 15.0,
+      "style": "academic_traditional",
+      "name_status": "待核实",
+      "evidence": {
+        "name": "D",
+        "footprint": "B",
+        "levels": "D",
+        "height": "D",
+        "facade": "D"
+      },
+      "sources": [
+        "OSM"
+      ],
+      "notes": "轮廓来自OSM杭州校区范围；正式名称/层数/高度未获图纸核实，采用中性编号与克制简化。 高度、层数、材质色为示意。",
+      "status": "待核实",
+      "way_id": 524383331,
+      "status_note": "待核实",
+      "category_schema": "其他"
+    },
+    "HZ-N-08": {
+      "id": "HZ-N-08",
+      "name": "北校区附属用房08（待核）",
+      "short_name": "北校区附属用房08",
+      "category": "附属",
+      "campus": "北校区",
+      "levels": 1,
+      "height_m": 4.2,
+      "style": "ancillary",
+      "name_status": "待核实",
+      "evidence": {
+        "name": "D",
+        "footprint": "B",
+        "levels": "D",
+        "height": "D",
+        "facade": "D"
+      },
+      "sources": [
+        "OSM"
+      ],
+      "notes": "轮廓来自OSM杭州校区范围；正式名称/层数/高度未获图纸核实，采用中性编号与克制简化。 高度、层数、材质色为示意。",
+      "status": "待核实",
+      "way_id": 524383336,
+      "status_note": "待核实",
+      "category_schema": "附属"
+    },
+    "HZ-N-09": {
+      "id": "HZ-N-09",
+      "name": "北校区生活服务楼09（待核）",
+      "short_name": "北校区生活服务楼09",
+      "category": "生活服务",
+      "campus": "北校区",
+      "levels": 3,
+      "height_m": 11.0,
+      "style": "dorm_service",
+      "name_status": "待核实",
+      "evidence": {
+        "name": "D",
+        "footprint": "B",
+        "levels": "D",
+        "height": "D",
+        "facade": "D"
+      },
+      "sources": [
+        "OSM"
+      ],
+      "notes": "轮廓来自OSM杭州校区范围；正式名称/层数/高度未获图纸核实，采用中性编号与克制简化。 高度、层数、材质色为示意。",
+      "status": "待核实",
+      "way_id": 524383333,
+      "status_note": "待核实",
+      "category_schema": "其他"
+    },
+    "HZ-N-10": {
+      "id": "HZ-N-10",
+      "name": "北校区科研教学辅助楼10（待核）",
+      "short_name": "北校区科研教学辅助楼10",
+      "category": "科研辅助",
+      "campus": "北校区",
+      "levels": 5,
+      "height_m": 19.0,
+      "style": "academic_modern",
+      "name_status": "待核实",
+      "evidence": {
+        "name": "D",
+        "footprint": "B",
+        "levels": "D",
+        "height": "D",
+        "facade": "D"
+      },
+      "sources": [
+        "OSM"
+      ],
+      "notes": "轮廓来自OSM杭州校区范围；正式名称/层数/高度未获图纸核实，采用中性编号与克制简化。 高度、层数、材质色为示意。",
+      "status": "待核实",
+      "way_id": 524383338,
+      "status_note": "待核实",
+      "category_schema": "其他"
+    },
+    "HZ-N-11": {
+      "id": "HZ-N-11",
+      "name": "北校区附属用房11（待核）",
+      "short_name": "北校区附属用房11",
+      "category": "附属",
+      "campus": "北校区",
+      "levels": 1,
+      "height_m": 4.2,
+      "style": "ancillary",
+      "name_status": "待核实",
+      "evidence": {
+        "name": "D",
+        "footprint": "B",
+        "levels": "D",
+        "height": "D",
+        "facade": "D"
+      },
+      "sources": [
+        "OSM"
+      ],
+      "notes": "轮廓来自OSM杭州校区范围；正式名称/层数/高度未获图纸核实，采用中性编号与克制简化。 高度、层数、材质色为示意。",
+      "status": "待核实",
+      "way_id": 524383337,
+      "status_note": "待核实",
+      "category_schema": "附属"
+    },
+    "HZ-N-12": {
+      "id": "HZ-N-12",
+      "name": "北校区综合楼12（待核）",
+      "short_name": "北校区综合楼12",
+      "category": "教学辅助",
+      "campus": "北校区",
+      "levels": 6,
+      "height_m": 22.0,
+      "style": "academic_traditional",
+      "name_status": "待核实",
+      "evidence": {
+        "name": "D",
+        "footprint": "B",
+        "levels": "D",
+        "height": "D",
+        "facade": "D"
+      },
+      "sources": [
+        "OSM"
+      ],
+      "notes": "轮廓来自OSM杭州校区范围；正式名称/层数/高度未获图纸核实，采用中性编号与克制简化。 高度、层数、材质色为示意。",
+      "status": "待核实",
+      "way_id": 524383332,
+      "status_note": "待核实",
+      "category_schema": "其他"
+    },
+    "HZ-N-13": {
+      "id": "HZ-N-13",
+      "name": "北校区附属用房13（待核）",
+      "short_name": "北校区附属用房13",
+      "category": "附属",
+      "campus": "北校区",
+      "levels": 2,
+      "height_m": 8.0,
+      "style": "ancillary",
+      "name_status": "待核实",
+      "evidence": {
+        "name": "D",
+        "footprint": "B",
+        "levels": "D",
+        "height": "D",
+        "facade": "D"
+      },
+      "sources": [
+        "OSM"
+      ],
+      "notes": "轮廓来自OSM杭州校区范围；正式名称/层数/高度未获图纸核实，采用中性编号与克制简化。 高度、层数、材质色为示意。",
+      "status": "待核实",
+      "way_id": 524383339,
+      "status_note": "待核实",
+      "category_schema": "附属"
+    },
+    "HZ-N-14": {
+      "id": "HZ-N-14",
+      "name": "北校区生活服务楼14（待核）",
+      "short_name": "北校区生活服务楼14",
+      "category": "学生宿舍",
+      "campus": "北校区",
+      "levels": 4,
+      "height_m": 15.0,
+      "style": "dorm_service",
+      "name_status": "待核实",
+      "evidence": {
+        "name": "D",
+        "footprint": "B",
+        "levels": "D",
+        "height": "D",
+        "facade": "D"
+      },
+      "sources": [
+        "OSM"
+      ],
+      "notes": "轮廓来自OSM杭州校区范围；正式名称/层数/高度未获图纸核实，采用中性编号与克制简化。 高度、层数、材质色为示意。",
+      "status": "待核实",
+      "way_id": 524383334,
+      "status_note": "待核实",
+      "category_schema": "宿舍"
+    },
+    "HZ-N-15": {
+      "id": "HZ-N-15",
+      "name": "北校区南门门卫室（推定）",
+      "short_name": "北校区南门门卫",
+      "category": "门卫",
+      "campus": "北校区",
+      "levels": 1,
+      "height_m": 4.5,
+      "style": "gatehouse",
+      "name_status": "地图线索",
+      "evidence": {
+        "name": "C",
+        "footprint": "B",
+        "levels": "D",
+        "height": "D",
+        "facade": "D"
+      },
+      "sources": [
+        "S07",
+        "S08",
+        "S09"
+      ],
+      "notes": "HZ-N-15为OSM北边界小轮廓（166㎡），临舟山东路与北校区南门；推定为门卫/传达室，形体示意。",
+      "status": "推定",
+      "way_id": 524383313,
+      "status_note": "公开位置图",
+      "category_schema": "附属"
+    }
+  }
+}

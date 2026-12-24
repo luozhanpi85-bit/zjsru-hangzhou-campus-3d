@@ -1,0 +1,8072 @@
+{
+  "schema_version": "hz-buildings-1.0",
+  "title": "浙江树人学院杭州拱宸桥校区 OSM 建筑轮廓基线（南/北校区）",
+  "access_date": "2026-12-24",
+  "generated_at": "2026-12-24T21:38:07+08:00",
+  "disclaimer": "资料复原示意（非测绘）。仅 OSM 几何基线：楼名、类别、层数、高度均待核实。",
+  "origin": {
+    "lon": 120.15196745,
+    "lat": 30.3209689,
+    "local_m": [
+      0.0,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "name": "local_tangent_plane_equirectangular_approx",
+    "axes": "+X east, +Y north, +Z up",
+    "units": "m",
+    "origin_lon": 120.15196745,
+    "origin_lat": 30.3209689,
+    "formulas": {
+      "x_m": "(lon - origin_lon) * 111320 * cos(radians(origin_lat))",
+      "y_m": "(lat - origin_lat) * 110540",
+      "inverse_lon": "origin_lon + x_m / (111320 * cos(radians(origin_lat)))",
+      "inverse_lat": "origin_lat + y_m / 110540"
+    }
+  },
+  "count": 48,
+  "counts_by_campus": {
+    "北校区": 15,
+    "南校区": 33
+  },
+  "sort_rule": "各校区独立编号：centroid.lat 降序（北→南），同纬度 centroid.lon 升序（西→东），osm_way_id 升序兜底",
+  "ring_convention": "footprint/footprint_local_m/local_polygon 均为闭合环（first==last）、逆时针（CCW）；[lon,lat] 或 [x_m,y_m]",
+  "field_aliases": {
+    "way_id": "osm_way_id",
+    "local_polygon": "footprint_local_m（局部米制闭合环）",
+    "local_centroid": "centroid_local_m（局部米制质心 [x,y]）",
+    "footprint": "WGS84 闭合环 [[lon,lat],...]",
+    "centroid": "WGS84 质心 [lon,lat]"
+  },
+  "buildings": [
+    {
+      "id": "HZ-S-01",
+      "name": "南校区建筑 HZ-S-01（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "南校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.1489128,
+          30.3206485
+        ],
+        [
+          120.1492997,
+          30.3206831
+        ],
+        [
+          120.1493077,
+          30.3206433
+        ],
+        [
+          120.1495703,
+          30.3206658
+        ],
+        [
+          120.1495603,
+          30.3207229
+        ],
+        [
+          120.1495864,
+          30.3207264
+        ],
+        [
+          120.1495783,
+          30.3207818
+        ],
+        [
+          120.1492315,
+          30.3207575
+        ],
+        [
+          120.1492255,
+          30.3207904
+        ],
+        [
+          120.1489008,
+          30.3207627
+        ],
+        [
+          120.1489128,
+          30.3206485
+        ]
+      ],
+      "centroid": [
+        120.14924097,
+        30.32071742
+      ],
+      "area_m2": 792.27,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-524374094",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 524374094,
+      "osm_type": "way",
+      "osm_way_id": 524374094,
+      "osm_url": "https://www.openstreetmap.org/way/524374094",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 163.43,
+      "vertex_count": 10,
+      "bbox_wgs84": {
+        "min_lon": 120.1489008,
+        "min_lat": 30.3206433,
+        "max_lon": 120.1495864,
+        "max_lat": 30.3207904
+      },
+      "bbox_local_m": {
+        "min_x": -294.682,
+        "min_y": -35.992,
+        "max_x": -228.801,
+        "max_y": -19.731
+      },
+      "centroid_local_m": [
+        -261.995,
+        -27.798
+      ],
+      "footprint_local_m": [
+        [
+          -293.529,
+          -35.417
+        ],
+        [
+          -256.351,
+          -31.592
+        ],
+        [
+          -255.582,
+          -35.992
+        ],
+        [
+          -230.348,
+          -33.505
+        ],
+        [
+          -231.309,
+          -27.193
+        ],
+        [
+          -228.801,
+          -26.806
+        ],
+        [
+          -229.58,
+          -20.682
+        ],
+        [
+          -262.905,
+          -23.368
+        ],
+        [
+          -263.481,
+          -19.731
+        ],
+        [
+          -294.682,
+          -22.793
+        ],
+        [
+          -293.529,
+          -35.417
+        ]
+      ],
+      "local_centroid": [
+        -261.995,
+        -27.798
+      ],
+      "local_polygon": [
+        [
+          -293.529,
+          -35.417
+        ],
+        [
+          -256.351,
+          -31.592
+        ],
+        [
+          -255.582,
+          -35.992
+        ],
+        [
+          -230.348,
+          -33.505
+        ],
+        [
+          -231.309,
+          -27.193
+        ],
+        [
+          -228.801,
+          -26.806
+        ],
+        [
+          -229.58,
+          -20.682
+        ],
+        [
+          -262.905,
+          -23.368
+        ],
+        [
+          -263.481,
+          -19.731
+        ],
+        [
+          -294.682,
+          -22.793
+        ],
+        [
+          -293.529,
+          -35.417
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "cw"
+    },
+    {
+      "id": "HZ-S-02",
+      "name": "南校区建筑 HZ-S-02（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "南校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.1499619,
+          30.3206694
+        ],
+        [
+          120.150212,
+          30.3206971
+        ],
+        [
+          120.1502263,
+          30.3206247
+        ],
+        [
+          120.1504157,
+          30.3206416
+        ],
+        [
+          120.1503996,
+          30.3207727
+        ],
+        [
+          120.1502209,
+          30.3207619
+        ],
+        [
+          120.150212,
+          30.3207881
+        ],
+        [
+          120.1501298,
+          30.3207804
+        ],
+        [
+          120.1501352,
+          30.3207527
+        ],
+        [
+          120.1500494,
+          30.3207465
+        ],
+        [
+          120.1500405,
+          30.3207897
+        ],
+        [
+          120.1499351,
+          30.3207758
+        ],
+        [
+          120.1499619,
+          30.3206694
+        ]
+      ],
+      "centroid": [
+        120.15019721,
+        30.32071425
+      ],
+      "area_m2": 528.58,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-524374111",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 524374111,
+      "osm_type": "way",
+      "osm_way_id": 524374111,
+      "osm_url": "https://www.openstreetmap.org/way/524374111",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 131.91,
+      "vertex_count": 12,
+      "bbox_wgs84": {
+        "min_lon": 120.1499351,
+        "min_lat": 30.3206247,
+        "max_lon": 120.1504157,
+        "max_lat": 30.3207897
+      },
+      "bbox_local_m": {
+        "min_x": -195.294,
+        "min_y": -38.048,
+        "max_x": -149.112,
+        "max_y": -19.809
+      },
+      "centroid_local_m": [
+        -170.107,
+        -28.149
+      ],
+      "footprint_local_m": [
+        [
+          -192.719,
+          -33.107
+        ],
+        [
+          -168.686,
+          -30.045
+        ],
+        [
+          -167.312,
+          -38.048
+        ],
+        [
+          -149.112,
+          -36.18
+        ],
+        [
+          -150.659,
+          -21.688
+        ],
+        [
+          -167.831,
+          -22.882
+        ],
+        [
+          -168.686,
+          -19.986
+        ],
+        [
+          -176.585,
+          -20.837
+        ],
+        [
+          -176.066,
+          -23.899
+        ],
+        [
+          -184.31,
+          -24.584
+        ],
+        [
+          -185.166,
+          -19.809
+        ],
+        [
+          -195.294,
+          -21.345
+        ],
+        [
+          -192.719,
+          -33.107
+        ]
+      ],
+      "local_centroid": [
+        -170.107,
+        -28.149
+      ],
+      "local_polygon": [
+        [
+          -192.719,
+          -33.107
+        ],
+        [
+          -168.686,
+          -30.045
+        ],
+        [
+          -167.312,
+          -38.048
+        ],
+        [
+          -149.112,
+          -36.18
+        ],
+        [
+          -150.659,
+          -21.688
+        ],
+        [
+          -167.831,
+          -22.882
+        ],
+        [
+          -168.686,
+          -19.986
+        ],
+        [
+          -176.585,
+          -20.837
+        ],
+        [
+          -176.066,
+          -23.899
+        ],
+        [
+          -184.31,
+          -24.584
+        ],
+        [
+          -185.166,
+          -19.809
+        ],
+        [
+          -195.294,
+          -21.345
+        ],
+        [
+          -192.719,
+          -33.107
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "cw"
+    },
+    {
+      "id": "HZ-S-03",
+      "name": "南校区建筑 HZ-S-03（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "南校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.1518467,
+          30.3206625
+        ],
+        [
+          120.1521644,
+          30.3206556
+        ],
+        [
+          120.1521644,
+          30.3207677
+        ],
+        [
+          120.1518387,
+          30.3207694
+        ],
+        [
+          120.1518467,
+          30.3206625
+        ]
+      ],
+      "centroid": [
+        120.15200484,
+        30.32071402
+      ],
+      "area_m2": 373.99,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-524374118",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 524374118,
+      "osm_type": "way",
+      "osm_way_id": 524374118,
+      "osm_url": "https://www.openstreetmap.org/way/524374118",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 86.07,
+      "vertex_count": 4,
+      "bbox_wgs84": {
+        "min_lon": 120.1518387,
+        "min_lat": 30.3206556,
+        "max_lon": 120.1521644,
+        "max_lat": 30.3207694
+      },
+      "bbox_local_m": {
+        "min_x": -12.372,
+        "min_y": -34.632,
+        "max_x": 18.925,
+        "max_y": -22.053
+      },
+      "centroid_local_m": [
+        3.593,
+        -28.175
+      ],
+      "footprint_local_m": [
+        [
+          -11.603,
+          -33.869
+        ],
+        [
+          18.925,
+          -34.632
+        ],
+        [
+          18.925,
+          -22.241
+        ],
+        [
+          -12.372,
+          -22.053
+        ],
+        [
+          -11.603,
+          -33.869
+        ]
+      ],
+      "local_centroid": [
+        3.593,
+        -28.175
+      ],
+      "local_polygon": [
+        [
+          -11.603,
+          -33.869
+        ],
+        [
+          18.925,
+          -34.632
+        ],
+        [
+          18.925,
+          -22.241
+        ],
+        [
+          -12.372,
+          -22.053
+        ],
+        [
+          -11.603,
+          -33.869
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "cw"
+    },
+    {
+      "id": "HZ-S-04",
+      "name": "南校区建筑 HZ-S-04（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "南校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.1486812,
+          30.3204224
+        ],
+        [
+          120.1487945,
+          30.3204243
+        ],
+        [
+          120.148799,
+          30.3208003
+        ],
+        [
+          120.1486879,
+          30.3208041
+        ],
+        [
+          120.1486812,
+          30.3204224
+        ]
+      ],
+      "centroid": [
+        120.1487405,
+        30.32061218
+      ],
+      "area_m2": 451.57,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-524374095",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 524374095,
+      "osm_type": "way",
+      "osm_way_id": 524374095,
+      "osm_url": "https://www.openstreetmap.org/way/524374095",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 105.34,
+      "vertex_count": 4,
+      "bbox_wgs84": {
+        "min_lon": 120.1486812,
+        "min_lat": 30.3204224,
+        "max_lon": 120.148799,
+        "max_lat": 30.3208041
+      },
+      "bbox_local_m": {
+        "min_x": -315.784,
+        "min_y": -60.41,
+        "max_x": -304.465,
+        "max_y": -18.217
+      },
+      "centroid_local_m": [
+        -310.086,
+        -39.432
+      ],
+      "footprint_local_m": [
+        [
+          -315.784,
+          -60.41
+        ],
+        [
+          -304.897,
+          -60.2
+        ],
+        [
+          -304.465,
+          -18.637
+        ],
+        [
+          -315.141,
+          -18.217
+        ],
+        [
+          -315.784,
+          -60.41
+        ]
+      ],
+      "local_centroid": [
+        -310.086,
+        -39.432
+      ],
+      "local_polygon": [
+        [
+          -315.784,
+          -60.41
+        ],
+        [
+          -304.897,
+          -60.2
+        ],
+        [
+          -304.465,
+          -18.637
+        ],
+        [
+          -315.141,
+          -18.217
+        ],
+        [
+          -315.784,
+          -60.41
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "cw"
+    },
+    {
+      "id": "HZ-S-05",
+      "name": "南校区建筑 HZ-S-05（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "南校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.1543681,
+          30.3205434
+        ],
+        [
+          120.1546846,
+          30.3205434
+        ],
+        [
+          120.1546822,
+          30.3206605
+        ],
+        [
+          120.1543634,
+          30.3206666
+        ],
+        [
+          120.1543681,
+          30.3205434
+        ]
+      ],
+      "centroid": [
+        120.15452323,
+        30.32060355
+      ],
+      "area_m2": 405.28,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-524374129",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 524374129,
+      "osm_type": "way",
+      "osm_way_id": 524374129,
+      "osm_url": "https://www.openstreetmap.org/way/524374129",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 87.63,
+      "vertex_count": 4,
+      "bbox_wgs84": {
+        "min_lon": 120.1543634,
+        "min_lat": 30.3205434,
+        "max_lon": 120.1546846,
+        "max_lat": 30.3206666
+      },
+      "bbox_local_m": {
+        "min_x": 230.233,
+        "min_y": -47.035,
+        "max_x": 261.098,
+        "max_y": -33.416
+      },
+      "centroid_local_m": [
+        245.592,
+        -40.385
+      ],
+      "footprint_local_m": [
+        [
+          230.685,
+          -47.035
+        ],
+        [
+          261.098,
+          -47.035
+        ],
+        [
+          260.867,
+          -34.091
+        ],
+        [
+          230.233,
+          -33.416
+        ],
+        [
+          230.685,
+          -47.035
+        ]
+      ],
+      "local_centroid": [
+        245.592,
+        -40.385
+      ],
+      "local_polygon": [
+        [
+          230.685,
+          -47.035
+        ],
+        [
+          261.098,
+          -47.035
+        ],
+        [
+          260.867,
+          -34.091
+        ],
+        [
+          230.233,
+          -33.416
+        ],
+        [
+          230.685,
+          -47.035
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "cw"
+    },
+    {
+      "id": "HZ-S-06",
+      "name": "南校区建筑 HZ-S-06（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "南校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.1538923,
+          30.320527
+        ],
+        [
+          120.1540351,
+          30.3205249
+        ],
+        [
+          120.1540279,
+          30.3206399
+        ],
+        [
+          120.1538947,
+          30.3206358
+        ],
+        [
+          120.1538923,
+          30.320527
+        ]
+      ],
+      "centroid": [
+        120.15396316,
+        30.32058127
+      ],
+      "area_m2": 164.05,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-524374128",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 524374128,
+      "osm_type": "way",
+      "osm_way_id": 524374128,
+      "osm_url": "https://www.openstreetmap.org/way/524374128",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 51.29,
+      "vertex_count": 4,
+      "bbox_wgs84": {
+        "min_lon": 120.1538923,
+        "min_lat": 30.3205249,
+        "max_lon": 120.1540351,
+        "max_lat": 30.3206399
+      },
+      "bbox_local_m": {
+        "min_x": 184.964,
+        "min_y": -49.08,
+        "max_x": 198.686,
+        "max_y": -36.368
+      },
+      "centroid_local_m": [
+        191.773,
+        -42.849
+      ],
+      "footprint_local_m": [
+        [
+          184.964,
+          -48.848
+        ],
+        [
+          198.686,
+          -49.08
+        ],
+        [
+          197.994,
+          -36.368
+        ],
+        [
+          185.195,
+          -36.821
+        ],
+        [
+          184.964,
+          -48.848
+        ]
+      ],
+      "local_centroid": [
+        191.773,
+        -42.849
+      ],
+      "local_polygon": [
+        [
+          184.964,
+          -48.848
+        ],
+        [
+          198.686,
+          -49.08
+        ],
+        [
+          197.994,
+          -36.368
+        ],
+        [
+          185.195,
+          -36.821
+        ],
+        [
+          184.964,
+          -48.848
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "cw"
+    },
+    {
+      "id": "HZ-S-07",
+      "name": "南校区建筑 HZ-S-07（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "南校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.1547607,
+          30.3203976
+        ],
+        [
+          120.1548606,
+          30.3203996
+        ],
+        [
+          120.1548606,
+          30.3205003
+        ],
+        [
+          120.15507,
+          30.3204982
+        ],
+        [
+          120.1550676,
+          30.3206605
+        ],
+        [
+          120.1547607,
+          30.3206646
+        ],
+        [
+          120.1547607,
+          30.3203976
+        ]
+      ],
+      "centroid": [
+        120.15489697,
+        30.32055883
+      ],
+      "area_m2": 641.19,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-524374132",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 524374132,
+      "osm_type": "way",
+      "osm_way_id": 524374132,
+      "osm_url": "https://www.openstreetmap.org/way/524374132",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 117.81,
+      "vertex_count": 6,
+      "bbox_wgs84": {
+        "min_lon": 120.1547607,
+        "min_lat": 30.3203976,
+        "max_lon": 120.15507,
+        "max_lat": 30.3206646
+      },
+      "bbox_local_m": {
+        "min_x": 268.411,
+        "min_y": -63.152,
+        "max_x": 298.132,
+        "max_y": -33.637
+      },
+      "centroid_local_m": [
+        281.505,
+        -45.329
+      ],
+      "footprint_local_m": [
+        [
+          268.411,
+          -63.152
+        ],
+        [
+          278.01,
+          -62.93
+        ],
+        [
+          278.01,
+          -51.799
+        ],
+        [
+          298.132,
+          -52.031
+        ],
+        [
+          297.902,
+          -34.091
+        ],
+        [
+          268.411,
+          -33.637
+        ],
+        [
+          268.411,
+          -63.152
+        ]
+      ],
+      "local_centroid": [
+        281.505,
+        -45.329
+      ],
+      "local_polygon": [
+        [
+          268.411,
+          -63.152
+        ],
+        [
+          278.01,
+          -62.93
+        ],
+        [
+          278.01,
+          -51.799
+        ],
+        [
+          298.132,
+          -52.031
+        ],
+        [
+          297.902,
+          -34.091
+        ],
+        [
+          268.411,
+          -33.637
+        ],
+        [
+          268.411,
+          -63.152
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "cw"
+    },
+    {
+      "id": "HZ-S-08",
+      "name": "南校区建筑 HZ-S-08（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "南校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.1513493,
+          30.3207815
+        ],
+        [
+          120.1513493,
+          30.3206608
+        ],
+        [
+          120.151595,
+          30.3206539
+        ],
+        [
+          120.151591,
+          30.3204625
+        ],
+        [
+          120.1513333,
+          30.3204608
+        ],
+        [
+          120.1513293,
+          30.3203435
+        ],
+        [
+          120.1517826,
+          30.32034
+        ],
+        [
+          120.1517848,
+          30.3207677
+        ],
+        [
+          120.1513493,
+          30.3207815
+        ]
+      ],
+      "centroid": [
+        120.15159419,
+        30.3205555
+      ],
+      "area_m2": 1513.67,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-524374116",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 524374116,
+      "osm_type": "way",
+      "osm_way_id": 524374116,
+      "osm_url": "https://www.openstreetmap.org/way/524374116",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 228.58,
+      "vertex_count": 8,
+      "bbox_wgs84": {
+        "min_lon": 120.1513293,
+        "min_lat": 30.32034,
+        "max_lon": 120.1517848,
+        "max_lat": 30.3207815
+      },
+      "bbox_local_m": {
+        "min_x": -61.322,
+        "min_y": -69.519,
+        "max_x": -17.551,
+        "max_y": -20.715
+      },
+      "centroid_local_m": [
+        -35.867,
+        -45.698
+      ],
+      "footprint_local_m": [
+        [
+          -59.4,
+          -20.715
+        ],
+        [
+          -59.4,
+          -34.057
+        ],
+        [
+          -35.79,
+          -34.82
+        ],
+        [
+          -36.174,
+          -55.977
+        ],
+        [
+          -60.937,
+          -56.165
+        ],
+        [
+          -61.322,
+          -69.132
+        ],
+        [
+          -17.763,
+          -69.519
+        ],
+        [
+          -17.551,
+          -22.241
+        ],
+        [
+          -59.4,
+          -20.715
+        ]
+      ],
+      "local_centroid": [
+        -35.867,
+        -45.698
+      ],
+      "local_polygon": [
+        [
+          -59.4,
+          -20.715
+        ],
+        [
+          -59.4,
+          -34.057
+        ],
+        [
+          -35.79,
+          -34.82
+        ],
+        [
+          -36.174,
+          -55.977
+        ],
+        [
+          -60.937,
+          -56.165
+        ],
+        [
+          -61.322,
+          -69.132
+        ],
+        [
+          -17.763,
+          -69.519
+        ],
+        [
+          -17.551,
+          -22.241
+        ],
+        [
+          -59.4,
+          -20.715
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "ccw"
+    },
+    {
+      "id": "HZ-S-09",
+      "name": "南校区建筑 HZ-S-09（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "南校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.1529669,
+          30.3204275
+        ],
+        [
+          120.1534513,
+          30.3204209
+        ],
+        [
+          120.1534539,
+          30.3206366
+        ],
+        [
+          120.1529592,
+          30.3206454
+        ],
+        [
+          120.1529669,
+          30.3204275
+        ]
+      ],
+      "centroid": [
+        120.15320744,
+        30.32053299
+      ],
+      "area_m2": 1127.16,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-524374124",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 524374124,
+      "osm_type": "way",
+      "osm_way_id": 524374124,
+      "osm_url": "https://www.openstreetmap.org/way/524374124",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 142.04,
+      "vertex_count": 4,
+      "bbox_wgs84": {
+        "min_lon": 120.1529592,
+        "min_lat": 30.3204209,
+        "max_lon": 120.1534539,
+        "max_lat": 30.3206454
+      },
+      "bbox_local_m": {
+        "min_x": 95.3,
+        "min_y": -60.576,
+        "max_x": 142.837,
+        "max_y": -35.76
+      },
+      "centroid_local_m": [
+        119.154,
+        -48.186
+      ],
+      "footprint_local_m": [
+        [
+          96.04,
+          -59.846
+        ],
+        [
+          142.587,
+          -60.576
+        ],
+        [
+          142.837,
+          -36.732
+        ],
+        [
+          95.3,
+          -35.76
+        ],
+        [
+          96.04,
+          -59.846
+        ]
+      ],
+      "local_centroid": [
+        119.154,
+        -48.186
+      ],
+      "local_polygon": [
+        [
+          96.04,
+          -59.846
+        ],
+        [
+          142.587,
+          -60.576
+        ],
+        [
+          142.837,
+          -36.732
+        ],
+        [
+          95.3,
+          -35.76
+        ],
+        [
+          96.04,
+          -59.846
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "cw"
+    },
+    {
+      "id": "HZ-S-10",
+      "name": "南校区建筑 HZ-S-10（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "南校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.1505837,
+          30.3207018
+        ],
+        [
+          120.1505837,
+          30.3205815
+        ],
+        [
+          120.1505533,
+          30.3205506
+        ],
+        [
+          120.150539,
+          30.3205167
+        ],
+        [
+          120.1505444,
+          30.3204812
+        ],
+        [
+          120.1505622,
+          30.3204504
+        ],
+        [
+          120.1505926,
+          30.320418
+        ],
+        [
+          120.1505908,
+          30.3203254
+        ],
+        [
+          120.150598,
+          30.3203131
+        ],
+        [
+          120.1511483,
+          30.3203007
+        ],
+        [
+          120.1512126,
+          30.3203115
+        ],
+        [
+          120.1512305,
+          30.3203362
+        ],
+        [
+          120.1512341,
+          30.3203563
+        ],
+        [
+          120.1512019,
+          30.3203948
+        ],
+        [
+          120.1511983,
+          30.3205892
+        ],
+        [
+          120.1512198,
+          30.3206123
+        ],
+        [
+          120.1512323,
+          30.3206432
+        ],
+        [
+          120.1512037,
+          30.3206879
+        ],
+        [
+          120.1511447,
+          30.3206941
+        ],
+        [
+          120.1505837,
+          30.3207018
+        ]
+      ],
+      "centroid": [
+        120.15089222,
+        30.32050246
+      ],
+      "area_m2": 2632.85,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-524374113",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 524374113,
+      "osm_type": "way",
+      "osm_way_id": 524374113,
+      "osm_url": "https://www.openstreetmap.org/way/524374113",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 209.54,
+      "vertex_count": 19,
+      "bbox_wgs84": {
+        "min_lon": 120.150539,
+        "min_lat": 30.3203007,
+        "max_lon": 120.1512341,
+        "max_lat": 30.3207018
+      },
+      "bbox_local_m": {
+        "min_x": -137.264,
+        "min_y": -73.863,
+        "max_x": -70.47,
+        "max_y": -29.525
+      },
+      "centroid_local_m": [
+        -103.322,
+        -51.56
+      ],
+      "footprint_local_m": [
+        [
+          -132.968,
+          -29.525
+        ],
+        [
+          -132.968,
+          -42.823
+        ],
+        [
+          -135.889,
+          -46.239
+        ],
+        [
+          -137.264,
+          -49.986
+        ],
+        [
+          -136.745,
+          -53.91
+        ],
+        [
+          -135.034,
+          -57.315
+        ],
+        [
+          -132.113,
+          -60.896
+        ],
+        [
+          -132.286,
+          -71.132
+        ],
+        [
+          -131.594,
+          -72.492
+        ],
+        [
+          -78.714,
+          -73.863
+        ],
+        [
+          -72.536,
+          -72.669
+        ],
+        [
+          -70.815,
+          -69.939
+        ],
+        [
+          -70.47,
+          -67.717
+        ],
+        [
+          -73.564,
+          -63.461
+        ],
+        [
+          -73.91,
+          -41.972
+        ],
+        [
+          -71.844,
+          -39.419
+        ],
+        [
+          -70.642,
+          -36.003
+        ],
+        [
+          -73.391,
+          -31.062
+        ],
+        [
+          -79.06,
+          -30.376
+        ],
+        [
+          -132.968,
+          -29.525
+        ]
+      ],
+      "local_centroid": [
+        -103.322,
+        -51.56
+      ],
+      "local_polygon": [
+        [
+          -132.968,
+          -29.525
+        ],
+        [
+          -132.968,
+          -42.823
+        ],
+        [
+          -135.889,
+          -46.239
+        ],
+        [
+          -137.264,
+          -49.986
+        ],
+        [
+          -136.745,
+          -53.91
+        ],
+        [
+          -135.034,
+          -57.315
+        ],
+        [
+          -132.113,
+          -60.896
+        ],
+        [
+          -132.286,
+          -71.132
+        ],
+        [
+          -131.594,
+          -72.492
+        ],
+        [
+          -78.714,
+          -73.863
+        ],
+        [
+          -72.536,
+          -72.669
+        ],
+        [
+          -70.815,
+          -69.939
+        ],
+        [
+          -70.47,
+          -67.717
+        ],
+        [
+          -73.564,
+          -63.461
+        ],
+        [
+          -73.91,
+          -41.972
+        ],
+        [
+          -71.844,
+          -39.419
+        ],
+        [
+          -70.642,
+          -36.003
+        ],
+        [
+          -73.391,
+          -31.062
+        ],
+        [
+          -79.06,
+          -30.376
+        ],
+        [
+          -132.968,
+          -29.525
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "ccw"
+    },
+    {
+      "id": "HZ-S-11",
+      "name": "南校区建筑 HZ-S-11（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "南校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.1521943,
+          30.3205639
+        ],
+        [
+          120.1521943,
+          30.3204275
+        ],
+        [
+          120.1528139,
+          30.3204231
+        ],
+        [
+          120.1528113,
+          30.3205595
+        ],
+        [
+          120.1521943,
+          30.3205639
+        ]
+      ],
+      "centroid": [
+        120.15250344,
+        30.32049345
+      ],
+      "area_m2": 895.76,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-524374122",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 524374122,
+      "osm_type": "way",
+      "osm_way_id": 524374122,
+      "osm_url": "https://www.openstreetmap.org/way/524374122",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 148.99,
+      "vertex_count": 4,
+      "bbox_wgs84": {
+        "min_lon": 120.1521943,
+        "min_lat": 30.3204231,
+        "max_lon": 120.1528139,
+        "max_lat": 30.3205639
+      },
+      "bbox_local_m": {
+        "min_x": 21.799,
+        "min_y": -60.333,
+        "max_x": 81.338,
+        "max_y": -44.769
+      },
+      "centroid_local_m": [
+        51.505,
+        -52.556
+      ],
+      "footprint_local_m": [
+        [
+          21.799,
+          -44.769
+        ],
+        [
+          21.799,
+          -59.846
+        ],
+        [
+          81.338,
+          -60.333
+        ],
+        [
+          81.088,
+          -45.255
+        ],
+        [
+          21.799,
+          -44.769
+        ]
+      ],
+      "local_centroid": [
+        51.505,
+        -52.556
+      ],
+      "local_polygon": [
+        [
+          21.799,
+          -44.769
+        ],
+        [
+          21.799,
+          -59.846
+        ],
+        [
+          81.338,
+          -60.333
+        ],
+        [
+          81.088,
+          -45.255
+        ],
+        [
+          21.799,
+          -44.769
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "ccw"
+    },
+    {
+      "id": "HZ-S-12",
+      "name": "南校区建筑 HZ-S-12（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "南校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.1543895,
+          30.3203586
+        ],
+        [
+          120.154656,
+          30.3203565
+        ],
+        [
+          120.1546608,
+          30.3204736
+        ],
+        [
+          120.1543872,
+          30.3204736
+        ],
+        [
+          120.1543895,
+          30.3203586
+        ]
+      ],
+      "centroid": [
+        120.15452379,
+        30.32041583
+      ],
+      "area_m2": 332.9,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-524374131",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 524374131,
+      "osm_type": "way",
+      "osm_way_id": 524374131,
+      "osm_url": "https://www.openstreetmap.org/way/524374131",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 77.57,
+      "vertex_count": 4,
+      "bbox_wgs84": {
+        "min_lon": 120.1543872,
+        "min_lat": 30.3203565,
+        "max_lon": 120.1546608,
+        "max_lat": 30.3204736
+      },
+      "bbox_local_m": {
+        "min_x": 232.52,
+        "min_y": -67.695,
+        "max_x": 258.811,
+        "max_y": -54.75
+      },
+      "centroid_local_m": [
+        245.645,
+        -61.137
+      ],
+      "footprint_local_m": [
+        [
+          232.741,
+          -67.463
+        ],
+        [
+          258.35,
+          -67.695
+        ],
+        [
+          258.811,
+          -54.75
+        ],
+        [
+          232.52,
+          -54.75
+        ],
+        [
+          232.741,
+          -67.463
+        ]
+      ],
+      "local_centroid": [
+        245.645,
+        -61.137
+      ],
+      "local_polygon": [
+        [
+          232.741,
+          -67.463
+        ],
+        [
+          258.35,
+          -67.695
+        ],
+        [
+          258.811,
+          -54.75
+        ],
+        [
+          232.52,
+          -54.75
+        ],
+        [
+          232.741,
+          -67.463
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "cw"
+    },
+    {
+      "id": "HZ-S-13",
+      "name": "南校区建筑 HZ-S-13（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "南校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.1494817,
+          30.3202613
+        ],
+        [
+          120.1502766,
+          30.3203404
+        ],
+        [
+          120.1502516,
+          30.320494
+        ],
+        [
+          120.1494623,
+          30.320422
+        ],
+        [
+          120.1494817,
+          30.3202613
+        ]
+      ],
+      "centroid": [
+        120.14986534,
+        30.32037906
+      ],
+      "area_m2": 1340.04,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-524374092",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 524374092,
+      "osm_type": "way",
+      "osm_way_id": 524374092,
+      "osm_url": "https://www.openstreetmap.org/way/524374092",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 188.15,
+      "vertex_count": 4,
+      "bbox_wgs84": {
+        "min_lon": 120.1494623,
+        "min_lat": 30.3202613,
+        "max_lon": 120.1502766,
+        "max_lat": 30.320494
+      },
+      "bbox_local_m": {
+        "min_x": -240.726,
+        "min_y": -78.218,
+        "max_x": -162.478,
+        "max_y": -52.495
+      },
+      "centroid_local_m": [
+        -201.997,
+        -65.201
+      ],
+      "footprint_local_m": [
+        [
+          -238.862,
+          -78.218
+        ],
+        [
+          -162.478,
+          -69.474
+        ],
+        [
+          -164.881,
+          -52.495
+        ],
+        [
+          -240.726,
+          -60.454
+        ],
+        [
+          -238.862,
+          -78.218
+        ]
+      ],
+      "local_centroid": [
+        -201.997,
+        -65.201
+      ],
+      "local_polygon": [
+        [
+          -238.862,
+          -78.218
+        ],
+        [
+          -162.478,
+          -69.474
+        ],
+        [
+          -164.881,
+          -52.495
+        ],
+        [
+          -240.726,
+          -60.454
+        ],
+        [
+          -238.862,
+          -78.218
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "cw"
+    },
+    {
+      "id": "HZ-S-14",
+      "name": "南校区建筑 HZ-S-14（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "南校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.1536544,
+          30.3200012
+        ],
+        [
+          120.153909,
+          30.3200012
+        ],
+        [
+          120.1539066,
+          30.3200423
+        ],
+        [
+          120.1541778,
+          30.3200382
+        ],
+        [
+          120.154173,
+          30.3201429
+        ],
+        [
+          120.1542444,
+          30.320145
+        ],
+        [
+          120.154242,
+          30.3202436
+        ],
+        [
+          120.154311,
+          30.3202436
+        ],
+        [
+          120.154311,
+          30.3202826
+        ],
+        [
+          120.1540565,
+          30.3202908
+        ],
+        [
+          120.1540612,
+          30.3201963
+        ],
+        [
+          120.1537781,
+          30.3202004
+        ],
+        [
+          120.1537805,
+          30.3202785
+        ],
+        [
+          120.1538209,
+          30.3202764
+        ],
+        [
+          120.1538162,
+          30.3206995
+        ],
+        [
+          120.1536354,
+          30.3207056
+        ],
+        [
+          120.1536544,
+          30.3200012
+        ]
+      ],
+      "centroid": [
+        120.15385744,
+        30.32027285
+      ],
+      "area_m2": 2139.66,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-524374126",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 524374126,
+      "osm_type": "way",
+      "osm_way_id": 524374126,
+      "osm_url": "https://www.openstreetmap.org/way/524374126",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 312.07,
+      "vertex_count": 16,
+      "bbox_wgs84": {
+        "min_lon": 120.1536354,
+        "min_lat": 30.3200012,
+        "max_lon": 120.154311,
+        "max_lat": 30.3207056
+      },
+      "bbox_local_m": {
+        "min_x": 160.278,
+        "min_y": -106.97,
+        "max_x": 225.198,
+        "max_y": -29.105
+      },
+      "centroid_local_m": [
+        181.614,
+        -76.942
+      ],
+      "footprint_local_m": [
+        [
+          162.103,
+          -106.97
+        ],
+        [
+          186.569,
+          -106.97
+        ],
+        [
+          186.338,
+          -102.426
+        ],
+        [
+          212.398,
+          -102.88
+        ],
+        [
+          211.937,
+          -91.306
+        ],
+        [
+          218.798,
+          -91.074
+        ],
+        [
+          218.567,
+          -80.175
+        ],
+        [
+          225.198,
+          -80.175
+        ],
+        [
+          225.198,
+          -75.864
+        ],
+        [
+          200.742,
+          -74.957
+        ],
+        [
+          201.194,
+          -85.403
+        ],
+        [
+          173.99,
+          -84.95
+        ],
+        [
+          174.221,
+          -76.317
+        ],
+        [
+          178.103,
+          -76.549
+        ],
+        [
+          177.651,
+          -29.779
+        ],
+        [
+          160.278,
+          -29.105
+        ],
+        [
+          162.103,
+          -106.97
+        ]
+      ],
+      "local_centroid": [
+        181.614,
+        -76.942
+      ],
+      "local_polygon": [
+        [
+          162.103,
+          -106.97
+        ],
+        [
+          186.569,
+          -106.97
+        ],
+        [
+          186.338,
+          -102.426
+        ],
+        [
+          212.398,
+          -102.88
+        ],
+        [
+          211.937,
+          -91.306
+        ],
+        [
+          218.798,
+          -91.074
+        ],
+        [
+          218.567,
+          -80.175
+        ],
+        [
+          225.198,
+          -80.175
+        ],
+        [
+          225.198,
+          -75.864
+        ],
+        [
+          200.742,
+          -74.957
+        ],
+        [
+          201.194,
+          -85.403
+        ],
+        [
+          173.99,
+          -84.95
+        ],
+        [
+          174.221,
+          -76.317
+        ],
+        [
+          178.103,
+          -76.549
+        ],
+        [
+          177.651,
+          -29.779
+        ],
+        [
+          160.278,
+          -29.105
+        ],
+        [
+          162.103,
+          -106.97
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "cw"
+    },
+    {
+      "id": "HZ-S-15",
+      "name": "南校区建筑 HZ-S-15（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "南校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.1547485,
+          30.3201732
+        ],
+        [
+          120.1551014,
+          30.3201753
+        ],
+        [
+          120.155099,
+          30.3203086
+        ],
+        [
+          120.1547559,
+          30.3203086
+        ],
+        [
+          120.1547485,
+          30.3201732
+        ]
+      ],
+      "centroid": [
+        120.15492575,
+        30.32024111
+      ],
+      "area_m2": 496.59,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-524374133",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 524374133,
+      "osm_type": "way",
+      "osm_way_id": 524374133,
+      "osm_url": "https://www.openstreetmap.org/way/524374133",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 96.6,
+      "vertex_count": 4,
+      "bbox_wgs84": {
+        "min_lon": 120.1547485,
+        "min_lat": 30.3201732,
+        "max_lon": 120.1551014,
+        "max_lat": 30.3203086
+      },
+      "bbox_local_m": {
+        "min_x": 267.238,
+        "min_y": -87.957,
+        "max_x": 301.15,
+        "max_y": -72.99
+      },
+      "centroid_local_m": [
+        284.271,
+        -80.45
+      ],
+      "footprint_local_m": [
+        [
+          267.238,
+          -87.957
+        ],
+        [
+          301.15,
+          -87.725
+        ],
+        [
+          300.919,
+          -72.99
+        ],
+        [
+          267.949,
+          -72.99
+        ],
+        [
+          267.238,
+          -87.957
+        ]
+      ],
+      "local_centroid": [
+        284.271,
+        -80.45
+      ],
+      "local_polygon": [
+        [
+          267.238,
+          -87.957
+        ],
+        [
+          301.15,
+          -87.725
+        ],
+        [
+          300.919,
+          -72.99
+        ],
+        [
+          267.949,
+          -72.99
+        ],
+        [
+          267.238,
+          -87.957
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "cw"
+    },
+    {
+      "id": "HZ-S-16",
+      "name": "南校区建筑 HZ-S-16（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "南校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.1489644,
+          30.320008
+        ],
+        [
+          120.1493443,
+          30.3200475
+        ],
+        [
+          120.1493301,
+          30.3201659
+        ],
+        [
+          120.1489358,
+          30.3201314
+        ],
+        [
+          120.1489644,
+          30.320008
+        ]
+      ],
+      "centroid": [
+        120.14914192,
+        30.32008839
+      ],
+      "area_m2": 505.53,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-536283067",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 536283067,
+      "osm_type": "way",
+      "osm_way_id": 536283067,
+      "osm_url": "https://www.openstreetmap.org/way/536283067",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 101.92,
+      "vertex_count": 4,
+      "bbox_wgs84": {
+        "min_lon": 120.1489358,
+        "min_lat": 30.320008,
+        "max_lon": 120.1493443,
+        "max_lat": 30.3201659
+      },
+      "bbox_local_m": {
+        "min_x": -291.319,
+        "min_y": -106.218,
+        "max_x": -252.065,
+        "max_y": -88.764
+      },
+      "centroid_local_m": [
+        -271.513,
+        -97.332
+      ],
+      "footprint_local_m": [
+        [
+          -288.571,
+          -106.218
+        ],
+        [
+          -252.065,
+          -101.852
+        ],
+        [
+          -253.43,
+          -88.764
+        ],
+        [
+          -291.319,
+          -92.577
+        ],
+        [
+          -288.571,
+          -106.218
+        ]
+      ],
+      "local_centroid": [
+        -271.513,
+        -97.332
+      ],
+      "local_polygon": [
+        [
+          -288.571,
+          -106.218
+        ],
+        [
+          -252.065,
+          -101.852
+        ],
+        [
+          -253.43,
+          -88.764
+        ],
+        [
+          -291.319,
+          -92.577
+        ],
+        [
+          -288.571,
+          -106.218
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "cw"
+    },
+    {
+      "id": "HZ-S-17",
+      "name": "南校区建筑 HZ-S-17（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "南校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.1482187,
+          30.3199489
+        ],
+        [
+          120.1487901,
+          30.320008
+        ],
+        [
+          120.1487672,
+          30.3201215
+        ],
+        [
+          120.1482072,
+          30.3200648
+        ],
+        [
+          120.1482187,
+          30.3199489
+        ]
+      ],
+      "centroid": [
+        120.14849533,
+        30.32003555
+      ],
+      "area_m2": 699.8,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-536283065",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 536283065,
+      "osm_type": "way",
+      "osm_way_id": 536283065,
+      "osm_url": "https://www.openstreetmap.org/way/536283065",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 135.07,
+      "vertex_count": 4,
+      "bbox_wgs84": {
+        "min_lon": 120.1482072,
+        "min_lat": 30.3199489,
+        "max_lon": 120.1487901,
+        "max_lat": 30.3201215
+      },
+      "bbox_local_m": {
+        "min_x": -361.332,
+        "min_y": -112.751,
+        "max_x": -305.32,
+        "max_y": -93.672
+      },
+      "centroid_local_m": [
+        -333.645,
+        -103.172
+      ],
+      "footprint_local_m": [
+        [
+          -360.227,
+          -112.751
+        ],
+        [
+          -305.32,
+          -106.218
+        ],
+        [
+          -307.52,
+          -93.672
+        ],
+        [
+          -361.332,
+          -99.939
+        ],
+        [
+          -360.227,
+          -112.751
+        ]
+      ],
+      "local_centroid": [
+        -333.645,
+        -103.172
+      ],
+      "local_polygon": [
+        [
+          -360.227,
+          -112.751
+        ],
+        [
+          -305.32,
+          -106.218
+        ],
+        [
+          -307.52,
+          -93.672
+        ],
+        [
+          -361.332,
+          -99.939
+        ],
+        [
+          -360.227,
+          -112.751
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "cw"
+    },
+    {
+      "id": "HZ-S-18",
+      "name": "南校区建筑 HZ-S-18（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "南校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.1500183,
+          30.3200939
+        ],
+        [
+          120.150044,
+          30.319917
+        ],
+        [
+          120.150303,
+          30.3199342
+        ],
+        [
+          120.1502802,
+          30.320116
+        ],
+        [
+          120.1500183,
+          30.3200939
+        ]
+      ],
+      "centroid": [
+        120.15016191,
+        30.32001552
+      ],
+      "area_m2": 501.24,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-524374099",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 524374099,
+      "osm_type": "way",
+      "osm_way_id": 524374099,
+      "osm_url": "https://www.openstreetmap.org/way/524374099",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 90.17,
+      "vertex_count": 4,
+      "bbox_wgs84": {
+        "min_lon": 120.1500183,
+        "min_lat": 30.319917,
+        "max_lon": 120.150303,
+        "max_lat": 30.320116
+      },
+      "bbox_local_m": {
+        "min_x": -187.299,
+        "min_y": -116.277,
+        "max_x": -159.941,
+        "max_y": -94.28
+      },
+      "centroid_local_m": [
+        -173.499,
+        -105.387
+      ],
+      "footprint_local_m": [
+        [
+          -187.299,
+          -96.723
+        ],
+        [
+          -184.829,
+          -116.277
+        ],
+        [
+          -159.941,
+          -114.376
+        ],
+        [
+          -162.132,
+          -94.28
+        ],
+        [
+          -187.299,
+          -96.723
+        ]
+      ],
+      "local_centroid": [
+        -173.499,
+        -105.387
+      ],
+      "local_polygon": [
+        [
+          -187.299,
+          -96.723
+        ],
+        [
+          -184.829,
+          -116.277
+        ],
+        [
+          -159.941,
+          -114.376
+        ],
+        [
+          -162.132,
+          -94.28
+        ],
+        [
+          -187.299,
+          -96.723
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "ccw"
+    },
+    {
+      "id": "HZ-S-19",
+      "name": "南校区建筑 HZ-S-19（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "南校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.1495287,
+          30.3198777
+        ],
+        [
+          120.1499756,
+          30.3199219
+        ],
+        [
+          120.1499557,
+          30.3200816
+        ],
+        [
+          120.149503,
+          30.3200497
+        ],
+        [
+          120.1495287,
+          30.3198777
+        ]
+      ],
+      "centroid": [
+        120.14973788,
+        30.31998261
+      ],
+      "area_m2": 801.62,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-524374097",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 524374097,
+      "osm_type": "way",
+      "osm_way_id": 524374097,
+      "osm_url": "https://www.openstreetmap.org/way/524374097",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 123.79,
+      "vertex_count": 4,
+      "bbox_wgs84": {
+        "min_lon": 120.149503,
+        "min_lat": 30.3198777,
+        "max_lon": 120.1499756,
+        "max_lat": 30.3200816
+      },
+      "bbox_local_m": {
+        "min_x": -236.815,
+        "min_y": -120.621,
+        "max_x": -191.402,
+        "max_y": -98.082
+      },
+      "centroid_local_m": [
+        -214.246,
+        -109.025
+      ],
+      "footprint_local_m": [
+        [
+          -234.346,
+          -120.621
+        ],
+        [
+          -191.402,
+          -115.735
+        ],
+        [
+          -193.314,
+          -98.082
+        ],
+        [
+          -236.815,
+          -101.608
+        ],
+        [
+          -234.346,
+          -120.621
+        ]
+      ],
+      "local_centroid": [
+        -214.246,
+        -109.025
+      ],
+      "local_polygon": [
+        [
+          -234.346,
+          -120.621
+        ],
+        [
+          -191.402,
+          -115.735
+        ],
+        [
+          -193.314,
+          -98.082
+        ],
+        [
+          -236.815,
+          -101.608
+        ],
+        [
+          -234.346,
+          -120.621
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "cw"
+    },
+    {
+      "id": "HZ-S-20",
+      "name": "南校区建筑 HZ-S-20（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "南校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.1508729,
+          30.3198912
+        ],
+        [
+          120.1508688,
+          30.3197284
+        ],
+        [
+          120.1509365,
+          30.3197284
+        ],
+        [
+          120.1509329,
+          30.3196854
+        ],
+        [
+          120.151414,
+          30.3196823
+        ],
+        [
+          120.1518457,
+          30.3196794
+        ],
+        [
+          120.1523421,
+          30.3196762
+        ],
+        [
+          120.1523456,
+          30.3198574
+        ],
+        [
+          120.1522887,
+          30.3198636
+        ],
+        [
+          120.1522851,
+          30.319925
+        ],
+        [
+          120.1523243,
+          30.3199281
+        ],
+        [
+          120.1523207,
+          30.3201769
+        ],
+        [
+          120.1510147,
+          30.320183
+        ],
+        [
+          120.1510147,
+          30.3201493
+        ],
+        [
+          120.1508795,
+          30.3201523
+        ],
+        [
+          120.1508729,
+          30.3198912
+        ]
+      ],
+      "centroid": [
+        120.15160737,
+        30.31992896
+      ],
+      "area_m2": 7621.15,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-524374069",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 524374069,
+      "osm_type": "way",
+      "osm_way_id": 524374069,
+      "osm_url": "https://www.openstreetmap.org/way/524374069",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 399.4,
+      "vertex_count": 15,
+      "bbox_wgs84": {
+        "min_lon": 120.1508688,
+        "min_lat": 30.3196762,
+        "max_lon": 120.1523456,
+        "max_lat": 30.320183
+      },
+      "bbox_local_m": {
+        "min_x": -105.572,
+        "min_y": -142.895,
+        "max_x": 36.337,
+        "max_y": -86.873
+      },
+      "centroid_local_m": [
+        -34.601,
+        -114.955
+      ],
+      "footprint_local_m": [
+        [
+          -105.178,
+          -119.129
+        ],
+        [
+          -105.572,
+          -137.125
+        ],
+        [
+          -99.067,
+          -137.125
+        ],
+        [
+          -99.413,
+          -141.878
+        ],
+        [
+          -53.182,
+          -142.221
+        ],
+        [
+          -11.699,
+          -142.541
+        ],
+        [
+          36.001,
+          -142.895
+        ],
+        [
+          36.337,
+          -122.865
+        ],
+        [
+          30.87,
+          -122.18
+        ],
+        [
+          30.524,
+          -115.393
+        ],
+        [
+          34.291,
+          -115.05
+        ],
+        [
+          33.945,
+          -87.548
+        ],
+        [
+          -91.552,
+          -86.873
+        ],
+        [
+          -91.552,
+          -90.599
+        ],
+        [
+          -104.544,
+          -90.267
+        ],
+        [
+          -105.178,
+          -119.129
+        ]
+      ],
+      "local_centroid": [
+        -34.601,
+        -114.955
+      ],
+      "local_polygon": [
+        [
+          -105.178,
+          -119.129
+        ],
+        [
+          -105.572,
+          -137.125
+        ],
+        [
+          -99.067,
+          -137.125
+        ],
+        [
+          -99.413,
+          -141.878
+        ],
+        [
+          -53.182,
+          -142.221
+        ],
+        [
+          -11.699,
+          -142.541
+        ],
+        [
+          36.001,
+          -142.895
+        ],
+        [
+          36.337,
+          -122.865
+        ],
+        [
+          30.87,
+          -122.18
+        ],
+        [
+          30.524,
+          -115.393
+        ],
+        [
+          34.291,
+          -115.05
+        ],
+        [
+          33.945,
+          -87.548
+        ],
+        [
+          -91.552,
+          -86.873
+        ],
+        [
+          -91.552,
+          -90.599
+        ],
+        [
+          -104.544,
+          -90.267
+        ],
+        [
+          -105.178,
+          -119.129
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "cw"
+    },
+    {
+      "id": "HZ-S-21",
+      "name": "南校区建筑 HZ-S-21（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "南校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.1547559,
+          30.3198178
+        ],
+        [
+          120.1551651,
+          30.3198263
+        ],
+        [
+          120.1551651,
+          30.3199532
+        ],
+        [
+          120.1547583,
+          30.3199532
+        ],
+        [
+          120.1547559,
+          30.3198178
+        ]
+      ],
+      "centroid": [
+        120.1549589,
+        30.31988754
+      ],
+      "area_m2": 568.32,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-524374134",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 524374134,
+      "osm_type": "way",
+      "osm_way_id": 524374134,
+      "osm_url": "https://www.openstreetmap.org/way/524374134",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 107.42,
+      "vertex_count": 4,
+      "bbox_wgs84": {
+        "min_lon": 120.1547559,
+        "min_lat": 30.3198178,
+        "max_lon": 120.1551651,
+        "max_lat": 30.3199532
+      },
+      "bbox_local_m": {
+        "min_x": 267.949,
+        "min_y": -127.243,
+        "max_x": 307.271,
+        "max_y": -112.275
+      },
+      "centroid_local_m": [
+        287.457,
+        -119.534
+      ],
+      "footprint_local_m": [
+        [
+          267.949,
+          -127.243
+        ],
+        [
+          307.271,
+          -126.303
+        ],
+        [
+          307.271,
+          -112.275
+        ],
+        [
+          268.18,
+          -112.275
+        ],
+        [
+          267.949,
+          -127.243
+        ]
+      ],
+      "local_centroid": [
+        287.457,
+        -119.534
+      ],
+      "local_polygon": [
+        [
+          267.949,
+          -127.243
+        ],
+        [
+          307.271,
+          -126.303
+        ],
+        [
+          307.271,
+          -112.275
+        ],
+        [
+          268.18,
+          -112.275
+        ],
+        [
+          267.949,
+          -127.243
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "cw"
+    },
+    {
+      "id": "HZ-S-22",
+      "name": "南校区建筑 HZ-S-22（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "南校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.1489472,
+          30.3197762
+        ],
+        [
+          120.1493586,
+          30.3197762
+        ],
+        [
+          120.1493586,
+          30.3199365
+        ],
+        [
+          120.1489444,
+          30.3199365
+        ],
+        [
+          120.1489472,
+          30.3197762
+        ]
+      ],
+      "centroid": [
+        120.1491522,
+        30.31985644
+      ],
+      "area_m2": 702.88,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-536283068",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 536283068,
+      "osm_type": "way",
+      "osm_way_id": 536283068,
+      "osm_url": "https://www.openstreetmap.org/way/536283068",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 114.78,
+      "vertex_count": 4,
+      "bbox_wgs84": {
+        "min_lon": 120.1489444,
+        "min_lat": 30.3197762,
+        "max_lon": 120.1493586,
+        "max_lat": 30.3199365
+      },
+      "bbox_local_m": {
+        "min_x": -290.493,
+        "min_y": -131.841,
+        "max_x": -250.691,
+        "max_y": -114.121
+      },
+      "centroid_local_m": [
+        -270.525,
+        -122.971
+      ],
+      "footprint_local_m": [
+        [
+          -290.224,
+          -131.841
+        ],
+        [
+          -250.691,
+          -131.841
+        ],
+        [
+          -250.691,
+          -114.121
+        ],
+        [
+          -290.493,
+          -114.121
+        ],
+        [
+          -290.224,
+          -131.841
+        ]
+      ],
+      "local_centroid": [
+        -270.525,
+        -122.971
+      ],
+      "local_polygon": [
+        [
+          -290.224,
+          -131.841
+        ],
+        [
+          -250.691,
+          -131.841
+        ],
+        [
+          -250.691,
+          -114.121
+        ],
+        [
+          -290.493,
+          -114.121
+        ],
+        [
+          -290.224,
+          -131.841
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "cw"
+    },
+    {
+      "id": "HZ-S-23",
+      "name": "南校区建筑 HZ-S-23（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "南校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.1489729,
+          30.3194334
+        ],
+        [
+          120.1494101,
+          30.3194334
+        ],
+        [
+          120.1494015,
+          30.3195691
+        ],
+        [
+          120.1489729,
+          30.3195666
+        ],
+        [
+          120.1489729,
+          30.3194334
+        ]
+      ],
+      "centroid": [
+        120.14919003,
+        30.31950041
+      ],
+      "area_m2": 618.3,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-536283069",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 536283069,
+      "osm_type": "way",
+      "osm_way_id": 536283069,
+      "osm_url": "https://www.openstreetmap.org/way/536283069",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 112.94,
+      "vertex_count": 4,
+      "bbox_wgs84": {
+        "min_lon": 120.1489729,
+        "min_lat": 30.3194334,
+        "max_lon": 120.1494101,
+        "max_lat": 30.3195691
+      },
+      "bbox_local_m": {
+        "min_x": -287.754,
+        "min_y": -169.734,
+        "max_x": -245.742,
+        "max_y": -154.734
+      },
+      "centroid_local_m": [
+        -266.889,
+        -162.327
+      ],
+      "footprint_local_m": [
+        [
+          -287.754,
+          -169.734
+        ],
+        [
+          -245.742,
+          -169.734
+        ],
+        [
+          -246.569,
+          -154.734
+        ],
+        [
+          -287.754,
+          -155.01
+        ],
+        [
+          -287.754,
+          -169.734
+        ]
+      ],
+      "local_centroid": [
+        -266.889,
+        -162.327
+      ],
+      "local_polygon": [
+        [
+          -287.754,
+          -169.734
+        ],
+        [
+          -245.742,
+          -169.734
+        ],
+        [
+          -246.569,
+          -154.734
+        ],
+        [
+          -287.754,
+          -155.01
+        ],
+        [
+          -287.754,
+          -169.734
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "cw"
+    },
+    {
+      "id": "HZ-S-24",
+      "name": "南校区建筑 HZ-S-24（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "南校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.1547387,
+          30.3193969
+        ],
+        [
+          120.1551945,
+          30.3193926
+        ],
+        [
+          120.155197,
+          30.3195301
+        ],
+        [
+          120.1547363,
+          30.3195365
+        ],
+        [
+          120.1547387,
+          30.3193969
+        ]
+      ],
+      "centroid": [
+        120.15496606,
+        30.31946416
+      ],
+      "area_m2": 674.4,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-524374135",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 524374135,
+      "osm_type": "way",
+      "osm_way_id": 524374135,
+      "osm_url": "https://www.openstreetmap.org/way/524374135",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 118.71,
+      "vertex_count": 4,
+      "bbox_wgs84": {
+        "min_lon": 120.1547363,
+        "min_lat": 30.3193926,
+        "max_lon": 120.155197,
+        "max_lat": 30.3195365
+      },
+      "bbox_local_m": {
+        "min_x": 266.066,
+        "min_y": -174.244,
+        "max_x": 310.336,
+        "max_y": -158.337
+      },
+      "centroid_local_m": [
+        288.145,
+        -166.335
+      ],
+      "footprint_local_m": [
+        [
+          266.297,
+          -173.769
+        ],
+        [
+          310.096,
+          -174.244
+        ],
+        [
+          310.336,
+          -159.045
+        ],
+        [
+          266.066,
+          -158.337
+        ],
+        [
+          266.297,
+          -173.769
+        ]
+      ],
+      "local_centroid": [
+        288.145,
+        -166.335
+      ],
+      "local_polygon": [
+        [
+          266.297,
+          -173.769
+        ],
+        [
+          310.096,
+          -174.244
+        ],
+        [
+          310.336,
+          -159.045
+        ],
+        [
+          266.066,
+          -158.337
+        ],
+        [
+          266.297,
+          -173.769
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "cw"
+    },
+    {
+      "id": "HZ-S-25",
+      "name": "南校区建筑 HZ-S-25（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "南校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.1509016,
+          30.3193353
+        ],
+        [
+          120.1508631,
+          30.3193083
+        ],
+        [
+          120.1508872,
+          30.3192833
+        ],
+        [
+          120.1508655,
+          30.3192667
+        ],
+        [
+          120.150868,
+          30.3192377
+        ],
+        [
+          120.1507212,
+          30.3192356
+        ],
+        [
+          120.150726,
+          30.3191255
+        ],
+        [
+          120.1508631,
+          30.3191234
+        ],
+        [
+          120.1508583,
+          30.3190632
+        ],
+        [
+          120.1507284,
+          30.3190632
+        ],
+        [
+          120.1507308,
+          30.3189511
+        ],
+        [
+          120.1508704,
+          30.3189511
+        ],
+        [
+          120.150868,
+          30.3188451
+        ],
+        [
+          120.1509113,
+          30.3188431
+        ],
+        [
+          120.1509113,
+          30.3187446
+        ],
+        [
+          120.150957,
+          30.3187449
+        ],
+        [
+          120.1509594,
+          30.3188431
+        ],
+        [
+          120.1510219,
+          30.3188451
+        ],
+        [
+          120.1510171,
+          30.3191421
+        ],
+        [
+          120.1510797,
+          30.3191421
+        ],
+        [
+          120.1510797,
+          30.3192605
+        ],
+        [
+          120.1509714,
+          30.3192688
+        ],
+        [
+          120.1509016,
+          30.3193353
+        ]
+      ],
+      "centroid": [
+        120.15090739,
+        30.31907426
+      ],
+      "area_m2": 1190.77,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-524374073",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 524374073,
+      "osm_type": "way",
+      "osm_way_id": 524374073,
+      "osm_url": "https://www.openstreetmap.org/way/524374073",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 219.14,
+      "vertex_count": 22,
+      "bbox_wgs84": {
+        "min_lon": 120.1507212,
+        "min_lat": 30.3187446,
+        "max_lon": 120.1510797,
+        "max_lat": 30.3193353
+      },
+      "bbox_local_m": {
+        "min_x": -119.755,
+        "min_y": -245.874,
+        "max_x": -85.306,
+        "max_y": -180.578
+      },
+      "centroid_local_m": [
+        -101.864,
+        -209.434
+      ],
+      "footprint_local_m": [
+        [
+          -102.42,
+          -180.578
+        ],
+        [
+          -106.12,
+          -183.563
+        ],
+        [
+          -103.804,
+          -186.326
+        ],
+        [
+          -105.889,
+          -188.161
+        ],
+        [
+          -105.649,
+          -191.367
+        ],
+        [
+          -119.755,
+          -191.599
+        ],
+        [
+          -119.294,
+          -203.769
+        ],
+        [
+          -106.12,
+          -204.002
+        ],
+        [
+          -106.581,
+          -210.656
+        ],
+        [
+          -119.064,
+          -210.656
+        ],
+        [
+          -118.833,
+          -223.048
+        ],
+        [
+          -105.418,
+          -223.048
+        ],
+        [
+          -105.649,
+          -234.765
+        ],
+        [
+          -101.488,
+          -234.986
+        ],
+        [
+          -101.488,
+          -245.874
+        ],
+        [
+          -97.097,
+          -245.841
+        ],
+        [
+          -96.866,
+          -234.986
+        ],
+        [
+          -90.86,
+          -234.765
+        ],
+        [
+          -91.322,
+          -201.934
+        ],
+        [
+          -85.306,
+          -201.934
+        ],
+        [
+          -85.306,
+          -188.847
+        ],
+        [
+          -95.713,
+          -187.929
+        ],
+        [
+          -102.42,
+          -180.578
+        ]
+      ],
+      "local_centroid": [
+        -101.864,
+        -209.434
+      ],
+      "local_polygon": [
+        [
+          -102.42,
+          -180.578
+        ],
+        [
+          -106.12,
+          -183.563
+        ],
+        [
+          -103.804,
+          -186.326
+        ],
+        [
+          -105.889,
+          -188.161
+        ],
+        [
+          -105.649,
+          -191.367
+        ],
+        [
+          -119.755,
+          -191.599
+        ],
+        [
+          -119.294,
+          -203.769
+        ],
+        [
+          -106.12,
+          -204.002
+        ],
+        [
+          -106.581,
+          -210.656
+        ],
+        [
+          -119.064,
+          -210.656
+        ],
+        [
+          -118.833,
+          -223.048
+        ],
+        [
+          -105.418,
+          -223.048
+        ],
+        [
+          -105.649,
+          -234.765
+        ],
+        [
+          -101.488,
+          -234.986
+        ],
+        [
+          -101.488,
+          -245.874
+        ],
+        [
+          -97.097,
+          -245.841
+        ],
+        [
+          -96.866,
+          -234.986
+        ],
+        [
+          -90.86,
+          -234.765
+        ],
+        [
+          -91.322,
+          -201.934
+        ],
+        [
+          -85.306,
+          -201.934
+        ],
+        [
+          -85.306,
+          -188.847
+        ],
+        [
+          -95.713,
+          -187.929
+        ],
+        [
+          -102.42,
+          -180.578
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "ccw"
+    },
+    {
+      "id": "HZ-S-26",
+      "name": "南校区建筑 HZ-S-26（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "南校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.1521984,
+          30.3191401
+        ],
+        [
+          120.1522465,
+          30.3191359
+        ],
+        [
+          120.1522489,
+          30.3188348
+        ],
+        [
+          120.1523163,
+          30.3188327
+        ],
+        [
+          120.1523211,
+          30.3187471
+        ],
+        [
+          120.152362,
+          30.3187466
+        ],
+        [
+          120.152362,
+          30.3188348
+        ],
+        [
+          120.1524077,
+          30.3188348
+        ],
+        [
+          120.1524149,
+          30.3189344
+        ],
+        [
+          120.1525448,
+          30.3189386
+        ],
+        [
+          120.1525496,
+          30.31903
+        ],
+        [
+          120.1524029,
+          30.3190341
+        ],
+        [
+          120.1524053,
+          30.3191172
+        ],
+        [
+          120.1525569,
+          30.3191172
+        ],
+        [
+          120.1525545,
+          30.3192377
+        ],
+        [
+          120.1524077,
+          30.3192418
+        ],
+        [
+          120.1524077,
+          30.3192626
+        ],
+        [
+          120.1523836,
+          30.3192854
+        ],
+        [
+          120.1524077,
+          30.3193083
+        ],
+        [
+          120.1523716,
+          30.3193353
+        ],
+        [
+          120.152285,
+          30.3192709
+        ],
+        [
+          120.1522032,
+          30.3192667
+        ],
+        [
+          120.1521984,
+          30.3191401
+        ]
+      ],
+      "centroid": [
+        120.15236504,
+        30.31907191
+      ],
+      "area_m2": 1224.96,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-524374070",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 524374070,
+      "osm_type": "way",
+      "osm_way_id": 524374070,
+      "osm_url": "https://www.openstreetmap.org/way/524374070",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 217.44,
+      "vertex_count": 22,
+      "bbox_wgs84": {
+        "min_lon": 120.1521984,
+        "min_lat": 30.3187466,
+        "max_lon": 120.1525569,
+        "max_lat": 30.3193353
+      },
+      "bbox_local_m": {
+        "min_x": 22.193,
+        "min_y": -245.653,
+        "max_x": 56.642,
+        "max_y": -180.578
+      },
+      "centroid_local_m": [
+        38.206,
+        -209.693
+      ],
+      "footprint_local_m": [
+        [
+          22.193,
+          -202.156
+        ],
+        [
+          26.815,
+          -202.62
+        ],
+        [
+          27.045,
+          -235.903
+        ],
+        [
+          33.522,
+          -236.136
+        ],
+        [
+          33.983,
+          -245.598
+        ],
+        [
+          37.913,
+          -245.653
+        ],
+        [
+          37.913,
+          -235.903
+        ],
+        [
+          42.305,
+          -235.903
+        ],
+        [
+          42.997,
+          -224.894
+        ],
+        [
+          55.479,
+          -224.429
+        ],
+        [
+          55.94,
+          -214.326
+        ],
+        [
+          41.844,
+          -213.873
+        ],
+        [
+          42.074,
+          -204.687
+        ],
+        [
+          56.642,
+          -204.687
+        ],
+        [
+          56.411,
+          -191.367
+        ],
+        [
+          42.305,
+          -190.914
+        ],
+        [
+          42.305,
+          -188.614
+        ],
+        [
+          39.989,
+          -186.094
+        ],
+        [
+          42.305,
+          -183.563
+        ],
+        [
+          38.836,
+          -180.578
+        ],
+        [
+          30.514,
+          -187.697
+        ],
+        [
+          22.654,
+          -188.161
+        ],
+        [
+          22.193,
+          -202.156
+        ]
+      ],
+      "local_centroid": [
+        38.206,
+        -209.693
+      ],
+      "local_polygon": [
+        [
+          22.193,
+          -202.156
+        ],
+        [
+          26.815,
+          -202.62
+        ],
+        [
+          27.045,
+          -235.903
+        ],
+        [
+          33.522,
+          -236.136
+        ],
+        [
+          33.983,
+          -245.598
+        ],
+        [
+          37.913,
+          -245.653
+        ],
+        [
+          37.913,
+          -235.903
+        ],
+        [
+          42.305,
+          -235.903
+        ],
+        [
+          42.997,
+          -224.894
+        ],
+        [
+          55.479,
+          -224.429
+        ],
+        [
+          55.94,
+          -214.326
+        ],
+        [
+          41.844,
+          -213.873
+        ],
+        [
+          42.074,
+          -204.687
+        ],
+        [
+          56.642,
+          -204.687
+        ],
+        [
+          56.411,
+          -191.367
+        ],
+        [
+          42.305,
+          -190.914
+        ],
+        [
+          42.305,
+          -188.614
+        ],
+        [
+          39.989,
+          -186.094
+        ],
+        [
+          42.305,
+          -183.563
+        ],
+        [
+          38.836,
+          -180.578
+        ],
+        [
+          30.514,
+          -187.697
+        ],
+        [
+          22.654,
+          -188.161
+        ],
+        [
+          22.193,
+          -202.156
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "cw"
+    },
+    {
+      "id": "HZ-S-27",
+      "name": "南校区建筑 HZ-S-27（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "南校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.150757,
+          30.3187438
+        ],
+        [
+          120.1507622,
+          30.3185669
+        ],
+        [
+          120.1511928,
+          30.3185699
+        ],
+        [
+          120.1512394,
+          30.3185702
+        ],
+        [
+          120.1514029,
+          30.3185714
+        ],
+        [
+          120.1514003,
+          30.3186766
+        ],
+        [
+          120.1512991,
+          30.3186766
+        ],
+        [
+          120.1512991,
+          30.3187147
+        ],
+        [
+          120.1511668,
+          30.3187147
+        ],
+        [
+          120.1511668,
+          30.318746
+        ],
+        [
+          120.150957,
+          30.3187449
+        ],
+        [
+          120.1509113,
+          30.3187446
+        ],
+        [
+          120.150757,
+          30.3187438
+        ]
+      ],
+      "centroid": [
+        120.15105487,
+        30.31865057
+      ],
+      "area_m2": 1081.95,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-524345450",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 524345450,
+      "osm_type": "way",
+      "osm_way_id": 524345450,
+      "osm_url": "https://www.openstreetmap.org/way/524345450",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 162.25,
+      "vertex_count": 12,
+      "bbox_wgs84": {
+        "min_lon": 120.150757,
+        "min_lat": 30.3185669,
+        "max_lon": 120.1514029,
+        "max_lat": 30.318746
+      },
+      "bbox_local_m": {
+        "min_x": -116.315,
+        "min_y": -265.517,
+        "max_x": -54.249,
+        "max_y": -245.719
+      },
+      "centroid_local_m": [
+        -87.692,
+        -256.268
+      ],
+      "footprint_local_m": [
+        [
+          -116.315,
+          -245.963
+        ],
+        [
+          -115.816,
+          -265.517
+        ],
+        [
+          -74.438,
+          -265.185
+        ],
+        [
+          -69.96,
+          -265.152
+        ],
+        [
+          -54.249,
+          -265.02
+        ],
+        [
+          -54.499,
+          -253.391
+        ],
+        [
+          -64.224,
+          -253.391
+        ],
+        [
+          -64.224,
+          -249.179
+        ],
+        [
+          -76.937,
+          -249.179
+        ],
+        [
+          -76.937,
+          -245.719
+        ],
+        [
+          -97.097,
+          -245.841
+        ],
+        [
+          -101.488,
+          -245.874
+        ],
+        [
+          -116.315,
+          -245.963
+        ]
+      ],
+      "local_centroid": [
+        -87.692,
+        -256.268
+      ],
+      "local_polygon": [
+        [
+          -116.315,
+          -245.963
+        ],
+        [
+          -115.816,
+          -265.517
+        ],
+        [
+          -74.438,
+          -265.185
+        ],
+        [
+          -69.96,
+          -265.152
+        ],
+        [
+          -54.249,
+          -265.02
+        ],
+        [
+          -54.499,
+          -253.391
+        ],
+        [
+          -64.224,
+          -253.391
+        ],
+        [
+          -64.224,
+          -249.179
+        ],
+        [
+          -76.937,
+          -249.179
+        ],
+        [
+          -76.937,
+          -245.719
+        ],
+        [
+          -97.097,
+          -245.841
+        ],
+        [
+          -101.488,
+          -245.874
+        ],
+        [
+          -116.315,
+          -245.963
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "ccw"
+    },
+    {
+      "id": "HZ-S-28",
+      "name": "南校区建筑 HZ-S-28（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "南校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.1518529,
+          30.3186744
+        ],
+        [
+          120.1518572,
+          30.3185686
+        ],
+        [
+          120.1520296,
+          30.3185689
+        ],
+        [
+          120.1520838,
+          30.318569
+        ],
+        [
+          120.1525271,
+          30.3185699
+        ],
+        [
+          120.1525257,
+          30.3187446
+        ],
+        [
+          120.152362,
+          30.3187466
+        ],
+        [
+          120.1523211,
+          30.3187471
+        ],
+        [
+          120.1521223,
+          30.3187495
+        ],
+        [
+          120.1521209,
+          30.3187126
+        ],
+        [
+          120.1519698,
+          30.3187101
+        ],
+        [
+          120.1519669,
+          30.3186781
+        ],
+        [
+          120.1518529,
+          30.3186744
+        ]
+      ],
+      "centroid": [
+        120.15221836,
+        30.31865042
+      ],
+      "area_m2": 1124.85,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-524345467",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 524345467,
+      "osm_type": "way",
+      "osm_way_id": 524345467,
+      "osm_url": "https://www.openstreetmap.org/way/524345467",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 167.27,
+      "vertex_count": 12,
+      "bbox_wgs84": {
+        "min_lon": 120.1518529,
+        "min_lat": 30.3185686,
+        "max_lon": 120.1525271,
+        "max_lat": 30.3187495
+      },
+      "bbox_local_m": {
+        "min_x": -11.007,
+        "min_y": -265.329,
+        "max_x": 53.778,
+        "max_y": -245.332
+      },
+      "centroid_local_m": [
+        24.111,
+        -256.285
+      ],
+      "footprint_local_m": [
+        [
+          -11.007,
+          -253.634
+        ],
+        [
+          -10.594,
+          -265.329
+        ],
+        [
+          5.972,
+          -265.296
+        ],
+        [
+          11.18,
+          -265.285
+        ],
+        [
+          53.778,
+          -265.185
+        ],
+        [
+          53.644,
+          -245.874
+        ],
+        [
+          37.913,
+          -245.653
+        ],
+        [
+          33.983,
+          -245.598
+        ],
+        [
+          14.88,
+          -245.332
+        ],
+        [
+          14.745,
+          -249.411
+        ],
+        [
+          0.226,
+          -249.688
+        ],
+        [
+          -0.053,
+          -253.225
+        ],
+        [
+          -11.007,
+          -253.634
+        ]
+      ],
+      "local_centroid": [
+        24.111,
+        -256.285
+      ],
+      "local_polygon": [
+        [
+          -11.007,
+          -253.634
+        ],
+        [
+          -10.594,
+          -265.329
+        ],
+        [
+          5.972,
+          -265.296
+        ],
+        [
+          11.18,
+          -265.285
+        ],
+        [
+          53.778,
+          -265.185
+        ],
+        [
+          53.644,
+          -245.874
+        ],
+        [
+          37.913,
+          -245.653
+        ],
+        [
+          33.983,
+          -245.598
+        ],
+        [
+          14.88,
+          -245.332
+        ],
+        [
+          14.745,
+          -249.411
+        ],
+        [
+          0.226,
+          -249.688
+        ],
+        [
+          -0.053,
+          -253.225
+        ],
+        [
+          -11.007,
+          -253.634
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "ccw"
+    },
+    {
+      "id": "HZ-S-29",
+      "name": "南校区建筑 HZ-S-29（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "南校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.1520296,
+          30.3185689
+        ],
+        [
+          120.1520325,
+          30.3183023
+        ],
+        [
+          120.1520853,
+          30.3183019
+        ],
+        [
+          120.1520838,
+          30.318569
+        ],
+        [
+          120.1520296,
+          30.3185689
+        ]
+      ],
+      "centroid": [
+        120.1520578,
+        30.31843611
+      ],
+      "area_m2": 151.64,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-524345469",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 524345469,
+      "osm_type": "way",
+      "osm_way_id": 524345469,
+      "osm_url": "https://www.openstreetmap.org/way/524345469",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 69.28,
+      "vertex_count": 4,
+      "bbox_wgs84": {
+        "min_lon": 120.1520296,
+        "min_lat": 30.3183019,
+        "max_lon": 120.1520853,
+        "max_lat": 30.318569
+      },
+      "bbox_local_m": {
+        "min_x": 5.972,
+        "min_y": -294.81,
+        "max_x": 11.325,
+        "max_y": -265.285
+      },
+      "centroid_local_m": [
+        8.682,
+        -279.975
+      ],
+      "footprint_local_m": [
+        [
+          5.972,
+          -265.296
+        ],
+        [
+          6.251,
+          -294.766
+        ],
+        [
+          11.325,
+          -294.81
+        ],
+        [
+          11.18,
+          -265.285
+        ],
+        [
+          5.972,
+          -265.296
+        ]
+      ],
+      "local_centroid": [
+        8.682,
+        -279.975
+      ],
+      "local_polygon": [
+        [
+          5.972,
+          -265.296
+        ],
+        [
+          6.251,
+          -294.766
+        ],
+        [
+          11.325,
+          -294.81
+        ],
+        [
+          11.18,
+          -265.285
+        ],
+        [
+          5.972,
+          -265.296
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "ccw"
+    },
+    {
+      "id": "HZ-S-30",
+      "name": "南校区建筑 HZ-S-30（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "南校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.1511928,
+          30.3185699
+        ],
+        [
+          120.1511902,
+          30.3182917
+        ],
+        [
+          120.1512395,
+          30.3182919
+        ],
+        [
+          120.1512394,
+          30.3185702
+        ],
+        [
+          120.1511928,
+          30.3185699
+        ]
+      ],
+      "centroid": [
+        120.15121547,
+        30.31842962
+      ],
+      "area_m2": 141.72,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-524345451",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 524345451,
+      "osm_type": "way",
+      "osm_way_id": 524345451,
+      "osm_url": "https://www.openstreetmap.org/way/524345451",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 70.73,
+      "vertex_count": 4,
+      "bbox_wgs84": {
+        "min_lon": 120.1511902,
+        "min_lat": 30.3182917,
+        "max_lon": 120.1512395,
+        "max_lat": 30.3185702
+      },
+      "bbox_local_m": {
+        "min_x": -74.688,
+        "min_y": -295.938,
+        "max_x": -69.951,
+        "max_y": -265.152
+      },
+      "centroid_local_m": [
+        -72.26,
+        -280.692
+      ],
+      "footprint_local_m": [
+        [
+          -74.438,
+          -265.185
+        ],
+        [
+          -74.688,
+          -295.938
+        ],
+        [
+          -69.951,
+          -295.916
+        ],
+        [
+          -69.96,
+          -265.152
+        ],
+        [
+          -74.438,
+          -265.185
+        ]
+      ],
+      "local_centroid": [
+        -72.26,
+        -280.692
+      ],
+      "local_polygon": [
+        [
+          -74.438,
+          -265.185
+        ],
+        [
+          -74.688,
+          -295.938
+        ],
+        [
+          -69.951,
+          -295.916
+        ],
+        [
+          -69.96,
+          -265.152
+        ],
+        [
+          -74.438,
+          -265.185
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "ccw"
+    },
+    {
+      "id": "HZ-S-31",
+      "name": "南校区建筑 HZ-S-31（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "南校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.1518309,
+          30.318304
+        ],
+        [
+          120.1518341,
+          30.3181075
+        ],
+        [
+          120.1523854,
+          30.3181048
+        ],
+        [
+          120.1525264,
+          30.3180522
+        ],
+        [
+          120.1525873,
+          30.3181822
+        ],
+        [
+          120.1525104,
+          30.3182016
+        ],
+        [
+          120.152504,
+          30.3182984
+        ],
+        [
+          120.1520853,
+          30.3183019
+        ],
+        [
+          120.1520325,
+          30.3183023
+        ],
+        [
+          120.1518309,
+          30.318304
+        ]
+      ],
+      "centroid": [
+        120.1521935,
+        30.31819802
+      ],
+      "area_m2": 1505.27,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-524345449",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 524345449,
+      "osm_type": "way",
+      "osm_way_id": 524345449,
+      "osm_url": "https://www.openstreetmap.org/way/524345449",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 188.06,
+      "vertex_count": 9,
+      "bbox_wgs84": {
+        "min_lon": 120.1518309,
+        "min_lat": 30.3180522,
+        "max_lon": 120.1525873,
+        "max_lat": 30.318304
+      },
+      "bbox_local_m": {
+        "min_x": -13.121,
+        "min_y": -322.412,
+        "max_x": 59.563,
+        "max_y": -294.578
+      },
+      "centroid_local_m": [
+        21.722,
+        -306.293
+      ],
+      "footprint_local_m": [
+        [
+          -13.121,
+          -294.578
+        ],
+        [
+          -12.814,
+          -316.299
+        ],
+        [
+          40.162,
+          -316.598
+        ],
+        [
+          53.711,
+          -322.412
+        ],
+        [
+          59.563,
+          -308.042
+        ],
+        [
+          52.173,
+          -305.897
+        ],
+        [
+          51.559,
+          -295.197
+        ],
+        [
+          11.325,
+          -294.81
+        ],
+        [
+          6.251,
+          -294.766
+        ],
+        [
+          -13.121,
+          -294.578
+        ]
+      ],
+      "local_centroid": [
+        21.722,
+        -306.293
+      ],
+      "local_polygon": [
+        [
+          -13.121,
+          -294.578
+        ],
+        [
+          -12.814,
+          -316.299
+        ],
+        [
+          40.162,
+          -316.598
+        ],
+        [
+          53.711,
+          -322.412
+        ],
+        [
+          59.563,
+          -308.042
+        ],
+        [
+          52.173,
+          -305.897
+        ],
+        [
+          51.559,
+          -295.197
+        ],
+        [
+          11.325,
+          -294.81
+        ],
+        [
+          6.251,
+          -294.766
+        ],
+        [
+          -13.121,
+          -294.578
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "ccw"
+    },
+    {
+      "id": "HZ-S-32",
+      "name": "南校区建筑 HZ-S-32（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "南校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.1508469,
+          30.318268
+        ],
+        [
+          120.1507507,
+          30.318268
+        ],
+        [
+          120.1507539,
+          30.3182044
+        ],
+        [
+          120.1506802,
+          30.3181712
+        ],
+        [
+          120.1507315,
+          30.3180522
+        ],
+        [
+          120.1509046,
+          30.3181131
+        ],
+        [
+          120.1514655,
+          30.3181131
+        ],
+        [
+          120.1514591,
+          30.3182929
+        ],
+        [
+          120.1512395,
+          30.3182919
+        ],
+        [
+          120.1511902,
+          30.3182917
+        ],
+        [
+          120.1508501,
+          30.3182901
+        ],
+        [
+          120.1508469,
+          30.318268
+        ]
+      ],
+      "centroid": [
+        120.15108526,
+        30.31819431
+      ],
+      "area_m2": 1435.21,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-524345448",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 524345448,
+      "osm_type": "way",
+      "osm_way_id": 524345448,
+      "osm_url": "https://www.openstreetmap.org/way/524345448",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 191.02,
+      "vertex_count": 11,
+      "bbox_wgs84": {
+        "min_lon": 120.1506802,
+        "min_lat": 30.3180522,
+        "max_lon": 120.1514655,
+        "max_lat": 30.3182929
+      },
+      "bbox_local_m": {
+        "min_x": -123.695,
+        "min_y": -322.412,
+        "max_x": -48.234,
+        "max_y": -295.805
+      },
+      "centroid_local_m": [
+        -84.772,
+        -306.703
+      ],
+      "footprint_local_m": [
+        [
+          -107.677,
+          -298.557
+        ],
+        [
+          -116.921,
+          -298.557
+        ],
+        [
+          -116.613,
+          -305.588
+        ],
+        [
+          -123.695,
+          -309.258
+        ],
+        [
+          -118.766,
+          -322.412
+        ],
+        [
+          -102.132,
+          -315.68
+        ],
+        [
+          -48.234,
+          -315.68
+        ],
+        [
+          -48.849,
+          -295.805
+        ],
+        [
+          -69.951,
+          -295.916
+        ],
+        [
+          -74.688,
+          -295.938
+        ],
+        [
+          -107.369,
+          -296.115
+        ],
+        [
+          -107.677,
+          -298.557
+        ]
+      ],
+      "local_centroid": [
+        -84.772,
+        -306.703
+      ],
+      "local_polygon": [
+        [
+          -107.677,
+          -298.557
+        ],
+        [
+          -116.921,
+          -298.557
+        ],
+        [
+          -116.613,
+          -305.588
+        ],
+        [
+          -123.695,
+          -309.258
+        ],
+        [
+          -118.766,
+          -322.412
+        ],
+        [
+          -102.132,
+          -315.68
+        ],
+        [
+          -48.234,
+          -315.68
+        ],
+        [
+          -48.849,
+          -295.805
+        ],
+        [
+          -69.951,
+          -295.916
+        ],
+        [
+          -74.688,
+          -295.938
+        ],
+        [
+          -107.369,
+          -296.115
+        ],
+        [
+          -107.677,
+          -298.557
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "cw"
+    },
+    {
+      "id": "HZ-S-33",
+      "name": "南校区建筑 HZ-S-33（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "南校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.1514133,
+          30.3176567
+        ],
+        [
+          120.1515147,
+          30.317655
+        ],
+        [
+          120.1515147,
+          30.3177161
+        ],
+        [
+          120.1514152,
+          30.3177144
+        ],
+        [
+          120.1514133,
+          30.3176567
+        ]
+      ],
+      "centroid": [
+        120.15146495,
+        30.31768545
+      ],
+      "area_m2": 63.38,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-524345458",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 524345458,
+      "osm_type": "way",
+      "osm_way_id": 524345458,
+      "osm_url": "https://www.openstreetmap.org/way/524345458",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 32.44,
+      "vertex_count": 4,
+      "bbox_wgs84": {
+        "min_lon": 120.1514133,
+        "min_lat": 30.317655,
+        "max_lon": 120.1515147,
+        "max_lat": 30.3177161
+      },
+      "bbox_local_m": {
+        "min_x": -53.25,
+        "min_y": -366.319,
+        "max_x": -43.506,
+        "max_y": -359.565
+      },
+      "centroid_local_m": [
+        -48.286,
+        -362.952
+      ],
+      "footprint_local_m": [
+        [
+          -53.25,
+          -366.131
+        ],
+        [
+          -43.506,
+          -366.319
+        ],
+        [
+          -43.506,
+          -359.565
+        ],
+        [
+          -53.067,
+          -359.752
+        ],
+        [
+          -53.25,
+          -366.131
+        ]
+      ],
+      "local_centroid": [
+        -48.286,
+        -362.952
+      ],
+      "local_polygon": [
+        [
+          -53.25,
+          -366.131
+        ],
+        [
+          -43.506,
+          -366.319
+        ],
+        [
+          -43.506,
+          -359.565
+        ],
+        [
+          -53.067,
+          -359.752
+        ],
+        [
+          -53.25,
+          -366.131
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "cw"
+    },
+    {
+      "id": "HZ-N-01",
+      "name": "北校区建筑 HZ-N-01（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "北校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.153906,
+          30.3240383
+        ],
+        [
+          120.1543208,
+          30.3240383
+        ],
+        [
+          120.1543183,
+          30.3242303
+        ],
+        [
+          120.153906,
+          30.324226
+        ],
+        [
+          120.153906,
+          30.3240383
+        ]
+      ],
+      "centroid": [
+        120.15411356,
+        30.32413313
+      ],
+      "area_m2": 833.99,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-524383325",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 524383325,
+      "osm_type": "way",
+      "osm_way_id": 524383325,
+      "osm_url": "https://www.openstreetmap.org/way/524383325",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 121.45,
+      "vertex_count": 4,
+      "bbox_wgs84": {
+        "min_lon": 120.153906,
+        "min_lat": 30.3240383,
+        "max_lon": 120.1543208,
+        "max_lat": 30.3242303
+      },
+      "bbox_local_m": {
+        "min_x": 186.28,
+        "min_y": 339.291,
+        "max_x": 226.14,
+        "max_y": 360.515
+      },
+      "centroid_local_m": [
+        206.225,
+        349.774
+      ],
+      "footprint_local_m": [
+        [
+          186.28,
+          339.291
+        ],
+        [
+          226.14,
+          339.291
+        ],
+        [
+          225.899,
+          360.515
+        ],
+        [
+          186.28,
+          360.04
+        ],
+        [
+          186.28,
+          339.291
+        ]
+      ],
+      "local_centroid": [
+        206.225,
+        349.774
+      ],
+      "local_polygon": [
+        [
+          186.28,
+          339.291
+        ],
+        [
+          226.14,
+          339.291
+        ],
+        [
+          225.899,
+          360.515
+        ],
+        [
+          186.28,
+          360.04
+        ],
+        [
+          186.28,
+          339.291
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "cw"
+    },
+    {
+      "id": "HZ-N-02",
+      "name": "北校区建筑 HZ-N-02（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "北校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.1544833,
+          30.3242217
+        ],
+        [
+          120.1544808,
+          30.3240383
+        ],
+        [
+          120.1548806,
+          30.3240318
+        ],
+        [
+          120.1548806,
+          30.3240728
+        ],
+        [
+          120.1548806,
+          30.3242195
+        ],
+        [
+          120.1544833,
+          30.3242217
+        ]
+      ],
+      "centroid": [
+        120.15468209,
+        30.32412772
+      ],
+      "area_m2": 785.57,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-524383326",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 524383326,
+      "osm_type": "way",
+      "osm_way_id": 524383326,
+      "osm_url": "https://www.openstreetmap.org/way/524383326",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 117.63,
+      "vertex_count": 5,
+      "bbox_wgs84": {
+        "min_lon": 120.1544808,
+        "min_lat": 30.3240318,
+        "max_lon": 120.1548806,
+        "max_lat": 30.3242217
+      },
+      "bbox_local_m": {
+        "min_x": 241.514,
+        "min_y": 338.573,
+        "max_x": 279.932,
+        "max_y": 359.565
+      },
+      "centroid_local_m": [
+        260.857,
+        349.176
+      ],
+      "footprint_local_m": [
+        [
+          241.755,
+          359.565
+        ],
+        [
+          241.514,
+          339.291
+        ],
+        [
+          279.932,
+          338.573
+        ],
+        [
+          279.932,
+          343.105
+        ],
+        [
+          279.932,
+          359.321
+        ],
+        [
+          241.755,
+          359.565
+        ]
+      ],
+      "local_centroid": [
+        260.857,
+        349.176
+      ],
+      "local_polygon": [
+        [
+          241.755,
+          359.565
+        ],
+        [
+          241.514,
+          339.291
+        ],
+        [
+          279.932,
+          338.573
+        ],
+        [
+          279.932,
+          343.105
+        ],
+        [
+          279.932,
+          359.321
+        ],
+        [
+          241.755,
+          359.565
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "ccw"
+    },
+    {
+      "id": "HZ-N-03",
+      "name": "北校区建筑 HZ-N-03（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "北校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.1548806,
+          30.3240318
+        ],
+        [
+          120.1548806,
+          30.3240016
+        ],
+        [
+          120.1550381,
+          30.3239995
+        ],
+        [
+          120.1550356,
+          30.3240771
+        ],
+        [
+          120.1548806,
+          30.3240728
+        ],
+        [
+          120.1548806,
+          30.3240318
+        ]
+      ],
+      "centroid": [
+        120.15495985,
+        30.32403766
+      ],
+      "area_m2": 123.5,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-524383327",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 524383327,
+      "osm_type": "way",
+      "osm_way_id": 524383327,
+      "osm_url": "https://www.openstreetmap.org/way/524383327",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 46.49,
+      "vertex_count": 5,
+      "bbox_wgs84": {
+        "min_lon": 120.1548806,
+        "min_lat": 30.3239995,
+        "max_lon": 120.1550381,
+        "max_lat": 30.3240771
+      },
+      "bbox_local_m": {
+        "min_x": 279.932,
+        "min_y": 335.003,
+        "max_x": 295.067,
+        "max_y": 343.58
+      },
+      "centroid_local_m": [
+        287.548,
+        339.221
+      ],
+      "footprint_local_m": [
+        [
+          279.932,
+          338.573
+        ],
+        [
+          279.932,
+          335.235
+        ],
+        [
+          295.067,
+          335.003
+        ],
+        [
+          294.827,
+          343.58
+        ],
+        [
+          279.932,
+          343.105
+        ],
+        [
+          279.932,
+          338.573
+        ]
+      ],
+      "local_centroid": [
+        287.548,
+        339.221
+      ],
+      "local_polygon": [
+        [
+          279.932,
+          338.573
+        ],
+        [
+          279.932,
+          335.235
+        ],
+        [
+          295.067,
+          335.003
+        ],
+        [
+          294.827,
+          343.58
+        ],
+        [
+          279.932,
+          343.105
+        ],
+        [
+          279.932,
+          338.573
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "cw"
+    },
+    {
+      "id": "HZ-N-04",
+      "name": "北校区建筑 HZ-N-04（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "北校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.154538,
+          30.3223878
+        ],
+        [
+          120.1546535,
+          30.3223909
+        ],
+        [
+          120.1546605,
+          30.3235055
+        ],
+        [
+          120.1545415,
+          30.3235025
+        ],
+        [
+          120.154538,
+          30.3223878
+        ]
+      ],
+      "centroid": [
+        120.15459839,
+        30.32294945
+      ],
+      "area_m2": 1388.06,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-524383299",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 524383299,
+      "osm_type": "way",
+      "osm_way_id": 524383299,
+      "osm_url": "https://www.openstreetmap.org/way/524383299",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 268.97,
+      "vertex_count": 4,
+      "bbox_wgs84": {
+        "min_lon": 120.154538,
+        "min_lat": 30.3223878,
+        "max_lon": 120.1546605,
+        "max_lat": 30.3235055
+      },
+      "bbox_local_m": {
+        "min_x": 247.011,
+        "min_y": 156.845,
+        "max_x": 258.782,
+        "max_y": 280.396
+      },
+      "centroid_local_m": [
+        252.814,
+        218.93
+      ],
+      "footprint_local_m": [
+        [
+          247.011,
+          156.845
+        ],
+        [
+          258.11,
+          157.188
+        ],
+        [
+          258.782,
+          280.396
+        ],
+        [
+          247.347,
+          280.064
+        ],
+        [
+          247.011,
+          156.845
+        ]
+      ],
+      "local_centroid": [
+        252.814,
+        218.93
+      ],
+      "local_polygon": [
+        [
+          247.011,
+          156.845
+        ],
+        [
+          258.11,
+          157.188
+        ],
+        [
+          258.782,
+          280.396
+        ],
+        [
+          247.347,
+          280.064
+        ],
+        [
+          247.011,
+          156.845
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "cw"
+    },
+    {
+      "id": "HZ-N-05",
+      "name": "北校区建筑 HZ-N-05（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "北校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.1538361,
+          30.3231879
+        ],
+        [
+          120.1537649,
+          30.3231834
+        ],
+        [
+          120.1537646,
+          30.3231561
+        ],
+        [
+          120.153757,
+          30.3224666
+        ],
+        [
+          120.1538388,
+          30.322462
+        ],
+        [
+          120.1538572,
+          30.3222572
+        ],
+        [
+          120.1542658,
+          30.3222458
+        ],
+        [
+          120.1542843,
+          30.3224051
+        ],
+        [
+          120.154366,
+          30.3224097
+        ],
+        [
+          120.154366,
+          30.3227487
+        ],
+        [
+          120.1543423,
+          30.3227487
+        ],
+        [
+          120.1543397,
+          30.3228534
+        ],
+        [
+          120.1543159,
+          30.3228648
+        ],
+        [
+          120.1543159,
+          30.3229763
+        ],
+        [
+          120.1543528,
+          30.3229763
+        ],
+        [
+          120.1543502,
+          30.3234223
+        ],
+        [
+          120.1538414,
+          30.3234223
+        ],
+        [
+          120.1538361,
+          30.3231879
+        ]
+      ],
+      "centroid": [
+        120.15406635,
+        30.32284377
+      ],
+      "area_m2": 6821.71,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-524383324",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 524383324,
+      "osm_type": "way",
+      "osm_way_id": 524383324,
+      "osm_url": "https://www.openstreetmap.org/way/524383324",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 375.45,
+      "vertex_count": 17,
+      "bbox_wgs84": {
+        "min_lon": 120.153757,
+        "min_lat": 30.3222458,
+        "max_lon": 120.154366,
+        "max_lat": 30.3234223
+      },
+      "bbox_local_m": {
+        "min_x": 171.963,
+        "min_y": 141.149,
+        "max_x": 230.483,
+        "max_y": 271.199
+      },
+      "centroid_local_m": [
+        201.688,
+        207.248
+      ],
+      "footprint_local_m": [
+        [
+          179.563,
+          245.288
+        ],
+        [
+          172.722,
+          244.791
+        ],
+        [
+          172.693,
+          241.773
+        ],
+        [
+          171.963,
+          165.556
+        ],
+        [
+          179.823,
+          165.047
+        ],
+        [
+          181.591,
+          142.409
+        ],
+        [
+          220.854,
+          141.149
+        ],
+        [
+          222.632,
+          158.758
+        ],
+        [
+          230.483,
+          159.266
+        ],
+        [
+          230.483,
+          196.739
+        ],
+        [
+          228.206,
+          196.739
+        ],
+        [
+          227.956,
+          208.313
+        ],
+        [
+          225.669,
+          209.573
+        ],
+        [
+          225.669,
+          221.898
+        ],
+        [
+          229.215,
+          221.898
+        ],
+        [
+          228.965,
+          271.199
+        ],
+        [
+          180.073,
+          271.199
+        ],
+        [
+          179.563,
+          245.288
+        ]
+      ],
+      "local_centroid": [
+        201.688,
+        207.248
+      ],
+      "local_polygon": [
+        [
+          179.563,
+          245.288
+        ],
+        [
+          172.722,
+          244.791
+        ],
+        [
+          172.693,
+          241.773
+        ],
+        [
+          171.963,
+          165.556
+        ],
+        [
+          179.823,
+          165.047
+        ],
+        [
+          181.591,
+          142.409
+        ],
+        [
+          220.854,
+          141.149
+        ],
+        [
+          222.632,
+          158.758
+        ],
+        [
+          230.483,
+          159.266
+        ],
+        [
+          230.483,
+          196.739
+        ],
+        [
+          228.206,
+          196.739
+        ],
+        [
+          227.956,
+          208.313
+        ],
+        [
+          225.669,
+          209.573
+        ],
+        [
+          225.669,
+          221.898
+        ],
+        [
+          229.215,
+          221.898
+        ],
+        [
+          228.965,
+          271.199
+        ],
+        [
+          180.073,
+          271.199
+        ],
+        [
+          179.563,
+          245.288
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "cw"
+    },
+    {
+      "id": "HZ-N-06",
+      "name": "北校区建筑 HZ-N-06（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "北校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.1544698,
+          30.3217207
+        ],
+        [
+          120.1550124,
+          30.3217095
+        ],
+        [
+          120.1550202,
+          30.3218604
+        ],
+        [
+          120.1547254,
+          30.3218671
+        ],
+        [
+          120.154728,
+          30.3218378
+        ],
+        [
+          120.1544645,
+          30.3218378
+        ],
+        [
+          120.1544698,
+          30.3217207
+        ]
+      ],
+      "centroid": [
+        120.15475795,
+        30.32178416
+      ],
+      "area_m2": 795.72,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-524383330",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 524383330,
+      "osm_type": "way",
+      "osm_way_id": 524383330,
+      "osm_url": "https://www.openstreetmap.org/way/524383330",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 138.71,
+      "vertex_count": 6,
+      "bbox_wgs84": {
+        "min_lon": 120.1544645,
+        "min_lat": 30.3217095,
+        "max_lon": 120.1550202,
+        "max_lat": 30.3218671
+      },
+      "bbox_local_m": {
+        "min_x": 239.948,
+        "min_y": 81.866,
+        "max_x": 293.347,
+        "max_y": 99.287
+      },
+      "centroid_local_m": [
+        268.147,
+        90.119
+      ],
+      "footprint_local_m": [
+        [
+          240.457,
+          83.104
+        ],
+        [
+          292.597,
+          81.866
+        ],
+        [
+          293.347,
+          98.546
+        ],
+        [
+          265.019,
+          99.287
+        ],
+        [
+          265.269,
+          96.048
+        ],
+        [
+          239.948,
+          96.048
+        ],
+        [
+          240.457,
+          83.104
+        ]
+      ],
+      "local_centroid": [
+        268.147,
+        90.119
+      ],
+      "local_polygon": [
+        [
+          240.457,
+          83.104
+        ],
+        [
+          292.597,
+          81.866
+        ],
+        [
+          293.347,
+          98.546
+        ],
+        [
+          265.019,
+          99.287
+        ],
+        [
+          265.269,
+          96.048
+        ],
+        [
+          239.948,
+          96.048
+        ],
+        [
+          240.457,
+          83.104
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "cw"
+    },
+    {
+      "id": "HZ-N-07",
+      "name": "北校区建筑 HZ-N-07（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "北校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.1550541,
+          30.3218626
+        ],
+        [
+          120.1550646,
+          30.3215879
+        ],
+        [
+          120.1552055,
+          30.3215856
+        ],
+        [
+          120.1552055,
+          30.3216149
+        ],
+        [
+          120.1552968,
+          30.3216194
+        ],
+        [
+          120.1552915,
+          30.3218221
+        ],
+        [
+          120.1552028,
+          30.3218243
+        ],
+        [
+          120.1552028,
+          30.3218671
+        ],
+        [
+          120.1550541,
+          30.3218626
+        ]
+      ],
+      "centroid": [
+        120.15516887,
+        30.32172467
+      ],
+      "area_m2": 624.65,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-524383331",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 524383331,
+      "osm_type": "way",
+      "osm_way_id": 524383331,
+      "osm_url": "https://www.openstreetmap.org/way/524383331",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 105.92,
+      "vertex_count": 8,
+      "bbox_wgs84": {
+        "min_lon": 120.1550541,
+        "min_lat": 30.3215856,
+        "max_lon": 120.1552968,
+        "max_lat": 30.3218671
+      },
+      "bbox_local_m": {
+        "min_x": 296.604,
+        "min_y": 68.17,
+        "max_x": 319.926,
+        "max_y": 99.287
+      },
+      "centroid_local_m": [
+        307.632,
+        83.543
+      ],
+      "footprint_local_m": [
+        [
+          296.604,
+          98.79
+        ],
+        [
+          297.613,
+          68.424
+        ],
+        [
+          311.153,
+          68.17
+        ],
+        [
+          311.153,
+          71.409
+        ],
+        [
+          319.926,
+          71.906
+        ],
+        [
+          319.417,
+          94.313
+        ],
+        [
+          310.893,
+          94.556
+        ],
+        [
+          310.893,
+          99.287
+        ],
+        [
+          296.604,
+          98.79
+        ]
+      ],
+      "local_centroid": [
+        307.632,
+        83.543
+      ],
+      "local_polygon": [
+        [
+          296.604,
+          98.79
+        ],
+        [
+          297.613,
+          68.424
+        ],
+        [
+          311.153,
+          68.17
+        ],
+        [
+          311.153,
+          71.409
+        ],
+        [
+          319.926,
+          71.906
+        ],
+        [
+          319.417,
+          94.313
+        ],
+        [
+          310.893,
+          94.556
+        ],
+        [
+          310.893,
+          99.287
+        ],
+        [
+          296.604,
+          98.79
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "ccw"
+    },
+    {
+      "id": "HZ-N-08",
+      "name": "北校区建筑 HZ-N-08（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "北校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.1556598,
+          30.321648
+        ],
+        [
+          120.1556598,
+          30.3215943
+        ],
+        [
+          120.1557436,
+          30.321592
+        ],
+        [
+          120.1557409,
+          30.3216515
+        ],
+        [
+          120.1556598,
+          30.321648
+        ]
+      ],
+      "centroid": [
+        120.15570173,
+        30.32162131
+      ],
+      "area_m2": 49.58,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-524383336",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 524383336,
+      "osm_type": "way",
+      "osm_way_id": 524383336,
+      "osm_url": "https://www.openstreetmap.org/way/524383336",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 28.38,
+      "vertex_count": 4,
+      "bbox_wgs84": {
+        "min_lon": 120.1556598,
+        "min_lat": 30.321592,
+        "max_lon": 120.1557436,
+        "max_lat": 30.3216515
+      },
+      "bbox_local_m": {
+        "min_x": 354.808,
+        "min_y": 68.877,
+        "max_x": 362.86,
+        "max_y": 75.455
+      },
+      "centroid_local_m": [
+        358.837,
+        72.117
+      ],
+      "footprint_local_m": [
+        [
+          354.808,
+          75.068
+        ],
+        [
+          354.808,
+          69.132
+        ],
+        [
+          362.86,
+          68.877
+        ],
+        [
+          362.601,
+          75.455
+        ],
+        [
+          354.808,
+          75.068
+        ]
+      ],
+      "local_centroid": [
+        358.837,
+        72.117
+      ],
+      "local_polygon": [
+        [
+          354.808,
+          75.068
+        ],
+        [
+          354.808,
+          69.132
+        ],
+        [
+          362.86,
+          68.877
+        ],
+        [
+          362.601,
+          75.455
+        ],
+        [
+          354.808,
+          75.068
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "ccw"
+    },
+    {
+      "id": "HZ-N-09",
+      "name": "北校区建筑 HZ-N-09（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "北校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.155555,
+          30.3216847
+        ],
+        [
+          120.1554116,
+          30.3216397
+        ],
+        [
+          120.1554376,
+          30.3215586
+        ],
+        [
+          120.1553881,
+          30.3215136
+        ],
+        [
+          120.1555003,
+          30.3214257
+        ],
+        [
+          120.1556229,
+          30.3215226
+        ],
+        [
+          120.155555,
+          30.3216847
+        ]
+      ],
+      "centroid": [
+        120.15550778,
+        30.32155716
+      ],
+      "area_m2": 383.25,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-524383333",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 524383333,
+      "osm_type": "way",
+      "osm_way_id": 524383333,
+      "osm_url": "https://www.openstreetmap.org/way/524383333",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 80.34,
+      "vertex_count": 6,
+      "bbox_wgs84": {
+        "min_lon": 120.1553881,
+        "min_lat": 30.3214257,
+        "max_lon": 120.1556229,
+        "max_lat": 30.3216847
+      },
+      "bbox_local_m": {
+        "min_x": 328.699,
+        "min_y": 50.495,
+        "max_x": 351.262,
+        "max_y": 79.125
+      },
+      "centroid_local_m": [
+        340.2,
+        65.026
+      ],
+      "footprint_local_m": [
+        [
+          344.737,
+          79.125
+        ],
+        [
+          330.957,
+          74.15
+        ],
+        [
+          333.456,
+          65.185
+        ],
+        [
+          328.699,
+          60.211
+        ],
+        [
+          339.481,
+          50.495
+        ],
+        [
+          351.262,
+          61.206
+        ],
+        [
+          344.737,
+          79.125
+        ]
+      ],
+      "local_centroid": [
+        340.2,
+        65.026
+      ],
+      "local_polygon": [
+        [
+          344.737,
+          79.125
+        ],
+        [
+          330.957,
+          74.15
+        ],
+        [
+          333.456,
+          65.185
+        ],
+        [
+          328.699,
+          60.211
+        ],
+        [
+          339.481,
+          50.495
+        ],
+        [
+          351.262,
+          61.206
+        ],
+        [
+          344.737,
+          79.125
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "ccw"
+    },
+    {
+      "id": "HZ-N-10",
+      "name": "北校区建筑 HZ-N-10（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "北校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.1529193,
+          30.321413
+        ],
+        [
+          120.1535505,
+          30.321409
+        ],
+        [
+          120.1535517,
+          30.3215546
+        ],
+        [
+          120.1529206,
+          30.3215586
+        ],
+        [
+          120.1529193,
+          30.321413
+        ]
+      ],
+      "centroid": [
+        120.15323552,
+        30.3214838
+      ],
+      "area_m2": 976.17,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-524383338",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 524383338,
+      "osm_type": "way",
+      "osm_way_id": 524383338,
+      "osm_url": "https://www.openstreetmap.org/way/524383338",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 153.49,
+      "vertex_count": 4,
+      "bbox_wgs84": {
+        "min_lon": 120.1529193,
+        "min_lat": 30.321409,
+        "max_lon": 120.1535517,
+        "max_lat": 30.3215586
+      },
+      "bbox_local_m": {
+        "min_x": 91.466,
+        "min_y": 48.649,
+        "max_x": 152.235,
+        "max_y": 65.185
+      },
+      "centroid_local_m": [
+        121.853,
+        56.917
+      ],
+      "footprint_local_m": [
+        [
+          91.466,
+          49.091
+        ],
+        [
+          152.119,
+          48.649
+        ],
+        [
+          152.235,
+          64.743
+        ],
+        [
+          91.591,
+          65.185
+        ],
+        [
+          91.466,
+          49.091
+        ]
+      ],
+      "local_centroid": [
+        121.853,
+        56.917
+      ],
+      "local_polygon": [
+        [
+          91.466,
+          49.091
+        ],
+        [
+          152.119,
+          48.649
+        ],
+        [
+          152.235,
+          64.743
+        ],
+        [
+          91.591,
+          65.185
+        ],
+        [
+          91.466,
+          49.091
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "cw"
+    },
+    {
+      "id": "HZ-N-11",
+      "name": "北校区建筑 HZ-N-11（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "北校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.1556612,
+          30.3215406
+        ],
+        [
+          120.1556585,
+          30.3214112
+        ],
+        [
+          120.1557382,
+          30.3214112
+        ],
+        [
+          120.1557422,
+          30.3215406
+        ],
+        [
+          120.1556612,
+          30.3215406
+        ]
+      ],
+      "centroid": [
+        120.15570003,
+        30.32147607
+      ],
+      "area_m2": 110.44,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-524383337",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 524383337,
+      "osm_type": "way",
+      "osm_way_id": 524383337,
+      "osm_url": "https://www.openstreetmap.org/way/524383337",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 44.06,
+      "vertex_count": 4,
+      "bbox_wgs84": {
+        "min_lon": 120.1556585,
+        "min_lat": 30.3214112,
+        "max_lon": 120.1557422,
+        "max_lat": 30.3215406
+      },
+      "bbox_local_m": {
+        "min_x": 354.683,
+        "min_y": 48.892,
+        "max_x": 362.726,
+        "max_y": 63.196
+      },
+      "centroid_local_m": [
+        358.673,
+        56.063
+      ],
+      "footprint_local_m": [
+        [
+          354.942,
+          63.196
+        ],
+        [
+          354.683,
+          48.892
+        ],
+        [
+          362.341,
+          48.892
+        ],
+        [
+          362.726,
+          63.196
+        ],
+        [
+          354.942,
+          63.196
+        ]
+      ],
+      "local_centroid": [
+        358.673,
+        56.063
+      ],
+      "local_polygon": [
+        [
+          354.942,
+          63.196
+        ],
+        [
+          354.683,
+          48.892
+        ],
+        [
+          362.341,
+          48.892
+        ],
+        [
+          362.726,
+          63.196
+        ],
+        [
+          354.942,
+          63.196
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "ccw"
+    },
+    {
+      "id": "HZ-N-12",
+      "name": "北校区建筑 HZ-N-12（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "北校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.1544645,
+          30.3213514
+        ],
+        [
+          120.1552211,
+          30.3213514
+        ],
+        [
+          120.1552237,
+          30.3214978
+        ],
+        [
+          120.1546419,
+          30.3215046
+        ],
+        [
+          120.1546419,
+          30.3214753
+        ],
+        [
+          120.1544645,
+          30.3214775
+        ],
+        [
+          120.1544645,
+          30.3213514
+        ]
+      ],
+      "centroid": [
+        120.15485336,
+        30.32142384
+      ],
+      "area_m2": 1159.28,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-524383332",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 524383332,
+      "osm_type": "way",
+      "osm_way_id": 524383332,
+      "osm_url": "https://www.openstreetmap.org/way/524383332",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 179.03,
+      "vertex_count": 6,
+      "bbox_wgs84": {
+        "min_lon": 120.1544645,
+        "min_lat": 30.3213514,
+        "max_lon": 120.1552237,
+        "max_lat": 30.3215046
+      },
+      "bbox_local_m": {
+        "min_x": 239.948,
+        "min_y": 42.282,
+        "max_x": 312.902,
+        "max_y": 59.216
+      },
+      "centroid_local_m": [
+        277.314,
+        50.289
+      ],
+      "footprint_local_m": [
+        [
+          239.948,
+          42.282
+        ],
+        [
+          312.652,
+          42.282
+        ],
+        [
+          312.902,
+          58.465
+        ],
+        [
+          256.995,
+          59.216
+        ],
+        [
+          256.995,
+          55.977
+        ],
+        [
+          239.948,
+          56.221
+        ],
+        [
+          239.948,
+          42.282
+        ]
+      ],
+      "local_centroid": [
+        277.314,
+        50.289
+      ],
+      "local_polygon": [
+        [
+          239.948,
+          42.282
+        ],
+        [
+          312.652,
+          42.282
+        ],
+        [
+          312.902,
+          58.465
+        ],
+        [
+          256.995,
+          59.216
+        ],
+        [
+          256.995,
+          55.977
+        ],
+        [
+          239.948,
+          56.221
+        ],
+        [
+          239.948,
+          42.282
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "cw"
+    },
+    {
+      "id": "HZ-N-13",
+      "name": "北校区建筑 HZ-N-13（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "北校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.1534485,
+          30.3212741
+        ],
+        [
+          120.1536374,
+          30.3212741
+        ],
+        [
+          120.1536374,
+          30.3213623
+        ],
+        [
+          120.1534446,
+          30.3213606
+        ],
+        [
+          120.1534485,
+          30.3212741
+        ]
+      ],
+      "centroid": [
+        120.15354228,
+        30.32131793
+      ],
+      "area_m2": 177.1,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-524383339",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 524383339,
+      "osm_type": "way",
+      "osm_way_id": 524383339,
+      "osm_url": "https://www.openstreetmap.org/way/524383339",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 56.0,
+      "vertex_count": 4,
+      "bbox_wgs84": {
+        "min_lon": 120.1534446,
+        "min_lat": 30.3212741,
+        "max_lon": 120.1536374,
+        "max_lat": 30.3213623
+      },
+      "bbox_local_m": {
+        "min_x": 141.943,
+        "min_y": 33.737,
+        "max_x": 160.47,
+        "max_y": 43.486
+      },
+      "centroid_local_m": [
+        151.329,
+        38.581
+      ],
+      "footprint_local_m": [
+        [
+          142.318,
+          33.737
+        ],
+        [
+          160.47,
+          33.737
+        ],
+        [
+          160.47,
+          43.486
+        ],
+        [
+          141.943,
+          43.299
+        ],
+        [
+          142.318,
+          33.737
+        ]
+      ],
+      "local_centroid": [
+        151.329,
+        38.581
+      ],
+      "local_polygon": [
+        [
+          142.318,
+          33.737
+        ],
+        [
+          160.47,
+          33.737
+        ],
+        [
+          160.47,
+          43.486
+        ],
+        [
+          141.943,
+          43.299
+        ],
+        [
+          142.318,
+          33.737
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "cw"
+    },
+    {
+      "id": "HZ-N-14",
+      "name": "北校区建筑 HZ-N-14（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "北校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.1553985,
+          30.3212951
+        ],
+        [
+          120.1553124,
+          30.3212073
+        ],
+        [
+          120.1554063,
+          30.3211172
+        ],
+        [
+          120.1554376,
+          30.3211375
+        ],
+        [
+          120.155482,
+          30.321106
+        ],
+        [
+          120.1555263,
+          30.3211307
+        ],
+        [
+          120.1555994,
+          30.3210789
+        ],
+        [
+          120.1557481,
+          30.3212028
+        ],
+        [
+          120.155635,
+          30.3213024
+        ],
+        [
+          120.1556203,
+          30.3213154
+        ],
+        [
+          120.1555863,
+          30.3213244
+        ],
+        [
+          120.1555185,
+          30.3212794
+        ],
+        [
+          120.1554898,
+          30.3213109
+        ],
+        [
+          120.1554403,
+          30.3212749
+        ],
+        [
+          120.1553985,
+          30.3212951
+        ]
+      ],
+      "centroid": [
+        120.15553274,
+        30.32120591
+      ],
+      "area_m2": 663.78,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-524383334",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 524383334,
+      "osm_type": "way",
+      "osm_way_id": 524383334,
+      "osm_url": "https://www.openstreetmap.org/way/524383334",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 113.7,
+      "vertex_count": 14,
+      "bbox_wgs84": {
+        "min_lon": 120.1553124,
+        "min_lat": 30.3210789,
+        "max_lon": 120.1557481,
+        "max_lat": 30.3213244
+      },
+      "bbox_local_m": {
+        "min_x": 321.425,
+        "min_y": 12.159,
+        "max_x": 363.293,
+        "max_y": 39.297
+      },
+      "centroid_local_m": [
+        342.598,
+        26.199
+      ],
+      "footprint_local_m": [
+        [
+          329.699,
+          36.058
+        ],
+        [
+          321.425,
+          26.353
+        ],
+        [
+          330.448,
+          16.393
+        ],
+        [
+          333.456,
+          18.637
+        ],
+        [
+          337.722,
+          15.155
+        ],
+        [
+          341.979,
+          17.885
+        ],
+        [
+          349.004,
+          12.159
+        ],
+        [
+          363.293,
+          25.855
+        ],
+        [
+          352.425,
+          36.865
+        ],
+        [
+          351.012,
+          38.302
+        ],
+        [
+          347.745,
+          39.297
+        ],
+        [
+          341.23,
+          34.323
+        ],
+        [
+          338.472,
+          37.805
+        ],
+        [
+          333.715,
+          33.825
+        ],
+        [
+          329.699,
+          36.058
+        ]
+      ],
+      "local_centroid": [
+        342.598,
+        26.199
+      ],
+      "local_polygon": [
+        [
+          329.699,
+          36.058
+        ],
+        [
+          321.425,
+          26.353
+        ],
+        [
+          330.448,
+          16.393
+        ],
+        [
+          333.456,
+          18.637
+        ],
+        [
+          337.722,
+          15.155
+        ],
+        [
+          341.979,
+          17.885
+        ],
+        [
+          349.004,
+          12.159
+        ],
+        [
+          363.293,
+          25.855
+        ],
+        [
+          352.425,
+          36.865
+        ],
+        [
+          351.012,
+          38.302
+        ],
+        [
+          347.745,
+          39.297
+        ],
+        [
+          341.23,
+          34.323
+        ],
+        [
+          338.472,
+          37.805
+        ],
+        [
+          333.715,
+          33.825
+        ],
+        [
+          329.699,
+          36.058
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "ccw"
+    },
+    {
+      "id": "HZ-N-15",
+      "name": "北校区建筑 HZ-N-15（待核名）",
+      "name_status": "待核实",
+      "category": "其他",
+      "campus": "北校区",
+      "zone": null,
+      "footprint": [
+        [
+          120.1535221,
+          30.3209359
+        ],
+        [
+          120.153743,
+          30.3209303
+        ],
+        [
+          120.1537398,
+          30.321005
+        ],
+        [
+          120.1535253,
+          30.321005
+        ],
+        [
+          120.1535221,
+          30.3209359
+        ]
+      ],
+      "centroid": [
+        120.15363394,
+        30.32096886
+      ],
+      "area_m2": 166.26,
+      "levels": null,
+      "height_m": null,
+      "evidence": {
+        "name": "D",
+        "footprint": "D",
+        "levels": null,
+        "height": null,
+        "facade": null
+      },
+      "sources": [
+        "OSM-WAY-524383313",
+        "OSM-2026-12-24"
+      ],
+      "clues": "OSM 建筑轮廓（building=yes）；无 name / building:levels / height / amenity 标签；质心位于 OSM 校区边界内；编号为中性待核名。",
+      "notes": "仅几何与面积基线；正式楼名、分类、层数、高度、立面证据待核。轮廓来源 OSM，规范为逆时针闭合环。",
+      "status": "待核实",
+      "floor_height_logic": null,
+      "way_id": 524383313,
+      "osm_type": "way",
+      "osm_way_id": 524383313,
+      "osm_url": "https://www.openstreetmap.org/way/524383313",
+      "osm_tags": {
+        "building": "yes"
+      },
+      "perimeter_m": 57.76,
+      "vertex_count": 4,
+      "bbox_wgs84": {
+        "min_lon": 120.1535221,
+        "min_lat": 30.3209303,
+        "max_lon": 120.153743,
+        "max_lat": 30.321005
+      },
+      "bbox_local_m": {
+        "min_x": 149.39,
+        "min_y": -4.267,
+        "max_x": 170.617,
+        "max_y": 3.99
+      },
+      "centroid_local_m": [
+        160.138,
+        -0.005
+      ],
+      "footprint_local_m": [
+        [
+          149.39,
+          -3.648
+        ],
+        [
+          170.617,
+          -4.267
+        ],
+        [
+          170.31,
+          3.99
+        ],
+        [
+          149.698,
+          3.99
+        ],
+        [
+          149.39,
+          -3.648
+        ]
+      ],
+      "local_centroid": [
+        160.138,
+        -0.005
+      ],
+      "local_polygon": [
+        [
+          149.39,
+          -3.648
+        ],
+        [
+          170.617,
+          -4.267
+        ],
+        [
+          170.31,
+          3.99
+        ],
+        [
+          149.698,
+          3.99
+        ],
+        [
+          149.39,
+          -3.648
+        ]
+      ],
+      "ring_closed": true,
+      "orientation": "ccw",
+      "source_ring_orientation": "cw"
+    }
+  ]
+}

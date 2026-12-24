@@ -1,0 +1,4045 @@
+{
+  "generated_at": "2026-12-24T21:38:07+08:00",
+  "access_date": "2026-12-24",
+  "total_input_buildings": 243,
+  "accepted": 48,
+  "rejected_total": 195,
+  "rejected_inside_campus": [],
+  "rejected_outside_campus": [
+    {
+      "osm_type": "way",
+      "osm_way_id": 524339802,
+      "osm_url": "https://www.openstreetmap.org/way/524339802",
+      "area_m2": 252.31,
+      "centroid": [
+        120.14817296,
+        30.31919209
+      ],
+      "centroid_local_m": [
+        -364.623,
+        -196.409
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 69.97
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524339803,
+      "osm_url": "https://www.openstreetmap.org/way/524339803",
+      "area_m2": 394.1,
+      "centroid": [
+        120.14825579,
+        30.31892065
+      ],
+      "centroid_local_m": [
+        -356.664,
+        -226.413
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 76.79
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524339804,
+      "osm_url": "https://www.openstreetmap.org/way/524339804",
+      "area_m2": 969.47,
+      "centroid": [
+        120.148808,
+        30.31887744
+      ],
+      "centroid_local_m": [
+        -303.599,
+        -231.19
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 53.69
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524339806,
+      "osm_url": "https://www.openstreetmap.org/way/524339806",
+      "area_m2": 609.56,
+      "centroid": [
+        120.1483918,
+        30.31857596
+      ],
+      "centroid_local_m": [
+        -343.594,
+        -264.516
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 98.29
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524339808,
+      "osm_url": "https://www.openstreetmap.org/way/524339808",
+      "area_m2": 504.94,
+      "centroid": [
+        120.14843217,
+        30.31834794
+      ],
+      "centroid_local_m": [
+        -339.715,
+        -289.72
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 119.65
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524339810,
+      "osm_url": "https://www.openstreetmap.org/way/524339810",
+      "area_m2": 118.67,
+      "centroid": [
+        120.1481757,
+        30.31858345
+      ],
+      "centroid_local_m": [
+        -364.359,
+        -263.688
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 108.99
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524339811,
+      "osm_url": "https://www.openstreetmap.org/way/524339811",
+      "area_m2": 146.7,
+      "centroid": [
+        120.14817491,
+        30.31831215
+      ],
+      "centroid_local_m": [
+        -364.435,
+        -293.677
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 133.91
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524339812,
+      "osm_url": "https://www.openstreetmap.org/way/524339812",
+      "area_m2": 152.33,
+      "centroid": [
+        120.14820952,
+        30.31807292
+      ],
+      "centroid_local_m": [
+        -361.11,
+        -320.122
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 155.95
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524339813,
+      "osm_url": "https://www.openstreetmap.org/way/524339813",
+      "area_m2": 169.86,
+      "centroid": [
+        120.14818372,
+        30.3178082
+      ],
+      "centroid_local_m": [
+        -363.589,
+        -349.384
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 183.91
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524339814,
+      "osm_url": "https://www.openstreetmap.org/way/524339814",
+      "area_m2": 424.38,
+      "centroid": [
+        120.14858343,
+        30.31803301
+      ],
+      "centroid_local_m": [
+        -325.18,
+        -324.533
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 149.3
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524339815,
+      "osm_url": "https://www.openstreetmap.org/way/524339815",
+      "area_m2": 497.39,
+      "centroid": [
+        120.14890255,
+        30.31832114
+      ],
+      "centroid_local_m": [
+        -294.514,
+        -292.683
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 114.81
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524339816,
+      "osm_url": "https://www.openstreetmap.org/way/524339816",
+      "area_m2": 496.52,
+      "centroid": [
+        120.14921338,
+        30.31918114
+      ],
+      "centroid_local_m": [
+        -264.646,
+        -197.618
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 19.99
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524339817,
+      "osm_url": "https://www.openstreetmap.org/way/524339817",
+      "area_m2": 1052.87,
+      "centroid": [
+        120.1489924,
+        30.31781238
+      ],
+      "centroid_local_m": [
+        -285.881,
+        -348.921
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 149.45
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524339818,
+      "osm_url": "https://www.openstreetmap.org/way/524339818",
+      "area_m2": 640.85,
+      "centroid": [
+        120.14979862,
+        30.31763718
+      ],
+      "centroid_local_m": [
+        -208.409,
+        -368.289
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 71.72
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524339819,
+      "osm_url": "https://www.openstreetmap.org/way/524339819",
+      "area_m2": 773.5,
+      "centroid": [
+        120.15031149,
+        30.31835458
+      ],
+      "centroid_local_m": [
+        -159.126,
+        -288.987
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 23.53
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524339820,
+      "osm_url": "https://www.openstreetmap.org/way/524339820",
+      "area_m2": 650.91,
+      "centroid": [
+        120.15030646,
+        30.31900007
+      ],
+      "centroid_local_m": [
+        -159.609,
+        -217.634
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 25.0
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524374140,
+      "osm_url": "https://www.openstreetmap.org/way/524374140",
+      "area_m2": 714.07,
+      "centroid": [
+        120.15531231,
+        30.32045569
+      ],
+      "centroid_local_m": [
+        321.417,
+        -56.73
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 15.6
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524374141,
+      "osm_url": "https://www.openstreetmap.org/way/524374141",
+      "area_m2": 516.95,
+      "centroid": [
+        120.1554048,
+        30.32017142
+      ],
+      "centroid_local_m": [
+        330.304,
+        -88.154
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 21.95
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524374142,
+      "osm_url": "https://www.openstreetmap.org/way/524374142",
+      "area_m2": 213.61,
+      "centroid": [
+        120.15532875,
+        30.32000141
+      ],
+      "centroid_local_m": [
+        322.996,
+        -106.946
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 10.79
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524374143,
+      "osm_url": "https://www.openstreetmap.org/way/524374143",
+      "area_m2": 862.52,
+      "centroid": [
+        120.15578853,
+        30.32042098
+      ],
+      "centroid_local_m": [
+        367.178,
+        -60.567
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 37.61
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524379992,
+      "osm_url": "https://www.openstreetmap.org/way/524379992",
+      "area_m2": 390.96,
+      "centroid": [
+        120.1505824,
+        30.32402865
+      ],
+      "centroid_local_m": [
+        -133.093,
+        338.225
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 223.13
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524379993,
+      "osm_url": "https://www.openstreetmap.org/way/524379993",
+      "area_m2": 1365.42,
+      "centroid": [
+        120.15178068,
+        30.32455389
+      ],
+      "centroid_local_m": [
+        -17.948,
+        396.285
+      ],
+      "osm_tags": {
+        "building": "yes",
+        "building:levels": "3",
+        "name": "老体育馆"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 172.56
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524379996,
+      "osm_url": "https://www.openstreetmap.org/way/524379996",
+      "area_m2": 301.7,
+      "centroid": [
+        120.15140759,
+        30.32489289
+      ],
+      "centroid_local_m": [
+        -53.798,
+        433.758
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 223.45
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524379997,
+      "osm_url": "https://www.openstreetmap.org/way/524379997",
+      "area_m2": 1574.19,
+      "centroid": [
+        120.15070726,
+        30.32289176
+      ],
+      "centroid_local_m": [
+        -121.095,
+        212.553
+      ],
+      "osm_tags": {
+        "addr:city": "杭州市",
+        "addr:district": "拱墅区",
+        "addr:postcode": "310015",
+        "addr:province": "浙江省",
+        "addr:street": "湖州街",
+        "building": "university",
+        "building:levels": "11",
+        "name": "浙江大学城市学院科技楼"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 192.4
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524379998,
+      "osm_url": "https://www.openstreetmap.org/way/524379998",
+      "area_m2": 1397.96,
+      "centroid": [
+        120.15006624,
+        30.32244937
+      ],
+      "centroid_local_m": [
+        -182.692,
+        163.651
+      ],
+      "osm_tags": {
+        "addr:city": "杭州市",
+        "addr:district": "拱墅区",
+        "addr:postcode": "310015",
+        "addr:province": "浙江省",
+        "addr:street": "舟山东路",
+        "building": "university",
+        "building:levels": "6",
+        "name": "浙江大学城市学院第一教学楼"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 179.98
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524379999,
+      "osm_url": "https://www.openstreetmap.org/way/524379999",
+      "area_m2": 497.9,
+      "centroid": [
+        120.15003034,
+        30.32213508
+      ],
+      "centroid_local_m": [
+        -186.142,
+        128.909
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 145.19
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524380000,
+      "osm_url": "https://www.openstreetmap.org/way/524380000",
+      "area_m2": 1153.17,
+      "centroid": [
+        120.15144425,
+        30.32248992
+      ],
+      "centroid_local_m": [
+        -50.276,
+        168.133
+      ],
+      "osm_tags": {
+        "addr:city": "杭州市",
+        "addr:district": "拱墅区",
+        "addr:postcode": "310015",
+        "addr:province": "浙江省",
+        "addr:street": "舟山东路",
+        "building": "university",
+        "building:levels": "6",
+        "name": "浙江大学城市学院第二教学楼"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 121.25
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524380001,
+      "osm_url": "https://www.openstreetmap.org/way/524380001",
+      "area_m2": 426.13,
+      "centroid": [
+        120.15139261,
+        30.32217293
+      ],
+      "centroid_local_m": [
+        -55.238,
+        133.093
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 126.54
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524380028,
+      "osm_url": "https://www.openstreetmap.org/way/524380028",
+      "area_m2": 871.57,
+      "centroid": [
+        120.15002216,
+        30.32352015
+      ],
+      "centroid_local_m": [
+        -186.928,
+        282.016
+      ],
+      "osm_tags": {
+        "addr:city": "杭州市",
+        "addr:district": "拱墅区",
+        "addr:housenumber": "48-50号",
+        "addr:postcode": "310015",
+        "addr:province": "浙江省",
+        "addr:street": "湖州街",
+        "building": "dormitory",
+        "building:levels": "7",
+        "name": "精诚楼1"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 260.31
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524380030,
+      "osm_url": "https://www.openstreetmap.org/way/524380030",
+      "area_m2": 929.4,
+      "centroid": [
+        120.14849227,
+        30.32526713
+      ],
+      "centroid_local_m": [
+        -333.939,
+        475.126
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 464.21
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524380031,
+      "osm_url": "https://www.openstreetmap.org/way/524380031",
+      "area_m2": 697.9,
+      "centroid": [
+        120.14894925,
+        30.32523335
+      ],
+      "centroid_local_m": [
+        -290.027,
+        471.392
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 424.45
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524380032,
+      "osm_url": "https://www.openstreetmap.org/way/524380032",
+      "area_m2": 767.13,
+      "centroid": [
+        120.1489292,
+        30.32558125
+      ],
+      "centroid_local_m": [
+        -291.953,
+        509.849
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 447.41
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524380033,
+      "osm_url": "https://www.openstreetmap.org/way/524380033",
+      "area_m2": 224.75,
+      "centroid": [
+        120.14844674,
+        30.32558468
+      ],
+      "centroid_local_m": [
+        -338.315,
+        510.228
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 486.0
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524380035,
+      "osm_url": "https://www.openstreetmap.org/way/524380035",
+      "area_m2": 472.08,
+      "centroid": [
+        120.14944214,
+        30.32574682
+      ],
+      "centroid_local_m": [
+        -242.663,
+        528.151
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 420.36
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524380039,
+      "osm_url": "https://www.openstreetmap.org/way/524380039",
+      "area_m2": 1860.41,
+      "centroid": [
+        120.15245423,
+        30.32512117
+      ],
+      "centroid_local_m": [
+        46.776,
+        458.992
+      ],
+      "osm_tags": {
+        "addr:city": "杭州市",
+        "addr:district": "拱墅区",
+        "addr:housenumber": "48-50号",
+        "addr:postcode": "310015",
+        "addr:province": "浙江省",
+        "addr:street": "湖州街",
+        "building": "apartments",
+        "building:levels": "6",
+        "name": "致远楼"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 148.07
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524380040,
+      "osm_url": "https://www.openstreetmap.org/way/524380040",
+      "area_m2": 2940.25,
+      "centroid": [
+        120.15246195,
+        30.3239304
+      ],
+      "centroid_local_m": [
+        47.517,
+        327.364
+      ],
+      "osm_tags": {
+        "addr:city": "杭州市",
+        "addr:district": "拱墅区",
+        "addr:housenumber": "48-50号",
+        "addr:postcode": "310015",
+        "addr:province": "浙江省",
+        "addr:street": "湖州街",
+        "building": "dormitory",
+        "building:levels": "6",
+        "name": "慕贤楼"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 82.3
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524380041,
+      "osm_url": "https://www.openstreetmap.org/way/524380041",
+      "area_m2": 1955.11,
+      "centroid": [
+        120.15315124,
+        30.32389276
+      ],
+      "centroid_local_m": [
+        113.754,
+        323.203
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 56.17
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524380042,
+      "osm_url": "https://www.openstreetmap.org/way/524380042",
+      "area_m2": 1597.85,
+      "centroid": [
+        120.15317161,
+        30.32532048
+      ],
+      "centroid_local_m": [
+        115.711,
+        481.024
+      ],
+      "osm_tags": {
+        "addr:city": "杭州市",
+        "addr:district": "拱墅区",
+        "addr:housenumber": "48-50号",
+        "addr:postcode": "310015",
+        "addr:province": "浙江省",
+        "addr:street": "湖州街",
+        "building": "apartments",
+        "name": "浙江大学城市学院教师公寓"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 115.91
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524380058,
+      "osm_url": "https://www.openstreetmap.org/way/524380058",
+      "area_m2": 7926.75,
+      "centroid": [
+        120.14855189,
+        30.32409299
+      ],
+      "centroid_local_m": [
+        -328.21,
+        345.337
+      ],
+      "osm_tags": {
+        "building": "school",
+        "building:levels": "9",
+        "name": "城院新大楼"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 359.87
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524533655,
+      "osm_url": "https://www.openstreetmap.org/way/524533655",
+      "area_m2": 1025.21,
+      "centroid": [
+        120.14744065,
+        30.31773235
+      ],
+      "centroid_local_m": [
+        -434.992,
+        -357.768
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 226.62
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524533656,
+      "osm_url": "https://www.openstreetmap.org/way/524533656",
+      "area_m2": 2253.75,
+      "centroid": [
+        120.14744809,
+        30.31716286
+      ],
+      "centroid_local_m": [
+        -434.277,
+        -420.72
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 278.87
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524533660,
+      "osm_url": "https://www.openstreetmap.org/way/524533660",
+      "area_m2": 1135.6,
+      "centroid": [
+        120.14840069,
+        30.31726884
+      ],
+      "centroid_local_m": [
+        -342.739,
+        -409.005
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 208.92
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524533661,
+      "osm_url": "https://www.openstreetmap.org/way/524533661",
+      "area_m2": 963.58,
+      "centroid": [
+        120.1483928,
+        30.31687749
+      ],
+      "centroid_local_m": [
+        -343.497,
+        -452.265
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 221.04
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524533666,
+      "osm_url": "https://www.openstreetmap.org/way/524533666",
+      "area_m2": 620.2,
+      "centroid": [
+        120.1466216,
+        30.31713435
+      ],
+      "centroid_local_m": [
+        -513.697,
+        -423.871
+      ],
+      "osm_tags": {
+        "building": "apartments"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 327.72
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524533667,
+      "osm_url": "https://www.openstreetmap.org/way/524533667",
+      "area_m2": 366.32,
+      "centroid": [
+        120.14661886,
+        30.31657478
+      ],
+      "centroid_local_m": [
+        -513.96,
+        -485.726
+      ],
+      "osm_tags": {
+        "building": "apartments"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 376.52
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524533668,
+      "osm_url": "https://www.openstreetmap.org/way/524533668",
+      "area_m2": 393.76,
+      "centroid": [
+        120.14706151,
+        30.31633412
+      ],
+      "centroid_local_m": [
+        -471.425,
+        -512.328
+      ],
+      "osm_tags": {
+        "building": "apartments"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 362.11
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 524533669,
+      "osm_url": "https://www.openstreetmap.org/way/524533669",
+      "area_m2": 487.03,
+      "centroid": [
+        120.14740369,
+        30.31630153
+      ],
+      "centroid_local_m": [
+        -438.544,
+        -515.932
+      ],
+      "osm_tags": {
+        "building": "apartments"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 333.48
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 533165549,
+      "osm_url": "https://www.openstreetmap.org/way/533165549",
+      "area_m2": 544.14,
+      "centroid": [
+        120.15101932,
+        30.31733781
+      ],
+      "centroid_local_m": [
+        -91.108,
+        -401.381
+      ],
+      "osm_tags": {
+        "building": "apartments"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 25.97
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 533165550,
+      "osm_url": "https://www.openstreetmap.org/way/533165550",
+      "area_m2": 515.59,
+      "centroid": [
+        120.1515151,
+        30.317324
+      ],
+      "centroid_local_m": [
+        -43.468,
+        -402.907
+      ],
+      "osm_tags": {
+        "building": "apartments"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 26.07
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 533165551,
+      "osm_url": "https://www.openstreetmap.org/way/533165551",
+      "area_m2": 533.12,
+      "centroid": [
+        120.15100618,
+        30.31711943
+      ],
+      "centroid_local_m": [
+        -92.371,
+        -425.521
+      ],
+      "osm_tags": {
+        "building": "apartments"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 50.14
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 533165552,
+      "osm_url": "https://www.openstreetmap.org/way/533165552",
+      "area_m2": 499.28,
+      "centroid": [
+        120.15151336,
+        30.31710761
+      ],
+      "centroid_local_m": [
+        -43.635,
+        -426.827
+      ],
+      "osm_tags": {
+        "building": "apartments"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 49.98
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 533165553,
+      "osm_url": "https://www.openstreetmap.org/way/533165553",
+      "area_m2": 543.26,
+      "centroid": [
+        120.15099562,
+        30.31689919
+      ],
+      "centroid_local_m": [
+        -93.386,
+        -449.866
+      ],
+      "osm_tags": {
+        "building": "apartments"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 74.5
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 533165554,
+      "osm_url": "https://www.openstreetmap.org/way/533165554",
+      "area_m2": 520.26,
+      "centroid": [
+        120.15149668,
+        30.31688366
+      ],
+      "centroid_local_m": [
+        -45.238,
+        -451.582
+      ],
+      "osm_tags": {
+        "building": "apartments"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 74.77
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 533165555,
+      "osm_url": "https://www.openstreetmap.org/way/533165555",
+      "area_m2": 469.27,
+      "centroid": [
+        120.15097784,
+        30.31668692
+      ],
+      "centroid_local_m": [
+        -95.094,
+        -473.33
+      ],
+      "osm_tags": {
+        "building": "apartments"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 98.01
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 533165556,
+      "osm_url": "https://www.openstreetmap.org/way/533165556",
+      "area_m2": 512.63,
+      "centroid": [
+        120.15149273,
+        30.31666373
+      ],
+      "centroid_local_m": [
+        -45.617,
+        -475.893
+      ],
+      "osm_tags": {
+        "building": "apartments"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 99.08
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536283043,
+      "osm_url": "https://www.openstreetmap.org/way/536283043",
+      "area_m2": 1264.4,
+      "centroid": [
+        120.15195702,
+        30.31691077
+      ],
+      "centroid_local_m": [
+        -1.003,
+        -448.586
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 70.45
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536283044,
+      "osm_url": "https://www.openstreetmap.org/way/536283044",
+      "area_m2": 750.63,
+      "centroid": [
+        120.15196468,
+        30.31707718
+      ],
+      "centroid_local_m": [
+        -0.266,
+        -430.191
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 52.04
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536283045,
+      "osm_url": "https://www.openstreetmap.org/way/536283045",
+      "area_m2": 1756.08,
+      "centroid": [
+        120.15221709,
+        30.3170329
+      ],
+      "centroid_local_m": [
+        23.988,
+        -435.085
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 56.2
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536283046,
+      "osm_url": "https://www.openstreetmap.org/way/536283046",
+      "area_m2": 322.85,
+      "centroid": [
+        120.15262331,
+        30.31723837
+      ],
+      "centroid_local_m": [
+        63.023,
+        -412.372
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 32.33
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536283047,
+      "osm_url": "https://www.openstreetmap.org/way/536283047",
+      "area_m2": 342.28,
+      "centroid": [
+        120.1530414,
+        30.31726822
+      ],
+      "centroid_local_m": [
+        103.198,
+        -409.073
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 43.83
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536283048,
+      "osm_url": "https://www.openstreetmap.org/way/536283048",
+      "area_m2": 317.65,
+      "centroid": [
+        120.15326261,
+        30.31719226
+      ],
+      "centroid_local_m": [
+        124.455,
+        -417.47
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 65.81
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536283049,
+      "osm_url": "https://www.openstreetmap.org/way/536283049",
+      "area_m2": 173.0,
+      "centroid": [
+        120.15245844,
+        30.31677369
+      ],
+      "centroid_local_m": [
+        47.18,
+        -463.739
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 84.15
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536283050,
+      "osm_url": "https://www.openstreetmap.org/way/536283050",
+      "area_m2": 570.43,
+      "centroid": [
+        120.15279373,
+        30.31684263
+      ],
+      "centroid_local_m": [
+        79.4,
+        -456.118
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 76.43
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536283051,
+      "osm_url": "https://www.openstreetmap.org/way/536283051",
+      "area_m2": 387.51,
+      "centroid": [
+        120.15264021,
+        30.31655347
+      ],
+      "centroid_local_m": [
+        64.647,
+        -488.082
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 107.95
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536283052,
+      "osm_url": "https://www.openstreetmap.org/way/536283052",
+      "area_m2": 863.26,
+      "centroid": [
+        120.15220296,
+        30.31651691
+      ],
+      "centroid_local_m": [
+        22.63,
+        -492.123
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 113.26
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536283053,
+      "osm_url": "https://www.openstreetmap.org/way/536283053",
+      "area_m2": 217.96,
+      "centroid": [
+        120.15225094,
+        30.31731066
+      ],
+      "centroid_local_m": [
+        27.242,
+        -404.382
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 25.42
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536283057,
+      "osm_url": "https://www.openstreetmap.org/way/536283057",
+      "area_m2": 789.59,
+      "centroid": [
+        120.15293933,
+        30.317964
+      ],
+      "centroid_local_m": [
+        93.39,
+        -332.161
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 22.5
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536283058,
+      "osm_url": "https://www.openstreetmap.org/way/536283058",
+      "area_m2": 656.36,
+      "centroid": [
+        120.15291415,
+        30.31771091
+      ],
+      "centroid_local_m": [
+        90.971,
+        -360.139
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 20.49
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536283059,
+      "osm_url": "https://www.openstreetmap.org/way/536283059",
+      "area_m2": 689.38,
+      "centroid": [
+        120.15348919,
+        30.3180141
+      ],
+      "centroid_local_m": [
+        146.228,
+        -326.623
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 75.25
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536283060,
+      "osm_url": "https://www.openstreetmap.org/way/536283060",
+      "area_m2": 1078.1,
+      "centroid": [
+        120.15361595,
+        30.31776769
+      ],
+      "centroid_local_m": [
+        158.409,
+        -353.861
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 87.83
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536283064,
+      "osm_url": "https://www.openstreetmap.org/way/536283064",
+      "area_m2": 2330.69,
+      "centroid": [
+        120.14841731,
+        30.32046425
+      ],
+      "centroid_local_m": [
+        -341.143,
+        -55.784
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 23.01
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536283066,
+      "osm_url": "https://www.openstreetmap.org/way/536283066",
+      "area_m2": 432.61,
+      "centroid": [
+        120.14857714,
+        30.31945037
+      ],
+      "centroid_local_m": [
+        -325.784,
+        -167.859
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 28.4
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536283070,
+      "osm_url": "https://www.openstreetmap.org/way/536283070",
+      "area_m2": 2047.01,
+      "centroid": [
+        120.14847386,
+        30.31972168
+      ],
+      "centroid_local_m": [
+        -335.709,
+        -137.868
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 26.59
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536287343,
+      "osm_url": "https://www.openstreetmap.org/way/536287343",
+      "area_m2": 806.02,
+      "centroid": [
+        120.15716335,
+        30.31992554
+      ],
+      "centroid_local_m": [
+        499.288,
+        -115.333
+      ],
+      "osm_tags": {
+        "building": "apartments"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 160.8
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536287344,
+      "osm_url": "https://www.openstreetmap.org/way/536287344",
+      "area_m2": 414.92,
+      "centroid": [
+        120.15780447,
+        30.31969988
+      ],
+      "centroid_local_m": [
+        560.894,
+        -140.278
+      ],
+      "osm_tags": {
+        "building": "apartments"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 226.06
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536287345,
+      "osm_url": "https://www.openstreetmap.org/way/536287345",
+      "area_m2": 419.27,
+      "centroid": [
+        120.15746882,
+        30.31926307
+      ],
+      "centroid_local_m": [
+        528.641,
+        -188.562
+      ],
+      "osm_tags": {
+        "building": "apartments"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 205.98
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536287346,
+      "osm_url": "https://www.openstreetmap.org/way/536287346",
+      "area_m2": 334.0,
+      "centroid": [
+        120.1564677,
+        30.31944567
+      ],
+      "centroid_local_m": [
+        432.441,
+        -168.378
+      ],
+      "osm_tags": {
+        "building": "apartments"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 107.87
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536287347,
+      "osm_url": "https://www.openstreetmap.org/way/536287347",
+      "area_m2": 303.58,
+      "centroid": [
+        120.15600542,
+        30.31894997
+      ],
+      "centroid_local_m": [
+        388.019,
+        -223.173
+      ],
+      "osm_tags": {
+        "building": "apartments"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 89.73
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536287348,
+      "osm_url": "https://www.openstreetmap.org/way/536287348",
+      "area_m2": 398.16,
+      "centroid": [
+        120.15653785,
+        30.31882465
+      ],
+      "centroid_local_m": [
+        439.182,
+        -237.025
+      ],
+      "osm_tags": {
+        "building": "apartments"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 140.04
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536287349,
+      "osm_url": "https://www.openstreetmap.org/way/536287349",
+      "area_m2": 398.16,
+      "centroid": [
+        120.15714385,
+        30.31880965
+      ],
+      "centroid_local_m": [
+        497.414,
+        -238.684
+      ],
+      "osm_tags": {
+        "building": "apartments"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 191.2
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536287350,
+      "osm_url": "https://www.openstreetmap.org/way/536287350",
+      "area_m2": 1408.09,
+      "centroid": [
+        120.15619201,
+        30.31936477
+      ],
+      "centroid_local_m": [
+        405.95,
+        -177.32
+      ],
+      "osm_tags": {
+        "building": "apartments"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 83.54
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536287351,
+      "osm_url": "https://www.openstreetmap.org/way/536287351",
+      "area_m2": 654.74,
+      "centroid": [
+        120.15681163,
+        30.32007854
+      ],
+      "centroid_local_m": [
+        465.49,
+        -98.42
+      ],
+      "osm_tags": {
+        "building": "apartments"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 123.55
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536287362,
+      "osm_url": "https://www.openstreetmap.org/way/536287362",
+      "area_m2": 684.42,
+      "centroid": [
+        120.15743377,
+        30.32020182
+      ],
+      "centroid_local_m": [
+        525.273,
+        -84.793
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 169.3
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536287363,
+      "osm_url": "https://www.openstreetmap.org/way/536287363",
+      "area_m2": 584.03,
+      "centroid": [
+        120.15717715,
+        30.3204909
+      ],
+      "centroid_local_m": [
+        500.614,
+        -52.838
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 136.27
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536287364,
+      "osm_url": "https://www.openstreetmap.org/way/536287364",
+      "area_m2": 1082.72,
+      "centroid": [
+        120.15766567,
+        30.32057948
+      ],
+      "centroid_local_m": [
+        547.557,
+        -43.046
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 181.01
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536287369,
+      "osm_url": "https://www.openstreetmap.org/way/536287369",
+      "area_m2": 227.98,
+      "centroid": [
+        120.15753334,
+        30.3208031
+      ],
+      "centroid_local_m": [
+        534.841,
+        -18.327
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 167.18
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536287371,
+      "osm_url": "https://www.openstreetmap.org/way/536287371",
+      "area_m2": 930.32,
+      "centroid": [
+        120.15809487,
+        30.32009472
+      ],
+      "centroid_local_m": [
+        588.8,
+        -96.631
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 233.08
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536287372,
+      "osm_url": "https://www.openstreetmap.org/way/536287372",
+      "area_m2": 515.52,
+      "centroid": [
+        120.15803116,
+        30.32012654
+      ],
+      "centroid_local_m": [
+        582.678,
+        -93.114
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 226.17
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536287374,
+      "osm_url": "https://www.openstreetmap.org/way/536287374",
+      "area_m2": 3199.75,
+      "centroid": [
+        120.15632892,
+        30.32150281
+      ],
+      "centroid_local_m": [
+        419.105,
+        59.019
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 51.48
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536287375,
+      "osm_url": "https://www.openstreetmap.org/way/536287375",
+      "area_m2": 1599.8,
+      "centroid": [
+        120.15613538,
+        30.3215449
+      ],
+      "centroid_local_m": [
+        400.508,
+        63.671
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 32.88
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536287376,
+      "osm_url": "https://www.openstreetmap.org/way/536287376",
+      "area_m2": 1606.69,
+      "centroid": [
+        120.15596533,
+        30.32312447
+      ],
+      "centroid_local_m": [
+        384.167,
+        238.277
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 16.63
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536287377,
+      "osm_url": "https://www.openstreetmap.org/way/536287377",
+      "area_m2": 1774.13,
+      "centroid": [
+        120.15601035,
+        30.32267056
+      ],
+      "centroid_local_m": [
+        388.492,
+        188.102
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 20.93
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536287378,
+      "osm_url": "https://www.openstreetmap.org/way/536287378",
+      "area_m2": 372.41,
+      "centroid": [
+        120.15633546,
+        30.3226439
+      ],
+      "centroid_local_m": [
+        419.733,
+        185.154
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 52.17
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536287379,
+      "osm_url": "https://www.openstreetmap.org/way/536287379",
+      "area_m2": 3169.74,
+      "centroid": [
+        120.15625303,
+        30.32229323
+      ],
+      "centroid_local_m": [
+        411.813,
+        146.392
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 44.23
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536287383,
+      "osm_url": "https://www.openstreetmap.org/way/536287383",
+      "area_m2": 1813.51,
+      "centroid": [
+        120.15224419,
+        30.3230781
+      ],
+      "centroid_local_m": [
+        26.593,
+        233.151
+      ],
+      "osm_tags": {
+        "building": "yes",
+        "name": "之江一号公寓"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 44.68
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536287384,
+      "osm_url": "https://www.openstreetmap.org/way/536287384",
+      "area_m2": 2041.51,
+      "centroid": [
+        120.15223518,
+        30.3227515
+      ],
+      "centroid_local_m": [
+        25.727,
+        197.049
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 45.43
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536287386,
+      "osm_url": "https://www.openstreetmap.org/way/536287386",
+      "area_m2": 1280.65,
+      "centroid": [
+        120.15229893,
+        30.32166999
+      ],
+      "centroid_local_m": [
+        31.853,
+        77.498
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 38.63
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536287387,
+      "osm_url": "https://www.openstreetmap.org/way/536287387",
+      "area_m2": 452.91,
+      "centroid": [
+        120.15209633,
+        30.32135508
+      ],
+      "centroid_local_m": [
+        12.384,
+        42.688
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 58.21
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536287388,
+      "osm_url": "https://www.openstreetmap.org/way/536287388",
+      "area_m2": 780.56,
+      "centroid": [
+        120.15230223,
+        30.32104852
+      ],
+      "centroid_local_m": [
+        32.17,
+        8.802
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 28.21
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536287391,
+      "osm_url": "https://www.openstreetmap.org/way/536287391",
+      "area_m2": 1180.89,
+      "centroid": [
+        120.1484817,
+        30.32296815
+      ],
+      "centroid_local_m": [
+        -334.955,
+        220.997
+      ],
+      "osm_tags": {
+        "building": "university",
+        "name": "浙江大学城市学院第八教学楼"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 235.97
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536287393,
+      "osm_url": "https://www.openstreetmap.org/way/536287393",
+      "area_m2": 383.44,
+      "centroid": [
+        120.1490987,
+        30.3230498
+      ],
+      "centroid_local_m": [
+        -275.666,
+        230.023
+      ],
+      "osm_tags": {
+        "building": "dormitory",
+        "name": "明德楼3号"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 245.01
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536287394,
+      "osm_url": "https://www.openstreetmap.org/way/536287394",
+      "area_m2": 547.51,
+      "centroid": [
+        120.14941805,
+        30.32317538
+      ],
+      "centroid_local_m": [
+        -244.979,
+        243.904
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 259.33
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536287405,
+      "osm_url": "https://www.openstreetmap.org/way/536287405",
+      "area_m2": 391.43,
+      "centroid": [
+        120.14961913,
+        30.32122401
+      ],
+      "centroid_local_m": [
+        -225.656,
+        28.2
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 43.93
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536287406,
+      "osm_url": "https://www.openstreetmap.org/way/536287406",
+      "area_m2": 438.97,
+      "centroid": [
+        120.14970297,
+        30.32102218
+      ],
+      "centroid_local_m": [
+        -217.6,
+        5.89
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 21.73
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536287407,
+      "osm_url": "https://www.openstreetmap.org/way/536287407",
+      "area_m2": 721.07,
+      "centroid": [
+        120.15013302,
+        30.32121959
+      ],
+      "centroid_local_m": [
+        -176.276,
+        27.711
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 44.14
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536287408,
+      "osm_url": "https://www.openstreetmap.org/way/536287408",
+      "area_m2": 256.0,
+      "centroid": [
+        120.15046275,
+        30.32117122
+      ],
+      "centroid_local_m": [
+        -144.591,
+        22.364
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 39.25
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536287409,
+      "osm_url": "https://www.openstreetmap.org/way/536287409",
+      "area_m2": 206.81,
+      "centroid": [
+        120.15068436,
+        30.32123208
+      ],
+      "centroid_local_m": [
+        -123.295,
+        29.092
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 46.28
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536287410,
+      "osm_url": "https://www.openstreetmap.org/way/536287410",
+      "area_m2": 203.4,
+      "centroid": [
+        120.15065817,
+        30.32100353
+      ],
+      "centroid_local_m": [
+        -125.812,
+        3.828
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 20.98
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536292437,
+      "osm_url": "https://www.openstreetmap.org/way/536292437",
+      "area_m2": 2701.94,
+      "centroid": [
+        120.14699395,
+        30.32157734
+      ],
+      "centroid_local_m": [
+        -477.917,
+        67.256
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 179.08
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536292438,
+      "osm_url": "https://www.openstreetmap.org/way/536292438",
+      "area_m2": 609.81,
+      "centroid": [
+        120.146686,
+        30.32120471
+      ],
+      "centroid_local_m": [
+        -507.509,
+        26.066
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 184.72
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536292439,
+      "osm_url": "https://www.openstreetmap.org/way/536292439",
+      "area_m2": 967.58,
+      "centroid": [
+        120.14739126,
+        30.3211884
+      ],
+      "centroid_local_m": [
+        -439.738,
+        24.264
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 127.22
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536292440,
+      "osm_url": "https://www.openstreetmap.org/way/536292440",
+      "area_m2": 254.46,
+      "centroid": [
+        120.14629833,
+        30.32110877
+      ],
+      "centroid_local_m": [
+        -544.76,
+        15.461
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 208.52
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536292450,
+      "osm_url": "https://www.openstreetmap.org/way/536292450",
+      "area_m2": 512.13,
+      "centroid": [
+        120.14555169,
+        30.32306136
+      ],
+      "centroid_local_m": [
+        -616.507,
+        231.3
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 386.2
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536292451,
+      "osm_url": "https://www.openstreetmap.org/way/536292451",
+      "area_m2": 510.92,
+      "centroid": [
+        120.14558999,
+        30.32279218
+      ],
+      "centroid_local_m": [
+        -612.827,
+        201.546
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 365.02
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536292452,
+      "osm_url": "https://www.openstreetmap.org/way/536292452",
+      "area_m2": 466.45,
+      "centroid": [
+        120.14564223,
+        30.32251978
+      ],
+      "centroid_local_m": [
+        -607.807,
+        171.434
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 343.82
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536292453,
+      "osm_url": "https://www.openstreetmap.org/way/536292453",
+      "area_m2": 1021.96,
+      "centroid": [
+        120.14570843,
+        30.32222089
+      ],
+      "centroid_local_m": [
+        -601.446,
+        138.395
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 321.53
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536292459,
+      "osm_url": "https://www.openstreetmap.org/way/536292459",
+      "area_m2": 2713.8,
+      "centroid": [
+        120.14549028,
+        30.32453016
+      ],
+      "centroid_local_m": [
+        -622.408,
+        393.662
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 508.77
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536292460,
+      "osm_url": "https://www.openstreetmap.org/way/536292460",
+      "area_m2": 2163.73,
+      "centroid": [
+        120.1455485,
+        30.32356269
+      ],
+      "centroid_local_m": [
+        -616.814,
+        286.718
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 423.84
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536292461,
+      "osm_url": "https://www.openstreetmap.org/way/536292461",
+      "area_m2": 2004.22,
+      "centroid": [
+        120.14619567,
+        30.32477648
+      ],
+      "centroid_local_m": [
+        -554.625,
+        420.89
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 495.19
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536292462,
+      "osm_url": "https://www.openstreetmap.org/way/536292462",
+      "area_m2": 1501.38,
+      "centroid": [
+        120.14621688,
+        30.32438072
+      ],
+      "centroid_local_m": [
+        -552.588,
+        377.142
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 456.16
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536292463,
+      "osm_url": "https://www.openstreetmap.org/way/536292463",
+      "area_m2": 3200.27,
+      "centroid": [
+        120.14615441,
+        30.32387966
+      ],
+      "centroid_local_m": [
+        -558.59,
+        321.756
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 413.07
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536292464,
+      "osm_url": "https://www.openstreetmap.org/way/536292464",
+      "area_m2": 608.04,
+      "centroid": [
+        120.14610189,
+        30.32339832
+      ],
+      "centroid_local_m": [
+        -563.637,
+        268.548
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 374.34
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536292465,
+      "osm_url": "https://www.openstreetmap.org/way/536292465",
+      "area_m2": 600.19,
+      "centroid": [
+        120.14611811,
+        30.32309893
+      ],
+      "centroid_local_m": [
+        -562.079,
+        235.453
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 348.91
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536292466,
+      "osm_url": "https://www.openstreetmap.org/way/536292466",
+      "area_m2": 591.63,
+      "centroid": [
+        120.14613038,
+        30.3228169
+      ],
+      "centroid_local_m": [
+        -560.899,
+        204.278
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 326.43
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536292467,
+      "osm_url": "https://www.openstreetmap.org/way/536292467",
+      "area_m2": 2063.36,
+      "centroid": [
+        120.14622932,
+        30.32234828
+      ],
+      "centroid_local_m": [
+        -551.392,
+        152.477
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 286.48
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536292468,
+      "osm_url": "https://www.openstreetmap.org/way/536292468",
+      "area_m2": 1515.2,
+      "centroid": [
+        120.14677743,
+        30.32284261
+      ],
+      "centroid_local_m": [
+        -498.723,
+        207.12
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 285.55
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536292469,
+      "osm_url": "https://www.openstreetmap.org/way/536292469",
+      "area_m2": 2718.26,
+      "centroid": [
+        120.14743922,
+        30.32315087
+      ],
+      "centroid_local_m": [
+        -435.129,
+        241.195
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 280.93
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536292470,
+      "osm_url": "https://www.openstreetmap.org/way/536292470",
+      "area_m2": 154.71,
+      "centroid": [
+        120.14759048,
+        30.32277049
+      ],
+      "centroid_local_m": [
+        -420.594,
+        199.148
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 236.68
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536292471,
+      "osm_url": "https://www.openstreetmap.org/way/536292471",
+      "area_m2": 469.33,
+      "centroid": [
+        120.14757545,
+        30.32243993
+      ],
+      "centroid_local_m": [
+        -422.039,
+        162.607
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 205.05
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536292472,
+      "osm_url": "https://www.openstreetmap.org/way/536292472",
+      "area_m2": 1237.62,
+      "centroid": [
+        120.14733242,
+        30.32235868
+      ],
+      "centroid_local_m": [
+        -445.392,
+        153.626
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 210.53
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 536292494,
+      "osm_url": "https://www.openstreetmap.org/way/536292494",
+      "area_m2": 619.66,
+      "centroid": [
+        120.14766209,
+        30.32571011
+      ],
+      "centroid_local_m": [
+        -413.713,
+        524.093
+      ],
+      "osm_tags": {
+        "building": "school",
+        "building:levels": "3",
+        "name": "艺术楼（教师办公室楼）"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 546.84
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 539765563,
+      "osm_url": "https://www.openstreetmap.org/way/539765563",
+      "area_m2": 457.76,
+      "centroid": [
+        120.14542085,
+        30.31838537
+      ],
+      "centroid_local_m": [
+        -629.08,
+        -285.584
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 313.26
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 539765564,
+      "osm_url": "https://www.openstreetmap.org/way/539765564",
+      "area_m2": 444.99,
+      "centroid": [
+        120.14543999,
+        30.31822472
+      ],
+      "centroid_local_m": [
+        -627.241,
+        -303.342
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 321.8
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 539765565,
+      "osm_url": "https://www.openstreetmap.org/way/539765565",
+      "area_m2": 574.27,
+      "centroid": [
+        120.1454193,
+        30.3180646
+      ],
+      "centroid_local_m": [
+        -629.229,
+        -321.042
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 334.06
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 539765566,
+      "osm_url": "https://www.openstreetmap.org/way/539765566",
+      "area_m2": 520.57,
+      "centroid": [
+        120.14542164,
+        30.31790219
+      ],
+      "centroid_local_m": [
+        -629.004,
+        -338.994
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 345.27
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 539765567,
+      "osm_url": "https://www.openstreetmap.org/way/539765567",
+      "area_m2": 550.1,
+      "centroid": [
+        120.14542621,
+        30.31774113
+      ],
+      "centroid_local_m": [
+        -628.565,
+        -356.798
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 356.78
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 544457599,
+      "osm_url": "https://www.openstreetmap.org/way/544457599",
+      "area_m2": 951.53,
+      "centroid": [
+        120.1500257,
+        30.32383837
+      ],
+      "centroid_local_m": [
+        -186.588,
+        317.192
+      ],
+      "osm_tags": {
+        "addr:city": "杭州市",
+        "addr:district": "拱墅区",
+        "addr:housenumber": "48-50号",
+        "addr:postcode": "310015",
+        "addr:province": "浙江省",
+        "addr:street": "湖州街",
+        "building": "dormitory",
+        "building:levels": "7",
+        "name": "精诚楼2"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 266.79
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 544459650,
+      "osm_url": "https://www.openstreetmap.org/way/544459650",
+      "area_m2": 3443.91,
+      "centroid": [
+        120.15003719,
+        30.32458593
+      ],
+      "centroid_local_m": [
+        -185.484,
+        399.827
+      ],
+      "osm_tags": {
+        "building": "yes",
+        "building:levels": "2",
+        "name": "晨苑食堂"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 297.96
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 544459651,
+      "osm_url": "https://www.openstreetmap.org/way/544459651",
+      "area_m2": 3035.22,
+      "centroid": [
+        120.14926496,
+        30.32374278
+      ],
+      "centroid_local_m": [
+        -259.69,
+        306.625
+      ],
+      "osm_tags": {
+        "addr:city": "杭州市",
+        "addr:district": "拱墅区",
+        "addr:housenumber": "48-50号",
+        "addr:postcode": "310015",
+        "addr:province": "浙江省",
+        "addr:street": "湖州街",
+        "building": "dormitory",
+        "building:levels": "7",
+        "name": "明德楼"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 321.84
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 544683851,
+      "osm_url": "https://www.openstreetmap.org/way/544683851",
+      "area_m2": 219.93,
+      "centroid": [
+        120.15102506,
+        30.32488118
+      ],
+      "centroid_local_m": [
+        -90.557,
+        432.463
+      ],
+      "osm_tags": {
+        "building": "yes",
+        "name": "浙江大学城市学院校医务室"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 244.94
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 544920834,
+      "osm_url": "https://www.openstreetmap.org/way/544920834",
+      "area_m2": 1410.86,
+      "centroid": [
+        120.15626233,
+        30.32382884
+      ],
+      "centroid_local_m": [
+        412.707,
+        316.137
+      ],
+      "osm_tags": {
+        "building": "yes",
+        "name": "维纳假日酒店",
+        "tourism": "hotel"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 50.78
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 544920835,
+      "osm_url": "https://www.openstreetmap.org/way/544920835",
+      "area_m2": 973.42,
+      "centroid": [
+        120.15597879,
+        30.32429453
+      ],
+      "centroid_local_m": [
+        385.46,
+        367.616
+      ],
+      "osm_tags": {
+        "building": "yes",
+        "name": "易融酒店",
+        "tourism": "hotel"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 58.64
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 544920836,
+      "osm_url": "https://www.openstreetmap.org/way/544920836",
+      "area_m2": 387.58,
+      "centroid": [
+        120.15612825,
+        30.32445042
+      ],
+      "centroid_local_m": [
+        399.822,
+        384.847
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 80.42
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 544920837,
+      "osm_url": "https://www.openstreetmap.org/way/544920837",
+      "area_m2": 1113.98,
+      "centroid": [
+        120.1557071,
+        30.32469554
+      ],
+      "centroid_local_m": [
+        359.353,
+        411.942
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 63.84
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 544920838,
+      "osm_url": "https://www.openstreetmap.org/way/544920838",
+      "area_m2": 367.59,
+      "centroid": [
+        120.15581084,
+        30.32488699
+      ],
+      "centroid_local_m": [
+        369.321,
+        433.105
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 84.48
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 544920839,
+      "osm_url": "https://www.openstreetmap.org/way/544920839",
+      "area_m2": 1153.18,
+      "centroid": [
+        120.15540899,
+        30.32563366
+      ],
+      "centroid_local_m": [
+        330.707,
+        515.643
+      ],
+      "osm_tags": {
+        "building": "yes",
+        "name": "纳德自由酒店",
+        "tourism": "hotel"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 138.12
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 544920840,
+      "osm_url": "https://www.openstreetmap.org/way/544920840",
+      "area_m2": 953.15,
+      "centroid": [
+        120.15543222,
+        30.32538761
+      ],
+      "centroid_local_m": [
+        332.939,
+        488.444
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 112.15
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 545391846,
+      "osm_url": "https://www.openstreetmap.org/way/545391846",
+      "area_m2": 9640.82,
+      "centroid": [
+        120.15748897,
+        30.32514142
+      ],
+      "centroid_local_m": [
+        530.577,
+        461.23
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 231.02
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 545391847,
+      "osm_url": "https://www.openstreetmap.org/way/545391847",
+      "area_m2": 4018.28,
+      "centroid": [
+        120.15782763,
+        30.32492107
+      ],
+      "centroid_local_m": [
+        563.12,
+        436.873
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 242.83
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 545391848,
+      "osm_url": "https://www.openstreetmap.org/way/545391848",
+      "area_m2": 166.26,
+      "centroid": [
+        120.15727308,
+        30.3255205
+      ],
+      "centroid_local_m": [
+        509.832,
+        503.134
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 239.1
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 545391855,
+      "osm_url": "https://www.openstreetmap.org/way/545391855",
+      "area_m2": 11106.13,
+      "centroid": [
+        120.15849609,
+        30.32444017
+      ],
+      "centroid_local_m": [
+        627.354,
+        383.714
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 275.23
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 545391887,
+      "osm_url": "https://www.openstreetmap.org/way/545391887",
+      "area_m2": 936.88,
+      "centroid": [
+        120.15701284,
+        30.32357303
+      ],
+      "centroid_local_m": [
+        484.825,
+        287.861
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 117.31
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 545391888,
+      "osm_url": "https://www.openstreetmap.org/way/545391888",
+      "area_m2": 427.77,
+      "centroid": [
+        120.15716046,
+        30.3237395
+      ],
+      "centroid_local_m": [
+        499.01,
+        306.262
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 132.17
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 545391889,
+      "osm_url": "https://www.openstreetmap.org/way/545391889",
+      "area_m2": 587.34,
+      "centroid": [
+        120.15746197,
+        30.32362114
+      ],
+      "centroid_local_m": [
+        527.982,
+        293.178
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 160.47
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 545391890,
+      "osm_url": "https://www.openstreetmap.org/way/545391890",
+      "area_m2": 469.31,
+      "centroid": [
+        120.15774382,
+        30.32354663
+      ],
+      "centroid_local_m": [
+        555.067,
+        284.943
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 187.55
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 545391891,
+      "osm_url": "https://www.openstreetmap.org/way/545391891",
+      "area_m2": 110.4,
+      "centroid": [
+        120.1568792,
+        30.3238357
+      ],
+      "centroid_local_m": [
+        471.983,
+        316.896
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 107.17
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 545391892,
+      "osm_url": "https://www.openstreetmap.org/way/545391892",
+      "area_m2": 298.71,
+      "centroid": [
+        120.15697437,
+        30.32403937
+      ],
+      "centroid_local_m": [
+        481.128,
+        339.41
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 122.74
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 545391893,
+      "osm_url": "https://www.openstreetmap.org/way/545391893",
+      "area_m2": 691.49,
+      "centroid": [
+        120.1579733,
+        30.32326189
+      ],
+      "centroid_local_m": [
+        577.118,
+        253.467
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 209.59
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 545391894,
+      "osm_url": "https://www.openstreetmap.org/way/545391894",
+      "area_m2": 444.97,
+      "centroid": [
+        120.15791778,
+        30.32296655
+      ],
+      "centroid_local_m": [
+        571.782,
+        220.821
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 204.24
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 545391895,
+      "osm_url": "https://www.openstreetmap.org/way/545391895",
+      "area_m2": 1358.16,
+      "centroid": [
+        120.15725824,
+        30.32314216
+      ],
+      "centroid_local_m": [
+        508.406,
+        240.232
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 140.87
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 545391896,
+      "osm_url": "https://www.openstreetmap.org/way/545391896",
+      "area_m2": 1537.15,
+      "centroid": [
+        120.15752794,
+        30.32312483
+      ],
+      "centroid_local_m": [
+        534.322,
+        238.316
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 166.78
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 545391897,
+      "osm_url": "https://www.openstreetmap.org/way/545391897",
+      "area_m2": 458.44,
+      "centroid": [
+        120.15769548,
+        30.32274064
+      ],
+      "centroid_local_m": [
+        550.421,
+        195.848
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 182.86
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 545391898,
+      "osm_url": "https://www.openstreetmap.org/way/545391898",
+      "area_m2": 174.38,
+      "centroid": [
+        120.15774008,
+        30.32248668
+      ],
+      "centroid_local_m": [
+        554.707,
+        167.776
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 187.14
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 966906723,
+      "osm_url": "https://www.openstreetmap.org/way/966906723",
+      "area_m2": 24628.35,
+      "centroid": [
+        120.15523571,
+        30.3191743
+      ],
+      "centroid_local_m": [
+        314.055,
+        -198.375
+      ],
+      "osm_tags": {
+        "building": "train_station",
+        "layer": "-1",
+        "name": "善贤",
+        "name:en": "Shanxian",
+        "name:zh": "善贤",
+        "opening_hours": "06:09-23:49",
+        "operator": "杭州杭港地铁五号线有限公司",
+        "ref": "3，5",
+        "start_date": "-",
+        "wikidata": "Q21245989"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）；该轮廓贴/跨界（见 boundary_contact），但质心在界外且标签为非校园设施，按统一规则剔除并保留待复核",
+      "centroid_to_nearest_campus_boundary_m": 15.84,
+      "boundary_contact": {
+        "S": {
+          "vertices_inside": 1,
+          "edge_boundary_contacts": 2
+        }
+      }
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 1009287033,
+      "osm_url": "https://www.openstreetmap.org/way/1009287033",
+      "area_m2": 186.14,
+      "centroid": [
+        120.15535012,
+        30.31973306
+      ],
+      "centroid_local_m": [
+        325.05,
+        -136.61
+      ],
+      "osm_tags": {
+        "building": "transportation",
+        "name": "C"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）；该轮廓贴/跨界（见 boundary_contact），但质心在界外且标签为非校园设施，按统一规则剔除并保留待复核",
+      "centroid_to_nearest_campus_boundary_m": 6.46,
+      "boundary_contact": {
+        "S": {
+          "vertices_inside": 1,
+          "edge_boundary_contacts": 2
+        }
+      }
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 1009287034,
+      "osm_url": "https://www.openstreetmap.org/way/1009287034",
+      "area_m2": 118.95,
+      "centroid": [
+        120.15645082,
+        30.32082794
+      ],
+      "centroid_local_m": [
+        430.818,
+        -15.581
+      ],
+      "osm_tags": {
+        "building": "transportation",
+        "name": "B2"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 63.16
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 1009287035,
+      "osm_url": "https://www.openstreetmap.org/way/1009287035",
+      "area_m2": 118.06,
+      "centroid": [
+        120.15667327,
+        30.32028699
+      ],
+      "centroid_local_m": [
+        452.194,
+        -75.378
+      ],
+      "osm_tags": {
+        "building": "transportation",
+        "name": "B1"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 99.46
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 1009287036,
+      "osm_url": "https://www.openstreetmap.org/way/1009287036",
+      "area_m2": 120.92,
+      "centroid": [
+        120.15609653,
+        30.31965756
+      ],
+      "centroid_local_m": [
+        396.774,
+        -144.956
+      ],
+      "osm_tags": {
+        "building": "transportation",
+        "name": "A"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 72.14
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 1238859462,
+      "osm_url": "https://www.openstreetmap.org/way/1238859462",
+      "area_m2": 406.24,
+      "centroid": [
+        120.14709698,
+        30.3256535
+      ],
+      "centroid_local_m": [
+        -468.016,
+        517.836
+      ],
+      "osm_tags": {
+        "building": "yes",
+        "building:levels": "2"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 552.83
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 1267635559,
+      "osm_url": "https://www.openstreetmap.org/way/1267635559",
+      "area_m2": 721.54,
+      "centroid": [
+        120.14718902,
+        30.32566624
+      ],
+      "centroid_local_m": [
+        -459.172,
+        519.244
+      ],
+      "osm_tags": {
+        "building": "school",
+        "building:levels": "5",
+        "name": "高二楼"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 551.87
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 1267635565,
+      "osm_url": "https://www.openstreetmap.org/way/1267635565",
+      "area_m2": 673.68,
+      "centroid": [
+        120.14724676,
+        30.32535499
+      ],
+      "centroid_local_m": [
+        -453.623,
+        484.839
+      ],
+      "osm_tags": {
+        "building": "school",
+        "building:levels": "5",
+        "name": "高一楼"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 517.19
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 1267635566,
+      "osm_url": "https://www.openstreetmap.org/way/1267635566",
+      "area_m2": 597.87,
+      "centroid": [
+        120.14640755,
+        30.32578878
+      ],
+      "centroid_local_m": [
+        -534.265,
+        532.79
+      ],
+      "osm_tags": {
+        "building": "school",
+        "building:levels": "3",
+        "name": "射击馆及阶梯教室"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 588.18
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 1487875267,
+      "osm_url": "https://www.openstreetmap.org/way/1487875267",
+      "area_m2": 388.24,
+      "centroid": [
+        120.14606394,
+        30.32197269
+      ],
+      "centroid_local_m": [
+        -567.284,
+        110.959
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 278.55
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 1487875268,
+      "osm_url": "https://www.openstreetmap.org/way/1487875268",
+      "area_m2": 1472.97,
+      "centroid": [
+        120.14593132,
+        30.3214707
+      ],
+      "centroid_local_m": [
+        -580.028,
+        55.468
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 260.05
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 1487875319,
+      "osm_url": "https://www.openstreetmap.org/way/1487875319",
+      "area_m2": 891.27,
+      "centroid": [
+        120.15583812,
+        30.3176683
+      ],
+      "centroid_local_m": [
+        371.943,
+        -364.848
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 186.36
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 1487875320,
+      "osm_url": "https://www.openstreetmap.org/way/1487875320",
+      "area_m2": 890.98,
+      "centroid": [
+        120.15566277,
+        30.31741748
+      ],
+      "centroid_local_m": [
+        355.093,
+        -392.574
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 206.72
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 1487875321,
+      "osm_url": "https://www.openstreetmap.org/way/1487875321",
+      "area_m2": 1062.19,
+      "centroid": [
+        120.15545792,
+        30.31714801
+      ],
+      "centroid_local_m": [
+        335.409,
+        -422.361
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 231.42
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 1487875322,
+      "osm_url": "https://www.openstreetmap.org/way/1487875322",
+      "area_m2": 203.61,
+      "centroid": [
+        120.1537547,
+        30.31871785
+      ],
+      "centroid_local_m": [
+        171.742,
+        -248.831
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 77.77
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 1487875323,
+      "osm_url": "https://www.openstreetmap.org/way/1487875323",
+      "area_m2": 184.96,
+      "centroid": [
+        120.15395936,
+        30.31867598
+      ],
+      "centroid_local_m": [
+        191.408,
+        -253.46
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 82.07
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 1487875327,
+      "osm_url": "https://www.openstreetmap.org/way/1487875327",
+      "area_m2": 168.21,
+      "centroid": [
+        120.15388656,
+        30.31848477
+      ],
+      "centroid_local_m": [
+        184.412,
+        -274.596
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 103.32
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 1487875328,
+      "osm_url": "https://www.openstreetmap.org/way/1487875328",
+      "area_m2": 3074.72,
+      "centroid": [
+        120.15330352,
+        30.31845894
+      ],
+      "centroid_local_m": [
+        128.386,
+        -277.451
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 56.69
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 1496395134,
+      "osm_url": "https://www.openstreetmap.org/way/1496395134",
+      "area_m2": 1421.13,
+      "centroid": [
+        120.14947381,
+        30.32536373
+      ],
+      "centroid_local_m": [
+        -239.62,
+        485.805
+      ],
+      "osm_tags": {
+        "building": "yes",
+        "building:levels": "5",
+        "name": "医学院实验室"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 391.04
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 1503881516,
+      "osm_url": "https://www.openstreetmap.org/way/1503881516",
+      "area_m2": 692.49,
+      "centroid": [
+        120.14621537,
+        30.32008542
+      ],
+      "centroid_local_m": [
+        -552.732,
+        -97.659
+      ],
+      "osm_tags": {
+        "building": "residential"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 185.09
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 1503881517,
+      "osm_url": "https://www.openstreetmap.org/way/1503881517",
+      "area_m2": 542.04,
+      "centroid": [
+        120.14622099,
+        30.3195694
+      ],
+      "centroid_local_m": [
+        -552.192,
+        -154.701
+      ],
+      "osm_tags": {
+        "building": "residential"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 189.86
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 1503881518,
+      "osm_url": "https://www.openstreetmap.org/way/1503881518",
+      "area_m2": 822.81,
+      "centroid": [
+        120.14692277,
+        30.3197692
+      ],
+      "centroid_local_m": [
+        -484.757,
+        -132.615
+      ],
+      "osm_tags": {
+        "building": "residential"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 119.51
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 1503881519,
+      "osm_url": "https://www.openstreetmap.org/way/1503881519",
+      "area_m2": 748.69,
+      "centroid": [
+        120.14752369,
+        30.32065852
+      ],
+      "centroid_local_m": [
+        -427.012,
+        -34.309
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 84.62
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 1503881520,
+      "osm_url": "https://www.openstreetmap.org/way/1503881520",
+      "area_m2": 351.16,
+      "centroid": [
+        120.14602523,
+        30.32070834
+      ],
+      "centroid_local_m": [
+        -571.004,
+        -28.802
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 213.73
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 1503881521,
+      "osm_url": "https://www.openstreetmap.org/way/1503881521",
+      "area_m2": 566.2,
+      "centroid": [
+        120.14630529,
+        30.32076862
+      ],
+      "centroid_local_m": [
+        -544.092,
+        -22.139
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 190.74
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 1503881522,
+      "osm_url": "https://www.openstreetmap.org/way/1503881522",
+      "area_m2": 397.54,
+      "centroid": [
+        120.1465702,
+        30.32051421
+      ],
+      "centroid_local_m": [
+        -518.636,
+        -50.262
+      ],
+      "osm_tags": {
+        "building": "residential"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 157.35
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 1503881523,
+      "osm_url": "https://www.openstreetmap.org/way/1503881523",
+      "area_m2": 397.52,
+      "centroid": [
+        120.14705725,
+        30.32052349
+      ],
+      "centroid_local_m": [
+        -471.834,
+        -49.236
+      ],
+      "osm_tags": {
+        "building": "residential"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 113.63
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 1503881524,
+      "osm_url": "https://www.openstreetmap.org/way/1503881524",
+      "area_m2": 333.46,
+      "centroid": [
+        120.14749893,
+        30.32051463
+      ],
+      "centroid_local_m": [
+        -429.392,
+        -50.215
+      ],
+      "osm_tags": {
+        "building": "residential"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 76.04
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 1503881525,
+      "osm_url": "https://www.openstreetmap.org/way/1503881525",
+      "area_m2": 311.75,
+      "centroid": [
+        120.14757196,
+        30.3200359
+      ],
+      "centroid_local_m": [
+        -422.374,
+        -103.134
+      ],
+      "osm_tags": {
+        "building": "residential"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 55.08
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 1503881526,
+      "osm_url": "https://www.openstreetmap.org/way/1503881526",
+      "area_m2": 308.36,
+      "centroid": [
+        120.14750065,
+        30.31963489
+      ],
+      "centroid_local_m": [
+        -429.227,
+        -147.461
+      ],
+      "osm_tags": {
+        "building": "residential"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 70.72
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 1503881527,
+      "osm_url": "https://www.openstreetmap.org/way/1503881527",
+      "area_m2": 457.92,
+      "centroid": [
+        120.1475437,
+        30.31957401
+      ],
+      "centroid_local_m": [
+        -425.089,
+        -154.191
+      ],
+      "osm_tags": {
+        "building": "yes"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 70.63
+    },
+    {
+      "osm_type": "way",
+      "osm_way_id": 1503881530,
+      "osm_url": "https://www.openstreetmap.org/way/1503881530",
+      "area_m2": 5156.85,
+      "centroid": [
+        120.14658399,
+        30.31854576
+      ],
+      "centroid_local_m": [
+        -517.311,
+        -267.853
+      ],
+      "osm_tags": {
+        "building": "school"
+      },
+      "reason": "outside_campus_boundary",
+      "detail": "建筑质心不位于 OSM 南/北校区任一闭合多边形内（OSM bbox 查询含周边建筑）",
+      "centroid_to_nearest_campus_boundary_m": 214.95
+    }
+  ],
+  "rules": {
+    "geometry": "OSM way 闭合、去重后>=3顶点、面积>0、简单多边形（无自相交）",
+    "min_area_m2": 20.0,
+    "duplicate": "质心距离 < 1.5 m 且 面积比 > 0.97 视为重复",
+    "campus_membership": "建筑质心（多边形面积质心）落在 OSM way 331503475 或 331503477 闭合多边形内；两边界无重叠",
+    "sort_key": "centroid.lat 降序（北→南），同纬度 centroid.lon 升序（西→东），osm_way_id 升序兜底"
+  },
+  "summary": {
+    "invalid": 0,
+    "too_small": 0,
+    "duplicate": 0,
+    "outside_campus_boundary": 195,
+    "outside_touching_boundary": 2,
+    "outside_within_25m_of_boundary": 14
+  }
+}

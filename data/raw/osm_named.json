@@ -1,0 +1,113 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-24T13:22:36Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 3610057231,
+  "lat": 30.3206500,
+  "lon": 120.1537040,
+  "tags": {
+    "amenity": "bicycle_rental",
+    "name": "树人大学大门右侧自行车租赁点"
+  }
+},
+{
+  "type": "node",
+  "id": 3610057232,
+  "lat": 30.3206762,
+  "lon": 120.1542709,
+  "tags": {
+    "amenity": "bicycle_rental",
+    "name": "树人大学大门左侧自行车租赁点"
+  }
+},
+{
+  "type": "way",
+  "id": 331503473,
+  "center": {
+    "lat": 30.3174034,
+    "lon": 120.1499824
+  },
+  "tags": {
+    "highway": "residential",
+    "name": "树人街"
+  }
+},
+{
+  "type": "way",
+  "id": 331503475,
+  "center": {
+    "lat": 30.3191838,
+    "lon": 120.1517474
+  },
+  "tags": {
+    "amenity": "university",
+    "name": "浙江树人大学南校区"
+  }
+},
+{
+  "type": "way",
+  "id": 331503477,
+  "center": {
+    "lat": 30.3225850,
+    "lon": 120.1542455
+  },
+  "tags": {
+    "amenity": "university",
+    "name": "浙江树人大学北校区"
+  }
+},
+{
+  "type": "way",
+  "id": 530950118,
+  "center": {
+    "lat": 30.3175280,
+    "lon": 120.1410851
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "杭州市树人小学"
+  }
+},
+{
+  "type": "way",
+  "id": 833470431,
+  "center": {
+    "lat": 30.3130971,
+    "lon": 120.1514547
+  },
+  "tags": {
+    "cycleway": "lane",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "树人学院",
+    "name:en": "Shaoxing Road",
+    "name:zh": "绍兴路",
+    "name:zh-Latn-pinyin": "Shàoxīng Lù",
+    "oneway": "yes",
+    "source": "survey"
+  }
+},
+{
+  "type": "way",
+  "id": 1146457650,
+  "center": {
+    "lat": 30.3175351,
+    "lon": 120.1440040
+  },
+  "tags": {
+    "highway": "residential",
+    "name": "树人街",
+    "name:en": "Shuren Street"
+  }
+}
+
+  ]
+}

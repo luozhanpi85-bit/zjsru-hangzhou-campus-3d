@@ -1,0 +1,14 @@
+{
+  "zoom": 18,
+  "xmin": 218559,
+  "xmax": 218568,
+  "ymin": 107879,
+  "ymax": 107887,
+  "lat0": 30.3163,
+  "lat1": 30.3258,
+  "lon0": 120.1455,
+  "lon1": 120.158,
+  "width": 2560,
+  "height": 2304,
+  "source": "Esri World Imagery (accessed 2026-12-24, QA/mapping only)"
+}

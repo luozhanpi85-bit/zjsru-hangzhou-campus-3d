@@ -1,0 +1,845 @@
+{
+  "manifest_version": "1.0",
+  "project": "浙江树人学院杭州拱宸桥校区公开影像与外观证据",
+  "scope": "仅杭州拱宸桥校区（南、北校区）；不包含绍兴杨汛桥校区建筑/照片/几何。",
+  "access_date": "2026-12-24",
+  "prepared_by": "Agent C（影像与建筑外观）",
+  "triage_note": "19个落盘文件：官方实景/新闻/公众号照片16张（其中1张为纯室内、1张为低清入口局部、1张为不可逐格归属的后勤拼图）、官方示意图/考场图2张、明确标注的方案效果图1张。所有文件均已用 read_image 逐张目视；用途与局限见各条。",
+  "counts": {
+    "total_files": 19,
+    "photographic_files": 16,
+    "photographic_note": "包含1张纯室内（018）、1张低清入口局部照片（010）、1张无法逐格配楼的后勤拼图（019）及1张名称牌（015）；不是16张都可直接当完整立面。",
+    "official_schematic_maps": 2,
+    "nonphotographic_rendering": 1,
+    "high_or_medium_confidence_exterior_photos": 12,
+    "high_or_medium_confidence_exterior_photo_ids": [
+      "HZ-IMG-001",
+      "HZ-IMG-004",
+      "HZ-IMG-005",
+      "HZ-IMG-006",
+      "HZ-IMG-007",
+      "HZ-IMG-008",
+      "HZ-IMG-009",
+      "HZ-IMG-011",
+      "HZ-IMG-013",
+      "HZ-IMG-014",
+      "HZ-IMG-015",
+      "HZ-IMG-016"
+    ],
+    "note_on_exterior_count": "上述12含1张名称牌015（证名非立面）。010低清入口、012低名置信、019未分格未计入。",
+    "additional_collaborator_derived_zooms_present": 2
+  },
+  "images": [
+    {
+      "id": "HZ-IMG-001",
+      "file": "hz_img_001.jpg",
+      "local_path": "research/imagery/hz_img_001.jpg",
+      "title": "拱宸桥校区（浙江树人学院官网校园风光页官方航拍）",
+      "source_type": "official_aerial_photo",
+      "publisher": "浙江树人学院（官网校园风光栏目）",
+      "article_title": "拱宸桥校区",
+      "article_url": "https://www.zjsru.edu.cn/info/1100/7134.htm",
+      "original_image_url": "https://www.zjsru.edu.cn/__local/9/6C/07/E0C71D462A149AF3442E968E255_96EE9DB6_3DB5F6.jpg",
+      "pub_date": "2022-09-02",
+      "pub_date_note": "官网发布日期，不等于拍摄日期；页面未给拍摄日期/作者。",
+      "access_date": "2026-12-24",
+      "campus_scope": "杭州拱宸桥校区；画面为北校区体育馆—田径场—交叉科学研究院一带的高斜俯视，不是全校正射图。",
+      "visible_subjects": [
+        "左下：近方形深绿/蓝灰玻璃幕墙大楼（交叉科学研究院/北校区9号楼），右侧为浅灰石材实墙竖向书挡，平屋顶可见多组空调/设备；其北侧紧邻红粉+绿色室外球场。",
+        "中部：大型独立场馆，深灰褐色条肋金属坡屋顶（桶形/弧坡感），南向正面是高大门框式浅灰石柱廊：两根粗壮方柱+多道水平横梁，形成深阴影门斗；前有宽大红褐色台阶段与对称种植台，两侧各一座玻璃方盒（恐为楼梯/电梯间）。",
+        "右中：红褐塑胶跑道围合绿茵足球场；跑道西侧近场馆处有长排白色膜/桁架看台雨棚；场馆在跑道西侧、室外球场东侧。",
+        "右下前景：白色多层楼群，平屋顶、红褐色檐口/女儿墙压顶与端部竖向红色饰带，白色外墙规则横向长窗，窗下或窗旁密布空调外机；楼顶有红瓦小亭/楼梯间及通信天线。",
+        "左侧中远景：多栋白色/灰白色多层板楼，条形窗、空调外机、平屋顶；背景为校外高层住宅和城市天际线。"
+      ],
+      "what_it_can_prove": [
+        "官方把此航拍作为杭州拱宸桥校区风光发布；可与2021年交叉科学研究院启用照、2022年该院侧前视照互证左下玻璃楼。",
+        "强有力地呈现体育区空间关系：室外球场在玻璃楼北侧，体育馆在球场东侧/田径跑道西侧；与官方8号楼位置图的『9号楼（交叉科学研究院）—球场—体育馆—跑道』相邻关系一致。",
+        "可作体育馆N-05（及体育场看台）的体量、屋顶、入口立面参考；可作交叉科学研究院屋顶设备与整体体量参考；可作右下红檐白楼这类未定名楼的群体外观参考。"
+      ],
+      "what_it_cannot_prove": [
+        "不能把画面中央带巨大门框的场馆认作南校区图信中心/贺田图书馆。该建筑是北校区体育区场馆（外观+官方示意图相邻关系判定，高度可信但标题未逐栋点名）。",
+        "图中没有可明确逐栋标注的图信中心、树人礼堂、行政楼、第一/二/三实验楼、A1–A4或B1–B2；不能把远景白楼随意配名。",
+        "不能证明背立面、内部结构、精确层数、尺寸或图面朝向；无人机镜头有透视压缩。"
+      ],
+      "identification_confidence": "高（玻璃楼经同楼两套官方照片+地图互证；中央场馆为体育馆系空间关系综合判定，非逐栋图注）",
+      "limitations": "官网配图无逐栋图例；天空/色彩经后期；右下白楼群具体楼名留待Agent B/A交叉核实。",
+      "format": "JPEG",
+      "width": 5199,
+      "height": 2921,
+      "bytes": 4044278,
+      "sha256": "86dff5a39e9124b34f9018cee2276b2a8c093d9e0a71239e7275d97d744b229b"
+    },
+    {
+      "id": "HZ-IMG-002",
+      "file": "hz_img_002.png",
+      "local_path": "research/imagery/hz_img_002.png",
+      "title": "浙江树人学院8号楼位置图（继续教育学院官方位置示意图）",
+      "source_type": "official_schematic_map",
+      "publisher": "浙江树人学院继续教育学院",
+      "article_title": "浙江树人学院8号楼位置图",
+      "article_url": "https://cjxy.zjsru.edu.cn/info/1043/10593.htm",
+      "original_image_url": "https://cjxy.zjsru.edu.cn/__local/D/E7/25/AF6804A5558304652A4DF0EB2AF_1228C67D_16F2D7.png",
+      "pub_date": "2025-12-23 14:54:33",
+      "pub_date_note": "页面标注日期与来源：继续教育学院。",
+      "access_date": "2026-12-24",
+      "campus_scope": "杭州拱宸桥校区（南、北校区一张总览，官方示意图）。",
+      "visible_subjects": [
+        "白模轴测示意图+道路/球场彩色底图，红框圈出东侧8号楼；红色箭头从树人街8号南校区南门沿东侧到8号楼。",
+        "可读标签（按图面）：南校区南门、树人街；教学主楼A1/A2/A3/A4；上部『裙房B2』『裙房B1』（放大局部可读；官微与生活地图习惯称B1/B2，归属教学主楼组）；贺田图书馆、树人礼堂、树人之家、15/13（第三实验大楼）/14（生物与环境工程学院楼）/16（第一实验大楼）/17/18/22/23号楼、西区服务中心、食堂、南校区西门；北校区南门、9号楼（交叉科学研究院）、10号楼（实验室）、11号楼（青创园）、接待中心、20号楼（第二实验大楼）、行政中心2、查济民大厦（行政中心1）、2/3/4/5/6/7/8号楼、26号楼、结构实验室、雕塑馆、艺术馆、中国邮政。",
+        "运动区：体育馆位于跑道西侧；红绿球场位于体育馆西/西南、9号楼北侧；26号楼/结构实验室在跑道东南侧。"
+      ],
+      "what_it_can_prove": [
+        "官方对杭州校区楼名、编号与相对拓扑的权威文字/标注来源（名称证据强）。",
+        "证明8号楼位于校园东侧近上塘路/善贤站一侧，建议考生从树人街8号南校区南门进入；证明继续教育学院官网公开地址写为舟山东路36号浙江树人学院8号楼（页面文字）。",
+        "地图上『贺田图书馆』、『树人礼堂』、『体育馆』等名称属于杭州拱宸桥校区，不应与杨汛桥混用。"
+      ],
+      "identification_confidence": " A（名称/相对位置，官方图）；D（几何/立面，仅示意）",
+      "limitations": "总图分辨率1872×962；个别极北侧小字未用于关键结论。目录内另有协作者预先生成的两张局部放大hz_position_map_south_zoom.png / hz_position_map_north_zoom.png可供阅读，仅衍生裁切。",
+      "format": "PNG",
+      "width": 1872,
+      "height": 962,
+      "bytes": 1503959,
+      "sha256": "6eeb8e5af1a7edda47e0486e629cdc1b060eba813a6f8d09f78efb8e252c0bf4",
+      "what_it_cannot_prove": [
+        "不是测绘地图/实景照：白模为风格化拉伸块体，不按比例；不能据此量层数、高度、开间、立面材质颜色或真实轮廓。",
+        "块体形状（例如礼堂椭圆、图书馆台地）仅拓扑提示，不能当实际屋顶/立面；图中无逐栋背立面信息。",
+        "图中『树兰国际医学院』在两翼出现属示意标注，不能据此确定当前全部使用功能或楼层归属。"
+      ]
+    },
+    {
+      "id": "HZ-IMG-003",
+      "file": "hz_img_003.png",
+      "local_path": "research/imagery/hz_img_003.png",
+      "title": "浙江树人学院对外考试常见考场位置图（继续教育学院官方示意图）",
+      "source_type": "official_schematic_exam_map",
+      "publisher": "浙江树人学院继续教育学院",
+      "article_title": "对外考试常见考场位置图",
+      "article_url": "https://cjxy.zjsru.edu.cn/info/1093/10583.htm",
+      "original_image_url": "https://cjxy.zjsru.edu.cn/__local/7/78/D0/C3F66D64FFC80343CC3000F6E78_C6B81C37_17D5E4.png",
+      "pub_date": "2025-12-26 14:31:50",
+      "pub_date_note": "页面显示日期照录（采集日为2026-12-24，日期早于采集日）；来源继续教育学院。",
+      "access_date": "2026-12-24",
+      "campus_scope": "杭州拱宸桥校区。",
+      "visible_subjects": [
+        "与HZ-IMG-002同一白模底图，叠加考场颜色框/编号路线。",
+        "红框圈住A1、A2、A3、A4四栋，红色数字1标注『A1-A4楼考场』；紫色框圈住10号楼（实验室）/接待中心/20号楼（第二实验大楼）一带，紫色数字2标注『20号楼考场』；黄色框圈住8号楼，黄色数字3标注『8号楼考场』。",
+        "南门进出及红色/紫色步行箭头；右下提醒『建议考生从树人街8号南校区南门进入』。"
+      ],
+      "what_it_can_prove": [
+        "官方继续教育学院把A1–A4、20号楼、8号楼列为对外考试常见考场并给出空间位置；A1–A4为南校区南门内成组建筑。",
+        "再次证明20号楼=第二实验大楼，位于北校区南门西侧附近；8号楼东侧近地铁善贤站。"
+      ],
+      "what_it_cannot_prove": [
+        "仍为示意白模，不能证明各楼立面、层数、屋顶形式；色框是路线/考场标识，不是建筑实际颜色。",
+        "未标明树人礼堂、行政楼等的具体外观；不要将白模简化造型当真实建筑。"
+      ],
+      "identification_confidence": "A（考场名称/位置示意）；D（立面/几何）",
+      "limitations": "页面日期2025-12-26照录，可能与站点录入时间有关；不建议用于测绘。",
+      "format": "PNG",
+      "width": 1872,
+      "height": 962,
+      "bytes": 1562084,
+      "sha256": "db4d206f4fa3eed3ed2b63338d6c50c996d40931e0d3d9eca68d93cf32618984"
+    },
+    {
+      "id": "HZ-IMG-004",
+      "file": "hz_img_004.jpg",
+      "local_path": "research/imagery/hz_img_004.jpg",
+      "title": "拱宸桥校区贺田图书馆（官网校园风光页正面大图）",
+      "source_type": "official_photo",
+      "publisher": "浙江树人学院（官网校园风光栏目）",
+      "article_title": "拱宸桥校区贺田图书馆",
+      "article_url": "https://www.zjsru.edu.cn/info/1100/7133.htm",
+      "original_image_url": "https://www.zjsru.edu.cn/__local/0/CA/A8/577633C2B93CBD1898468B2D79F_CD446C57_34BEC0.jpg",
+      "pub_date": "2022-09-02",
+      "pub_date_note": "官网发布日期，图注仅楼名，未给拍摄日期/作者；色调可能经校方宣传后期。",
+      "access_date": "2026-12-24",
+      "campus_scope": "杭州拱宸桥校区，南校区中心贺田图书馆/图信中心主入口正面。",
+      "visible_subjects": [
+        "整体：高耸矩形塔楼居中，坐落在横向展开的低层长裙房之上；正面近乎对称。前方中轴铺装广场向主入口收束，两侧为几何刺绣式绿篱/草坪花坛，铺地中央有圆形校徽式章徽。",
+        "塔楼：浅灰/暖灰石材或石质挂板网格饰面；左右端是远厚于中间开间的实墙书挡式塔墩，顶部略高出屋面并呈台阶形收头；塔顶蓝绿色反射玻璃水平通带；主体正立面可见规则多排横向带形窗（照片中可逐排辨识约8排完整/大部分窗带；官微文字称全楼十一层，塔身排数与台地层不完全可直接互对）。",
+        "主立面窗墙：奶油灰竖向壁柱把窗分成约7个开间，窗为深色/浅灰铝框多扇组合窗；层间实墙带与竖柱构成规整网格。塔楼两侧嵌有竖向蓝色玻璃幕墙条带，外角石墩像书框包住玻璃。",
+        "裙房：约3层高的低长横向体量，与塔楼同为浅灰石材；前檐为一系列厚实矩形石柱/壁柱，柱间玻璃退进形成深廊；中部主入口抬高、宽台阶入内，门楣有小型金色中文字样（疑为馆名，缩略图不逐字硬认）。",
+        "屋顶/入口细部：塔楼正前、裙房屋面中央有低矮的蓝绿色玻璃采光顶（多坡温室状，金属格栅分块）；裙房平屋顶有阶梯状女儿墙、屋顶绿化/花池及设备。",
+        "环境与光线：暖色夕照，蓝天边缘暖橙；广场大体开阔，两侧绿化遮挡裙房两端底部；远处城市住宅楼在后方。"
+      ],
+      "what_it_can_prove": [
+        "官方明确把该楼称作『拱宸桥校区贺田图书馆』；可扎实作为图信中心/图书馆主入口正面外观的材质、色系、窗带、塔墩、裙房柱廊、玻璃采光顶、入口台阶与前方广场的证据。",
+        "与HZ-IMG-005/006/007三种视角互证：同一塔楼（实墙塔墩+蓝玻璃顶带/竖条）与低长裙房的组合稳定存在。"
+      ],
+      "what_it_cannot_prove": [
+        "只证明正对主入口的一面及可见屋顶；不能证明背立面、东西侧完整立面、各翼具体楼层平面或入口内部门厅。",
+        "塔楼实际精确层数不能仅凭窗排数硬判；『十一层』来自官微文字（2020/2022），应标注为官方文字+照片外观综合。",
+        "不能证明未来/当前无改动；2022官网图像或经专业修图，颜色/光比非严格测量。"
+      ],
+      "identification_confidence": "A（官方逐楼命名）",
+      "limitations": "宣传图可能HDR/后期；正面透视压缩裙房深度；未提供建筑尺寸。",
+      "format": "JPEG",
+      "width": 4818,
+      "height": 2710,
+      "bytes": 3456704,
+      "sha256": "21a3e1245cd8f8a53859067b0016ba62e4a7f19f929e09f9089b1e76d9cf28eb"
+    },
+    {
+      "id": "HZ-IMG-005",
+      "file": "hz_img_005.jpg",
+      "local_path": "research/imagery/hz_img_005.jpg",
+      "title": "图信中心/贺田图书馆正面全景（官微《前浪 + 后浪 = 拱宸桥校区》配图）",
+      "source_type": "official_wechat_photo",
+      "publisher": "浙江树人大学官方微信公众号（现浙江树人学院）",
+      "article_title": "前浪 + 后浪 = 拱宸桥校区",
+      "article_url": "https://mp.weixin.qq.com/s/62O4AsKJkRWxEZtYw_8uzw",
+      "page_img_url_640": "https://mmbiz.qpic.cn/mmbiz_jpg/0YPcnTVUjyFuB6D7ia9XI6s6LdotQZACvpYVUGQrNQdI9vFm8sTE2ocfNGkK05j9fZYG6iaMIWYCJiao6qHXgEkfA/640?wx_fmt=jpeg",
+      "original_image_url": "https://mmbiz.qpic.cn/mmbiz_jpg/0YPcnTVUjyFuB6D7ia9XI6s6LdotQZACvpYVUGQrNQdI9vFm8sTE2ocfNGkK05j9fZYG6iaMIWYCJiao6qHXgEkfA/0?wx_fmt=jpeg",
+      "pub_date": "2020-08-12 00:00",
+      "pub_date_note": "文章发布时间；正文署『图片：郑伟进 树大暖粉提供』，单图拍摄日期未注，可能早于发布日。",
+      "access_date": "2026-12-24",
+      "campus_scope": "杭州拱宸桥校区。正文在『图信中心』标题下紧接此图；校区由同文其他建筑/官微主题与2022游园指南摘要交叉确认。",
+      "visible_subjects": [
+        "开阔超宽幅/全景视角：中央高塔+向两侧延伸的低长裙房，前有大片铺地广场与带状花坛/灌木；有行人作尺度。",
+        "塔楼正面有石质角墩、多条横向窗带和顶端蓝色玻璃带；其位置处于画面正中，裙房两翼较平缓展开。",
+        "若按全景图直读，两翼与塔顶有弯曲感；这是超宽幅拼接/广角畸变，HZ-IMG-004近正视更平直，不能据弯线断定弧形平面。",
+        "裙房前柱廊可辨，入口前有红色横幅/展板（临时物）；前景紫叶灌木、草坪、阶梯式花池；晴朗蓝天。"
+      ],
+      "what_it_can_prove": [
+        "官方文章直接放在『图信中心』小节，并为『图信中心十一层的建筑』提供实景配图；与官网『贺田图书馆』正面照是同一建筑。",
+        "展示建筑与门前大广场/绿化轴线的实际关系，佐证图信中心为南校区中心地标；展示晴日灰白石+蓝玻璃实际色调。"
+      ],
+      "what_it_cannot_prove": [
+        "不能把全景拉伸的弧线当真实曲墙，不能量比例；不证明西/东/背立面或侧翼完整长度。",
+        "不能据图确定精确层数、层高、尺寸；临时横幅、绿化花境随时间可变。"
+      ],
+      "identification_confidence": "高（官微在大标题『图信中心』下配图，视觉与官网『贺田图书馆』一致）",
+      "limitations": "全景畸变明显；图片宽2592×1080，画质中等；发布日2020年，或比官网2022照更早，夜景/翻修差异未核实。",
+      "format": "JPEG",
+      "width": 2592,
+      "height": 1080,
+      "bytes": 321333,
+      "sha256": "2aedee501d015da6beae9f7dfb6fb452f2599ef20c45f4389bd3886f92739305"
+    },
+    {
+      "id": "HZ-IMG-006",
+      "file": "hz_img_006.jpg",
+      "local_path": "research/imagery/hz_img_006.jpg",
+      "title": "图信中心/贺田图书馆仰视斜前方（官微《前浪 + 后浪 = 拱宸桥校区》配图）",
+      "source_type": "official_wechat_photo",
+      "publisher": "浙江树人大学官方微信公众号（现浙江树人学院）",
+      "article_title": "前浪 + 后浪 = 拱宸桥校区",
+      "article_url": "https://mp.weixin.qq.com/s/62O4AsKJkRWxEZtYw_8uzw",
+      "page_img_url_640": "https://mmbiz.qpic.cn/mmbiz_jpg/0YPcnTVUjyFuB6D7ia9XI6s6LdotQZACvKw5LdWia72Xl4gVM2vpEnQFD2uFvASvA6ODdSj1d831xJwnHskBec2Q/640?wx_fmt=jpeg",
+      "original_image_url": "https://mmbiz.qpic.cn/mmbiz_jpg/0YPcnTVUjyFuB6D7ia9XI6s6LdotQZACvKw5LdWia72Xl4gVM2vpEnQFD2uFvASvA6ODdSj1d831xJwnHskBec2Q/0?wx_fmt=jpeg",
+      "pub_date": "2020-08-12 00:00",
+      "pub_date_note": "文章发布时间；摄影署名郑伟进/树大暖粉，单图日期未注。",
+      "access_date": "2026-12-24",
+      "campus_scope": "杭州拱宸桥校区图信中心/贺田图书馆。",
+      "visible_subjects": [
+        "低角度斜前方仰拍：右前方高塔竖直感强，塔身两实墙角墩厚重；朝前的玻璃竖带和侧向蓝色玻璃幕墙形成转角。",
+        "浅灰/米灰石质挂板带细密分缝；多排横向窗带，窗间浅色实墙；顶部通长蓝色玻璃带。",
+        "塔下低裙房向右前伸展，外墙浅灰石板，矩形大窗带银灰/蓝灰反光；柱廊在左后延伸，入口被绿化/路灯/花丛部分遮。",
+        "前景橙黄色花朵和绿叶、黑色路灯、少量行人；暖阳侧光使石材偏米色。"
+      ],
+      "what_it_can_prove": [
+        "同一建筑斜前方可见的真实塔楼侧面竖带、裙房立面模块与窗墙质感；可帮助建模者理解塔楼进深与裙房包围关系，而非只看正面平面图。",
+        "坐实浅暖灰石材+蓝绿玻璃+银灰铝窗框的色材组合。"
+      ],
+      "what_it_cannot_prove": [
+        "广角仰拍使塔楼向上收拢、角度偏暖；不可量精确层高/宽度。",
+        "前景遮挡裙房入口及底部，不能完整证明入口形式；不等同背立面。"
+      ],
+      "identification_confidence": "高",
+      "limitations": "花朵/路灯/行人位于前景；广角透视明显。",
+      "format": "JPEG",
+      "width": 3008,
+      "height": 2000,
+      "bytes": 688598,
+      "sha256": "44756ab9b6994a2c0fd3d9eb6500913133d86f024228e64f08fdc2c9fcdc3e52"
+    },
+    {
+      "id": "HZ-IMG-007",
+      "file": "hz_img_007.jpg",
+      "local_path": "research/imagery/hz_img_007.jpg",
+      "title": "图信中心/贺田图书馆与树人广场晴日正面（官微《前浪 + 后浪 = 拱宸桥校区》配图）",
+      "source_type": "official_wechat_photo",
+      "publisher": "浙江树人大学官方微信公众号（现浙江树人学院）",
+      "article_title": "前浪 + 后浪 = 拱宸桥校区",
+      "article_url": "https://mp.weixin.qq.com/s/62O4AsKJkRWxEZtYw_8uzw",
+      "page_img_url_640": "https://mmbiz.qpic.cn/mmbiz_jpg/0YPcnTVUjyFuB6D7ia9XI6s6LdotQZACvGrACjncpbibGCK1ZqibjcvXiaOYjoafPuIQZqL1ibVxhxjZpSKlq44wHrA/640?wx_fmt=jpeg",
+      "original_image_url": "https://mmbiz.qpic.cn/mmbiz_jpg/0YPcnTVUjyFuB6D7ia9XI6s6LdotQZACvGrACjncpbibGCK1ZqibjcvXiaOYjoafPuIQZqL1ibVxhxjZpSKlq44wHrA/0?wx_fmt=jpeg",
+      "pub_date": "2020-08-12 00:00",
+      "pub_date_note": "文章发布时间；单图拍摄日期未注，紧接『树人广场』『图信中心门前那块广场』文字前。",
+      "access_date": "2026-12-24",
+      "campus_scope": "杭州拱宸桥校区南校区，图信中心及其门前树人广场。",
+      "visible_subjects": [
+        "略俯视、偏右的晴天广角：灰白塔楼居中偏右，顶层蓝色玻璃带和两侧蓝色竖向玻璃条明显；矩形塔顶轮廓平直，角部石墩有台阶状收头。",
+        "塔身横向窗排清晰，约8排可见窗带（含底层局部），浅暖灰石材偏粉白；塔前低矮浅绿玻璃坡顶隐约在裙房屋面。",
+        "宽长裙房横贯画面，中部柱廊/入口凹入，两翼呈连续石柱-玻璃开间；红幅/展板为临时物。",
+        "前景几何花坛：低绿篱、草坪、红/黄/粉花卉带，中央通道与条纹铺地；左下台阶、底部石砌花台、盆栽与路灯；左后有白色/浅色楼房。",
+        "天空高饱和蓝，建筑受光较亮，呈校方宣传图式的清亮调色。"
+      ],
+      "what_it_can_prove": [
+        "图信中心与门前广场（官微称树人广场）的直接实景关系；显示主入口立面整体轮廓、塔/裙比例、窗带节奏和校园中轴式绿化。",
+        "与HZ-IMG-004在材质、角墩、蓝玻璃、长裙房方面一致；照片年代早于或同于2022官网图，可作外观对照，但不等同现状复核。"
+      ],
+      "what_it_cannot_prove": [
+        "不能证明背面、侧背面或裙房完整内部；画面左/右端部分截出。",
+        "不应当作精确测绘；调色偏蓝偏艳，实际石材颜色以多图综合（浅暖灰/灰白）。"
+      ],
+      "identification_confidence": "高",
+      "limitations": "彩色增强/广角；照片可能非拍摄于发布日。",
+      "format": "JPEG",
+      "width": 3008,
+      "height": 2000,
+      "bytes": 619684,
+      "sha256": "07c0b09bfca716968d6040835a6fcf7ca4880d00e539cdd34cab12a744eb50d7"
+    },
+    {
+      "id": "HZ-IMG-008",
+      "file": "hz_img_008.jpg",
+      "local_path": "research/imagery/hz_img_008.jpg",
+      "title": "教学主楼组内院与多层空中连廊（官微《前浪 + 后浪 = 拱宸桥校区》配图）",
+      "source_type": "official_wechat_photo",
+      "publisher": "浙江树人大学官方微信公众号（现浙江树人学院）",
+      "article_title": "前浪 + 后浪 = 拱宸桥校区",
+      "article_url": "https://mp.weixin.qq.com/s/62O4AsKJkRWxEZtYw_8uzw",
+      "page_img_url_640": "https://mmbiz.qpic.cn/mmbiz_jpg/0YPcnTVUjyFuB6D7ia9XI6s6LdotQZACv4Oib40OX6ca0qsdvf1hGNvwiazMia3RYsTtosRqdPxSzrt6AJOO6TVrtg/640?wx_fmt=jpeg",
+      "original_image_url": "https://mmbiz.qpic.cn/mmbiz_jpg/0YPcnTVUjyFuB6D7ia9XI6s6LdotQZACv4Oib40OX6ca0qsdvf1hGNvwiazMia3RYsTtosRqdPxSzrt6AJOO6TVrtg/0?wx_fmt=jpeg",
+      "pub_date": "2020-08-12 00:00",
+      "pub_date_note": "文章发布时间；单图日期未注，位于『教学主楼』小节。",
+      "access_date": "2026-12-24",
+      "campus_scope": "杭州拱宸桥校区教学主楼组内院；具体哪两栋/哪两翼未逐图标注。",
+      "visible_subjects": [
+        "雨天地面湿润反光的内院视角：左右高层翼楼围合水院，中间高处多道开敞式混凝土连廊横跨；可见至少两层不同高度的横向连桥，楼面上有金属栏杆，连桥由方柱支承，局部带花池。",
+        "楼体：米黄/浅粉米色细小面砖墙，层间白色/浅石色横向腰线；下部1–2层基座为粉红/鲑红色磨光花岗岩板，上部窗洞矩形深色铝框，部分窗内蓝窗帘；左翼较白、右翼受光偏暖粉。",
+        "正面中央可见一段宽台阶向上穿过连桥下方，两侧粉红花岗岩矮墙/种植池，有绿篱植物；右后侧可见另一拱门式连桥落脚/坡道。",
+        "前景浅色石材铺地形成镜面水膜，倒映连桥；左侧弧形抬高花坛有鲜花，行人撑红、黄伞。"
+      ],
+      "what_it_can_prove": [
+        "教学主楼建筑群内部确实存在多层架空连廊/天桥连接各翼的核心外观特征（图片+官微小节归属），是区别于普通单体楼的重要可建模元素。",
+        "可作连廊/内院可见面的材料与色系：浅米/粉米墙砖、粉红花岗岩基座、白色水平带、灰色混凝土连桥与金属栏杆。",
+        "仅为教学主楼群某内院局部，非某个确定A/B楼号正面。"
+      ],
+      "what_it_cannot_prove": [
+        "不能从本图辨认连桥具体连接A1–A4/B1–B2中哪两栋，也不能推定层号、总连廊数量或每栋全貌。",
+        "非主入口/临街立面，不证明背立面；雨天湿地反光并非永久水池。"
+      ],
+      "identification_confidence": "中高（文章『教学主楼』段落直接配图；细部楼号未注明）",
+      "limitations": "仅1080×662；树木和人物少，但两侧楼体均被画框截断，无法看全高；强透视。",
+      "format": "JPEG",
+      "width": 1080,
+      "height": 662,
+      "bytes": 139026,
+      "sha256": "e4cb38392847fe4f3bf841b67eb7e747ff14d4b36d22ed9160b661c31e924668"
+    },
+    {
+      "id": "HZ-IMG-009",
+      "file": "hz_img_009.jpg",
+      "local_path": "research/imagery/hz_img_009.jpg",
+      "title": "教学主楼组一栋浅色教学楼的屋顶镂空钢架与长立面（官微《前浪 + 后浪 = 拱宸桥校区》配图）",
+      "source_type": "official_wechat_photo",
+      "publisher": "浙江树人大学官方微信公众号（现浙江树人学院）",
+      "article_title": "前浪 + 后浪 = 拱宸桥校区",
+      "article_url": "https://mp.weixin.qq.com/s/62O4AsKJkRWxEZtYw_8uzw",
+      "page_img_url_640": "https://mmbiz.qpic.cn/mmbiz_jpg/0YPcnTVUjyFuB6D7ia9XI6s6LdotQZACvXfumpIrKl6aKtIyRR8dUV3Mms85r3V5HO0XjVrM87wnZUicjJAy9TVA/640?wx_fmt=jpeg",
+      "original_image_url": "https://mmbiz.qpic.cn/mmbiz_jpg/0YPcnTVUjyFuB6D7ia9XI6s6LdotQZACvXfumpIrKl6aKtIyRR8dUV3Mms85r3V5HO0XjVrM87wnZUicjJAy9TVA/0?wx_fmt=jpeg",
+      "pub_date": "2020-08-12 00:00",
+      "pub_date_note": "文章发布时间；单图日期未注，位于『教学主楼』小节、A1–B2文字之前。",
+      "access_date": "2026-12-24",
+      "campus_scope": "杭州拱宸桥校区教学主楼组；具体为哪一栋/哪一翼未逐图标注，照片带校庆横幅可能为较早年份。",
+      "visible_subjects": [
+        "晴天广场边的一栋浅粉米/奶油色多层教学楼：可见大面宽长体量，左端为较封闭的山墙/楼梯间，开一条竖向深色玻璃窗；右后侧伸出较低裙楼。",
+        "外墙浅米偏粉小砖/涂料感，层间有连续浅白色水平腰线，立面以竖向浅色壁柱划分开间；窗多为矩形深/浅框多扇窗，部分窗带室内帘/防护格。",
+        "底层色调较暗，似架空/基座或受廊影；屋顶平直之上架一圈浅灰白色镂空钢/混凝土框架（立柱+横梁格构，像屋顶装饰格架/花架，不像封闭楼层），转角处框架伸出墙外。",
+        "左前转角挂长条红底白字竖幅（含『…校庆…』等字样，临时宣传物）；底层多处红色竖幅。",
+        "前景硬化前广场、弧形花境、细叶苏铁/灌木、限速15圆牌；明蓝天空；楼后左露出另一同色系类似楼。"
+      ],
+      "what_it_can_prove": [
+        "官微『教学主楼』小节展示的这一类楼外观：浅米粉墙面、水平白腰线、矩形窗、平屋顶上醒目的开放式框架格构；可作为主教学楼组可见装饰/屋顶特征参考。",
+        "可见约5–6个使用层（受阴影和角度影响，精确层数需更多证据）；至少可确认不是高层塔楼，而是横向展开的多层板式楼。"
+      ],
+      "what_it_cannot_prove": [
+        "不能把本楼指定为A1/A2/A3/A4/B1/B2中的某一栋；不能假定所有教学主楼翼都同高同饰面（内院图HZ-IMG-008显示粉红花岗岩基座等更细部）。",
+        "红条幅文字/颜色为临时物，不可建为永久固定构件；屋顶钢架是否可上人不明。",
+        "照片或为2020年前较早时期，之后粉刷/维修状态未核实。"
+      ],
+      "identification_confidence": "中高（官方文章小节归属明确，具体楼号未给）",
+      "limitations": "光线造成米粉色偏暖；只见前侧/山墙一角，不见背面；屋顶镂空格架属可见但不建议给结构用途下结论。",
+      "format": "JPEG",
+      "width": 1961,
+      "height": 1437,
+      "bytes": 277843,
+      "sha256": "eab708007cb69caa0510926b160b7c7b1dad2105b7ea326aea4b5a52fa4b4910"
+    },
+    {
+      "id": "HZ-IMG-010",
+      "file": "hz_img_010.jpg",
+      "local_path": "research/imagery/hz_img_010.jpg",
+      "title": "实验楼教学中心入口局部（官微实验楼段落配图，低清动态模糊）",
+      "source_type": "official_wechat_photo",
+      "publisher": "浙江树人大学官方微信公众号（现浙江树人学院）",
+      "article_title": "前浪 + 后浪 = 拱宸桥校区",
+      "article_url": "https://mp.weixin.qq.com/s/62O4AsKJkRWxEZtYw_8uzw",
+      "page_img_url_640": "https://mmbiz.qpic.cn/mmbiz_jpg/0YPcnTVUjyFuB6D7ia9XI6s6LdotQZACvOOb14K7nMh2qJuhXiaM7MQUryYZia4O2anLwzLCtmLN2jgbQdoWBz9ng/640?wx_fmt=jpeg",
+      "original_image_url": "https://mmbiz.qpic.cn/mmbiz_jpg/0YPcnTVUjyFuB6D7ia9XI6s6LdotQZACvOOb14K7nMh2qJuhXiaM7MQUryYZia4O2anLwzLCtmLN2jgbQdoWBz9ng/0?wx_fmt=jpeg",
+      "pub_date": "2020-08-12 00:00",
+      "pub_date_note": "文章发布时间；单图日期未注。",
+      "access_date": "2026-12-24",
+      "campus_scope": "杭州拱宸桥校区；位于官微实验楼介绍段落（在『第二实验楼…机房重地』之后、下一标题『北校区26号楼』之前），故推定为第二实验楼（20号楼）入口可能性高，但单图无楼号。",
+      "visible_subjects": [
+        "街面平视入口近景：米黄/浅赭色大块瓷砖墙（或柱面），下方灰米色砖踢脚墙裙；右侧为灰框玻璃双扇门，玻璃中部横贴绿色防撞条，门内可见楼梯/厅。",
+        "左侧为同入口组的深色玻璃/标识墙，白色中英文字样可辨片段『…科学与技术实验…』『与电子工程实验…』『工程实验…』，显示实验教学中心/工程实验类挂牌；中间柱面贴一块黄铜色牌、两张紫白/白告示及右侧蓝边通知。",
+        "门上方横挂红底白字横幅，可辨末尾『（中级）考试』（临时考务横幅）；右邻墙有灰色金属格栅窗和米灰砖墙，前有树木。",
+        "前景灰色沥青路面、黄色虚线、白色方向箭头、一排灰色石球隔离墩；骑电动车两人驶过，人物/车辆明显动态模糊。"
+      ],
+      "what_it_can_prove": [
+        "仅能证明实验楼相关段落的某入口局部可见的瓷砖色、玻璃门/绿色腰线、挂牌、临时横幅及门前交通；实验室教学中心挂牌片段是功能线索。",
+        "作为低清辅助局部参考，不纳入整体体量判断。"
+      ],
+      "what_it_cannot_prove": [
+        "不能仅凭模糊照片确定具体是第二实验楼还是其他实验楼入口，更不证明其整体层数、屋顶、背面、总入口数；不能完整辨读所有挂牌单位名称。",
+        "动态模糊/压缩重，不宜作文字或精确比例证据；红横幅是临时物。"
+      ],
+      "identification_confidence": "低–中（段落归属推定；外观局部真实）",
+      "limitations": "800×533低清、运动模糊、主体被人车遮挡。",
+      "format": "JPEG",
+      "width": 800,
+      "height": 533,
+      "bytes": 60255,
+      "sha256": "62126771d45516288eaa96cc9c75aad17ac669b7af29db9fd4c7cf60f389fecc"
+    },
+    {
+      "id": "HZ-IMG-011",
+      "file": "hz_img_011.jpg",
+      "local_path": "research/imagery/hz_img_011.jpg",
+      "title": "高层学生宿舍双塔与外挂阳台（官微『住宿三角区』段落配图，具体楼名未注）",
+      "source_type": "official_wechat_photo",
+      "publisher": "浙江树人大学官方微信公众号（现浙江树人学院）",
+      "article_title": "前浪 + 后浪 = 拱宸桥校区",
+      "article_url": "https://mp.weixin.qq.com/s/62O4AsKJkRWxEZtYw_8uzw",
+      "page_img_url_640": "https://mmbiz.qpic.cn/mmbiz_jpg/0YPcnTVUjyFuB6D7ia9XI6s6LdotQZACviaj3vGFwicfiaoqbI0UZIrJN1oh355w09icyI1ZAUwAjnbLPJhAhdbjvjg/640?wx_fmt=jpeg",
+      "original_image_url": "https://mmbiz.qpic.cn/mmbiz_jpg/0YPcnTVUjyFuB6D7ia9XI6s6LdotQZACviaj3vGFwicfiaoqbI0UZIrJN1oh355w09icyI1ZAUwAjnbLPJhAhdbjvjg/0?wx_fmt=jpeg",
+      "pub_date": "2020-08-12 00:00",
+      "pub_date_note": "文章发布时间；单图日期未注。",
+      "access_date": "2026-12-24",
+      "campus_scope": "杭州拱宸桥校区北校区宿舍区（文章『住宿三角区』段落）；具体楼号/名称未直接标注。",
+      "visible_subjects": [
+        "园路尽头仰视两栋并列高层宿舍塔楼，外观相近，浅米白/灰白色框架；两楼之间由多层低矮米色/砖红基座连接（底部形成可穿越门洞/通道），中间缝隙还能看到后退的一栋窄米黄高层及坡/平顶红瓦小构件。",
+        "两塔约16–18层（逐层目测，非官方数）；立面为密集重复的凹入阳台/方正开间网格，蓝绿色镀膜玻璃窗、黑色/深色栏杆，多处挂空调外机；塔顶有退台/小塔冠和竖向装饰柱。",
+        "前景高大香樟等绿树遮住部分中低层；灰色沥青路、白色路灯、校名石/汽车与停放电动车。",
+        "两塔立面上有竖向青蓝/灰色线条与逐层外廊/阳台形成的强烈格构阴影；整体2000年代高层宿舍风格。"
+      ],
+      "what_it_can_prove": [
+        "校方官微住宿段落展示的北校区高层宿舍群真实外观：双塔、浅色框架、蓝绿窗、凹阳台、底部相连基座；可作此类宿舍的体量材质参考。",
+        "2014年学院官网文章文字回忆称北校区『致勤双楼』为两座十八层宿舍（女寝）；与画面双塔约18层相符，但2020文章同时提致勤北/东/西铁三角，单图不能排他对应。"
+      ],
+      "what_it_cannot_prove": [
+        "不能确证画面双塔就是『致勤北』综合楼或就是致勤双楼；可能为致勤东/西/北1/2中的一对，具体对应需其他角度/地图。",
+        "不能据此给南校区22/23号楼、清乐园、致和园配图；不能证明背立面/单塔平面/床位数。"
+      ],
+      "identification_confidence": "中（宿舍段落与双塔外观吻合；具体楼名低置信待核）",
+      "limitations": "树冠遮挡底部与右侧；低仰角使层数计数误差；无逐图图注。",
+      "format": "JPEG",
+      "width": 1080,
+      "height": 724,
+      "bytes": 214998,
+      "sha256": "15b4829f0ba1429e74fd79cdc63a8fec03c429186170514ccc3accb94521b3b2"
+    },
+    {
+      "id": "HZ-IMG-012",
+      "file": "hz_img_012.jpg",
+      "local_path": "research/imagery/hz_img_012.jpg",
+      "title": "带两层长基座的浅粉米色宿舍楼（官微『住宿三角区』段落配图，具体楼名未注）",
+      "source_type": "official_wechat_photo",
+      "publisher": "浙江树人大学官方微信公众号（现浙江树人学院）",
+      "article_title": "前浪 + 后浪 = 拱宸桥校区",
+      "article_url": "https://mp.weixin.qq.com/s/62O4AsKJkRWxEZtYw_8uzw",
+      "page_img_url_640": "https://mmbiz.qpic.cn/mmbiz_jpg/0YPcnTVUjyFuB6D7ia9XI6s6LdotQZACvsJSg1k0wKDq3JCAoARoZs68kMjtrtUanibcGOCyibuszrWPmPlQbBryg/640?wx_fmt=jpeg",
+      "original_image_url": "https://mmbiz.qpic.cn/mmbiz_jpg/0YPcnTVUjyFuB6D7ia9XI6s6LdotQZACvsJSg1k0wKDq3JCAoARoZs68kMjtrtUanibcGOCyibuszrWPmPlQbBryg/0?wx_fmt=jpeg",
+      "pub_date": "2020-08-12 00:00",
+      "pub_date_note": "文章发布时间；单图日期未注。",
+      "access_date": "2026-12-24",
+      "campus_scope": "杭州拱宸桥校区学生住宿区（同段提及致勤北/东/西、南校区22/23号楼、清乐园、致和园等）；本图对应哪一处无法确定。",
+      "visible_subjects": [
+        "过街视角：浅粉米/鲑鱼色与乳白色相间的多层宿舍楼上部，约6–7层（目测，不含前面基座），立面转角有罗盘式弧度小塔/楼梯间与屋顶小机房、水箱；竖向粉米色墙带+白色水平板带，规则矩形窗与内凹阳台，阳台挂衣物、外墙装空调。",
+        "前面接一条延长的两层乳白/浅黄色低基座（沿街展开、L形转角），上层有连续深色框带形窗，底层为白色柱列/架空或廊下空间；侧方入口处深色玻璃门。",
+        "暖调逆光/过曝天空，前景大街、斑马线、红绿灯、行人学生、围挡；左后为搭绿网的在建高楼，地面有施工围挡/绿化新栽树。"
+      ],
+      "what_it_can_prove": [
+        "仅证明校方住宿段落中另有一类较低层、带长条两层基座/架空廊与粉米色外墙的宿舍或公寓楼外观（可能为新建/改造期）；可作建筑语汇补充。",
+        "提示校方文章配图风格多样且未逐栋注名，不可用一个笼统名字覆盖所有照片。"
+      ],
+      "what_it_cannot_prove": [
+        "不能确定是致勤北（综合楼）、致勤东/西、南校区22/23号楼，还是清乐园/致和园；画面有施工/围挡可能较早或改造中，不能当稳定现状。",
+        "不能证明所有宿舍长这样；不能证明该楼仍在用或目前外立面相同。"
+      ],
+      "identification_confidence": "低（仅可确认为校方文章住宿段落配图；具体名称不明）",
+      "limitations": "明显过曝/偏色，临街透视压缩；含施工设施与临时围挡。",
+      "format": "JPEG",
+      "width": 1080,
+      "height": 720,
+      "bytes": 123867,
+      "sha256": "599fe43322ba7a920db74ccb419c59f4a1e06e411997f41359ba97f9d7d78956"
+    },
+    {
+      "id": "HZ-IMG-013",
+      "file": "hz_img_013.jpg",
+      "local_path": "research/imagery/hz_img_013.jpg",
+      "title": "北校区共享空间/食源与瑞幸咖啡沿街店面（官微《前浪 + 后浪》配图）",
+      "source_type": "official_wechat_photo",
+      "publisher": "浙江树人大学官方微信公众号（现浙江树人学院）",
+      "article_title": "前浪 + 后浪 = 拱宸桥校区",
+      "article_url": "https://mp.weixin.qq.com/s/62O4AsKJkRWxEZtYw_8uzw",
+      "page_img_url_640": "https://mmbiz.qpic.cn/mmbiz_jpg/0YPcnTVUjyFuB6D7ia9XI6s6LdotQZACve7VMqX7fmB6H5GWn1IldHjR0N0hE9chtlCWqzT8ZAEbv8IIJ0ZXictw/640?wx_fmt=jpeg",
+      "original_image_url": "https://mmbiz.qpic.cn/mmbiz_jpg/0YPcnTVUjyFuB6D7ia9XI6s6LdotQZACve7VMqX7fmB6H5GWn1IldHjR0N0hE9chtlCWqzT8ZAEbv8IIJ0ZXictw/0?wx_fmt=jpeg",
+      "pub_date": "2020-08-12 00:00",
+      "pub_date_note": "文章发布时间；单图日期未注。",
+      "access_date": "2026-12-24",
+      "campus_scope": "杭州拱宸桥校区北校区共享空间。",
+      "visible_subjects": [
+        "单层高沿街店面/底层门面局部：深灰近黑金属框架与通高玻璃门窗，通长黑底浅字招牌；左侧标志及『食源 SHIYUAN 共享空间』，右侧『luckin coffee 瑞幸咖啡』（部分字母被树干遮）。",
+        "玻璃内可见暖黄吊灯、黑色天花管线、桌椅/吧台剪影及若干蓝色道旗；门前木色条铺地、成排白盆绿植；右下抬高的圆形/弧形坐凳花池（木条饰面）种粉白花，一棵树干下部刷白的乔木。",
+        "门面之上仅露出白色墙体下缘，无法见整体楼层。"
+      ],
+      "what_it_can_prove": [
+        "北校区共享空间（食源/瑞幸）沿街底层的实际店面外观：深色金属+玻璃幕墙式店面、黑底招牌、木平台与花池；可作小型公共服务节点的近景参考。",
+        "文章正文在『北校区共享空间…瑞幸咖啡』前后配此图，归属明确。"
+      ],
+      "what_it_cannot_prove": [
+        "仅局部底商立面，不证明所在整栋楼的层数、整体立面或屋顶；品牌/招牌可能已更换，2020状态。",
+        "不是独立的大型体育馆/食堂主体。"
+      ],
+      "identification_confidence": "高（正文点名共享空间/瑞幸，图面文字佐证）",
+      "limitations": "窄幅裁切1080×408；品牌状态需现况复核。",
+      "format": "JPEG",
+      "width": 1080,
+      "height": 408,
+      "bytes": 88810,
+      "sha256": "c61d6efd00a166b5f6f114fb75818ae5e9f3a21ed065b496b1c0220332b2b5c0"
+    },
+    {
+      "id": "HZ-IMG-014",
+      "file": "hz_img_014.jpg",
+      "local_path": "research/imagery/hz_img_014.jpg",
+      "title": "交叉科学研究院大楼启用仪式配图：落成后正面实景（2021）",
+      "source_type": "official_news_photo",
+      "publisher": "浙江树人学院（old.zjsru.edu.cn 新闻网）",
+      "article_title": "我校举行交叉科学研究院成立一周年暨大楼启用仪式",
+      "article_url": "https://old.zjsru.edu.cn/info/1042/9005.htm",
+      "original_image_url": "https://old.zjsru.edu.cn/__local/0/77/19/8218F081BB54B01ECC601BEDCDB_076BEF63_1CEB74.jpg?e=.jpg",
+      "pub_date": "2021-06-04",
+      "pub_date_note": "作者魏青；正文称6月1日大楼正式启用。图片为活动日实拍。",
+      "access_date": "2026-12-24",
+      "campus_scope": "杭州拱宸桥校区北校区交叉科学研究院大楼（官方位置图称9号楼（交叉科学研究院））。",
+      "visible_subjects": [
+        "一座独立、横向展开的现代矩形大楼，宽面正对镜头；左右对称浅灰石材端墙像两块厚实『书挡』；中间为大面积蓝灰/宝蓝反射玻璃幕墙。",
+        "官方文字：大楼共6层，总建筑面积6000多平方米；集教学、科研、社会服务于一体，含色谱质谱、仪器分析教学、分子生物学等实验室。照片幕墙自地面到顶连续约6层高，玻璃细网格以深色竖梃为主，层间横框细；部分上悬窗开启，玻璃反射周围建筑与天空。",
+        "两端灰石墙带不规则折线分缝（浅灰块板纹理）；屋顶平直，边缘有细浅灰金属压顶/百叶状线条。",
+        "正面底部中央有简洁玻璃门厅/雨棚，水平挑檐，下方凹入入口；前场大面浅灰石铺装，以中轴向入口；两侧新植小乔木（橙色支撑架）、花池与低矮标识石。",
+        "日间晴，蓝天白云；照片色彩饱和、略HDR。"
+      ],
+      "what_it_can_prove": [
+        "最可靠的交叉科学研究院建成后外观正面实拍：体量（6层宽板楼）、材质（蓝反射玻璃幕墙+浅灰石实端墙）、平顶、中央入口与铺装前场。",
+        "与文字『蓝盈通透的玻璃楼体』『共6层、总建筑面积6000多平方米』互证；与HZ-IMG-016（2022官网另一角度）及HZ-IMG-001航拍左下玻璃楼互证。",
+        "可证明2021启用时已建成，不能把2020年HZ-IM-017渲染图当最终实景。"
+      ],
+      "what_it_cannot_prove": [
+        "不能证明背面、侧后立面或室内平面；不能量长宽高精确值（6000㎡总量官方文字，不自照片量）。",
+        "HDR后期色偏鲜亮，实际玻璃随天空反射可深绿/蓝灰。"
+      ],
+      "identification_confidence": "A（官方新闻明示活动与大楼，照片主体单一明确）",
+      "limitations": "正面广角略仰；左前低矮标识不完整；强HDR。",
+      "format": "JPEG",
+      "width": 2641,
+      "height": 1532,
+      "bytes": 1895284,
+      "sha256": "d32605d9b64f660203b4cd54ffe6df9bd58671fe3923f154787406d29779ab72"
+    },
+    {
+      "id": "HZ-IMG-015",
+      "file": "hz_img_015.jpg",
+      "local_path": "research/imagery/hz_img_015.jpg",
+      "title": "交叉科学研究院入口石质名称牌实景（2021启用活动配图）",
+      "source_type": "official_news_photo",
+      "publisher": "浙江树人学院（old.zjsru.edu.cn 新闻网）",
+      "article_title": "我校举行交叉科学研究院成立一周年暨大楼启用仪式",
+      "article_url": "https://old.zjsru.edu.cn/info/1042/9005.htm",
+      "original_image_url": "https://old.zjsru.edu.cn/__local/5/83/9C/4E9D16CC37CE067DB8D69A16742_C7101E12_617182.jpg?e=.jpg",
+      "pub_date": "2021-06-04",
+      "pub_date_note": "作者魏青；单图未另注摄影者，为启用仪式现场。",
+      "access_date": "2026-12-24",
+      "campus_scope": "杭州拱宸桥校区交叉科学研究院大楼前广场。",
+      "visible_subjects": [
+        "近景浅灰白花岗岩条形落成标识石，阴刻/贴装校徽与黑绿色文字：圆形浙江树人学院校徽（1984）、中文『交叉科学研究院』、英文『Interdisciplinary Research Academy』；前有亮绿叶与红掌，后有三位拍手人士。",
+        "背景可见深色玻璃幕墙下方竖向分格、灰色石材墙和树影反射，可见建筑底层局部细节。"
+      ],
+      "what_it_can_prove": [
+        "明确证明这组照片所指大楼的官方名称与实景身份，及前场石质标识形式；可帮助在航拍/街景中辨识该楼。",
+        "背景的深框玻璃底部与灰石端墙进一步印证材质。",
+        "仅作名称与局部环境证据，不作体量/立面全貌依据。"
+      ],
+      "identification_confidence": "A",
+      "limitations": "人物占画面多；标识石可能仅活动时/前场陈设，不宜推定为永久固定物。",
+      "format": "JPEG",
+      "width": 6112,
+      "height": 3032,
+      "bytes": 6386050,
+      "sha256": "cb89541cbe9629ff432af968ebe003920ab455feb0db9d99a0bbcd00d3c46054",
+      "what_it_cannot_prove": [
+        "人物、花艺、标识前布置为临时活动物；不能证明建筑全貌、背立面或内部。"
+      ]
+    },
+    {
+      "id": "HZ-IMG-016",
+      "file": "hz_img_016.jpg",
+      "local_path": "research/imagery/hz_img_016.jpg",
+      "title": "交叉科学研究院（官网校园风光页斜前方高处实景，2022发布）",
+      "source_type": "official_photo",
+      "publisher": "浙江树人学院（官网校园风光栏目）",
+      "article_title": "交叉科学研究院",
+      "article_url": "https://www.zjsru.edu.cn/info/1100/7132.htm",
+      "original_image_url": "https://www.zjsru.edu.cn/__local/B/DF/48/8D8BB1E068A60E39972A7482FB0_A772EBD4_6EC97C.jpg",
+      "pub_date": "2022-09-02",
+      "pub_date_note": "官网发布日期，不等于拍摄日期；单图无作者/拍摄日。",
+      "access_date": "2026-12-24",
+      "campus_scope": "杭州拱宸桥校区北校区交叉科学研究院（官方示意图9号楼）；官网校园风光中夹在两篇明确杭州校区条目之间，且与2021启用实拍吻合，判为杭州。",
+      "visible_subjects": [
+        "斜前方较高视点：整栋宽板式玻璃楼横向铺展，正面与一端浅灰实墙均可见；横长矩形、平屋顶，约6层楼高。",
+        "玻璃幕墙蓝灰反射天空云影与校园绿树，规则细密竖梃；不同玻璃/遮阳板深浅错落，部分窗扇外开；一、二层玻璃更通透，可见内部楼板/遮阳帘色。",
+        "左右端灰色石材板墙带折线分缝；左侧端墙大面积，右侧较窄可见石材端墙+玻璃侧边；底层偏左/中部有简洁平顶雨棚入口与玻璃门。",
+        "前景宽阔浅灰石铺装广场，弧形路缘、绿色草地、树木成荫、零散橙色/灰色长椅花池；右后见白色红饰带宿舍/住宅楼及远高层。",
+        "明亮晴天，玻璃高反射、色调较真实。"
+      ],
+      "what_it_can_prove": [
+        "官方逐图命名『交叉科学研究院』的实景斜前方视角，补充正面照HZ-IMG-014看不到的端墙/长立面/前广场关系。",
+        "与2021实拍一致：同是蓝反射玻璃+浅灰石端墙+平顶宽体；可作建模主要参考，比2020渲染图更接近建成分格。"
+      ],
+      "what_it_cannot_prove": [
+        "仍然只看见正面及局部侧面，不证明背立面；因玻璃反射与室内窗帘，不能准确数各层窗/内部功能。",
+        "不能由渲染图细节反推实楼，两图有差异以实拍为准；不能证明拍摄日就是2022发布日。"
+      ],
+      "identification_confidence": "A（官网逐楼标题+与2021实拍互证）",
+      "limitations": "反光玻璃无法看透内部；边缘有树遮挡底层左段；色彩后期略饱和。",
+      "format": "JPEG",
+      "width": 7050,
+      "height": 4406,
+      "bytes": 7260540,
+      "sha256": "54d0cb326a8dfb3098dfc4d370b47c9cf9f6b4f7738110b553aa30be8d8891ed"
+    },
+    {
+      "id": "HZ-IMG-017",
+      "file": "hz_img_017.jpg",
+      "local_path": "research/imagery/hz_img_017.jpg",
+      "title": "交叉科学研究院大楼规划效果图（官微2020改造报道配图，非实景照片）",
+      "source_type": "official_wechat_architectural_rendering",
+      "publisher": "浙江树人大学官方微信公众号（现浙江树人学院）",
+      "article_title": "前浪 + 后浪 = 拱宸桥校区",
+      "article_url": "https://mp.weixin.qq.com/s/62O4AsKJkRWxEZtYw_8uzw",
+      "page_img_url_640": "https://mmbiz.qpic.cn/mmbiz_jpg/0YPcnTVUjyFuB6D7ia9XI6s6LdotQZACvv5aydzq8giabIylSspc9aqytVRbibQhTPJ7Xx3zibrNiazeCN7r61l2xzw/640?wx_fmt=jpeg",
+      "original_image_url": "https://mmbiz.qpic.cn/mmbiz_jpg/0YPcnTVUjyFuB6D7ia9XI6s6LdotQZACvv5aydzq8giabIylSspc9aqytVRbibQhTPJ7Xx3zibrNiazeCN7r61l2xzw/0?wx_fmt=jpeg",
+      "pub_date": "2020-08-12 00:00",
+      "pub_date_note": "文章发布时间；配图紧接『原来的9号楼正在改造，取而代之的是交叉科学研究院』，属方案意向渲染。",
+      "access_date": "2026-12-24",
+      "campus_scope": "杭州拱宸桥校区北校区交叉科学研究院（原9号楼改造项目设计示意）。",
+      "visible_subjects": [
+        "电脑建筑效果图：长宽板楼满铺蓝色镜面玻璃幕墙，竖向金属分格极细而整齐，屋顶有浅灰水平百叶/压顶收边；两端浅灰石材实墙，右端稍低/内收。",
+        "正面底部偏右（或以画面为准中偏右）有极简深色玻璃门斗+薄水平雨棚，比例很小；其余底层同样是均匀玻璃。",
+        "环境为3D配景：前景花坛/海桐球、红枫、白色/粉黄花；背景成排简化住宅塔楼；玻璃上有明显圆形镜头光斑，人物为无细节比例剪影。",
+        "整图均匀光照、材质/反射/树木过于洁净规则，与HZ-IMG-014/016实拍照的细部差异明显（真实幕墙板色错落、两端墙更深、入口细节/反射不同）。"
+      ],
+      "what_it_can_prove": [
+        "只能证明2020年校方公众号在宣布交叉科学研究院项目时采用了这一蓝玻璃+灰端墙的长条方案效果图，可作设计概念/大众传播语境。",
+        "可说明方案基本体量方向（长板式玻璃盒）后来实际建成有延续性。"
+      ],
+      "identification_confidence": "高（其性质为效果图）；建成对应仅概念级",
+      "limitations": "非摄影图，请下游模型/展示如引用必须显式标注『方案效果图，非实景』，最好仅用实拍。",
+      "format": "JPEG",
+      "width": 2322,
+      "height": 1722,
+      "bytes": 547445,
+      "sha256": "a80257e34a6dbeb63a46faafbbfe34c844a5e585ab735960b6cb1a05c313a292",
+      "what_it_cannot_prove": [
+        "绝不是建成实景：不能把其中均匀幕墙样式、精确层数、入口位置、屋顶百叶、周边配景当2021后现状。",
+        "不能用它替代HZ-IMG-014/016及航拍的真实外观；也不能证明原9号楼改造前的照片是什么样。"
+      ]
+    },
+    {
+      "id": "HZ-IMG-018",
+      "file": "hz_img_018.jpg",
+      "local_path": "research/imagery/hz_img_018.jpg",
+      "title": "拱宸桥校区树人礼堂主会场内景（官网2024官方新闻照）",
+      "source_type": "official_news_photo_interior",
+      "publisher": "浙江树人学院（官网）",
+      "article_title": "弘扬树人精神 高质量做好审核评估工作——我校召开二十届三中全会精神学习暨审核评估动员大会",
+      "article_url": "https://www.zjsru.edu.cn/info/1142/32878.htm",
+      "original_image_url": "https://www.zjsru.edu.cn/__local/5/7B/33/4B920B0AE7636B153E21673B887_DE7B9964_60A13.jpg",
+      "pub_date": "2024-12-11",
+      "pub_date_note": "摄影署名：刘俊、叶怡铭、许建芬；正文首图说明▲拱宸桥校区树人礼堂主会场。",
+      "access_date": "2026-12-24",
+      "campus_scope": "杭州拱宸桥校区树人礼堂（室内主会场）。",
+      "visible_subjects": [
+        "从观众厅后部向前看舞台：室内大厅较宽，满座；池座多排红色软包吸音椅（椅背弧圆、红色织物），深红地面。",
+        "前墙/舞台框为暖红橙木饰面/木质吸声板，台口两侧墙为竖向暖橙木条；台前有亮红/深红台唇及台阶，台上有深灰蓝帘幕/背景与中央LED屏、红底白字会标横幅。",
+        "观众厅上部两侧墙面是乳白/浅米色大块吸音板与横向深木色线条交替，局部弧折形成造型；两侧墙有黑色音箱/显示屏。",
+        "白色平顶天花分布大量嵌入式筒灯/筒射灯，中央有舞台灯光吊杆/桁架在画面外或上方；整体为会议/演出两用专业厅堂。"
+      ],
+      "what_it_can_prove": [
+        "官方2024-12-11逐图说明为『拱宸桥校区树人礼堂主会场』，证明该校园确有树人礼堂、为多层池座室内会堂，内部配色红椅/暖木/乳白吸音墙；可支持室内功能与场景设计。",
+        "2024年使用时状态；会标横幅/LED内容为临时活动物。"
+      ],
+      "what_it_cannot_prove": [
+        "完全没有外立面、屋顶、入口、窗、建筑外部高度/层数证据！绝不能用本图臆造外立面。",
+        "不能从照片人数推算座位容量；未提供舞台机械/后场/其他厅/外门。室内拍照或与早期不同，不要套用其他校区礼堂。"
+      ],
+      "identification_confidence": "A（官方图注逐栋点名，但仅室内）",
+      "limitations": "观众背影占下半，遮挡座椅底部/通道；照明与屏幕红光影响颜色。",
+      "format": "JPEG",
+      "width": 2048,
+      "height": 1186,
+      "bytes": 395795,
+      "sha256": "db6aee7582a52385c698d5b4924e246493c54579cff9b23fc7627e0a7127be01"
+    },
+    {
+      "id": "HZ-IMG-019",
+      "file": "hz_img_019.jpg",
+      "local_path": "research/imagery/hz_img_019.jpg",
+      "title": "后勤处2024校庆前外立面/玻璃顶清洗拼图（各分图未逐栋标注）",
+      "source_type": "official_logistics_photo_collage",
+      "publisher": "浙江树人学院后勤保障处",
+      "article_title": "【物业会务中心】全力以赴，迎接校庆——物业会务中心积极整治校园环境",
+      "article_url": "http://sdhq.zjsru.edu.cn/info/1068/16648.htm",
+      "original_image_url": "http://sdhq.zjsru.edu.cn/__local/F/26/F3/8465CF3F05F49E21C8E2785CF71_B4D9E84D_66013.jpg",
+      "pub_date": "2024-10-09",
+      "pub_date_note": "作者叶涛涛；正文称国庆假期9月30日至10月7日对外立面深度清洗，作业含图书馆裙楼、教学主楼两侧、体育馆及田径场等。",
+      "access_date": "2026-12-24",
+      "campus_scope": "杭州拱宸桥校区建筑外立面保洁，但本拼图没有给每一小图逐一配楼名，不能逐格归属。",
+      "visible_subjects": [
+        "一张4–5幅高空作业照片的合成拼图：左上仰视一座浅灰/米灰细条砖高楼角塔，窄竖向深框玻璃楼梯带，邻接浅色条砖墙、矩形窗与蓝窗帘、空调外机；远处露蓝玻璃高楼。",
+        "右上粉棕/豆沙红花岗岩或条纹面砖墙，墙中有粉石矩形框架/格栅装饰窗与出挑小窗，旁边是大面银框玻璃幕墙与弧形顶缘；工人高空清洗。",
+        "左下斜仰拍米灰/浅赭分格大板斜墙或弧形墙面，工人垂绳作业，右缘黑色金属檐底。",
+        "右下浅灰石纹挂板墙、白色钢结构+半透明膜/玻璃采光雨棚底部，地面/墙面清洗；左下角另拼有蓝色底图小图等。",
+        "正文提到清洗范围；拼图个体归属未知。"
+      ],
+      "what_it_can_prove": [
+        "只能作为2024年校方后勤对校园若干建筑外立面做深度保洁的图文记录，显示校园确有浅条砖塔楼、粉棕石材墙面、灰石板与玻璃采光顶等材质类型，色调可辅助。",
+        "正文明确列出清洗对象包括『拱宸桥校区图书馆裙楼、教学主楼两侧、体育馆及田径场等重要区域』；因此可文字证明这些建筑有清洗维护，不能由此给每个面板配楼名。"
+      ],
+      "what_it_cannot_prove": [
+        "绝不可把左上当图书馆、右上当体育馆等；拼图没有逐格图注，仅可确定是这次整治相关照片。",
+        "不证明完整立面、层数/形体归属或常规未清洗状态（工人、水渍/清洗痕迹为临时）。"
+      ],
+      "identification_confidence": "低（归属各楼）；高（确为后勤处该项目配图）",
+      "limitations": "拼图混合、未逐格图注；请不要用于单栋材质锁定，仅作备查。",
+      "format": "JPEG",
+      "width": 1572,
+      "height": 1179,
+      "bytes": 417811,
+      "sha256": "9bc1ec96543a0505fc9137ee9b83cae37c7707065dd2cfafd9ba94611666c4c1"
+    }
+  ],
+  "not_retained": [
+    {
+      "source": "官微《前浪 + 后浪 = 拱宸桥校区》其它配图",
+      "examples": "wx_05玻璃中庭人像、wx_07步行学生、wx_12~14食品/合影、wx_17~18室内机房/会议室、wx_19运动场人物活动、wx_20~21舞台演出、wx_26~28食堂内景、wx_32树木后疑似待改造旧混凝土楼、wx_34底部校名横幅插画",
+      "reason": "非建筑外观主体/纯室内/纯人物活动，或性质与现况过低置信；未复制到最终影像集。"
+    },
+    {
+      "source": "官微《明月...》/《今夜，树人礼堂的光亮了10800秒》等历史微信文章",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAwMzQwMzUwNg==&mid=2651415498&idx=1&sn=37bc7149ed72735d76926ceff4249c05",
+      "reason": "2018话剧《活着》报道，配图是舞台/剧组照片，并非礼堂外立面，标题中的『光亮』不应当作外观灯光证据；未保留。"
+    },
+    {
+      "source": "《两校区游园指南，请查收》（官微，搜索索引称2022-09-07）",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAwMzQwMzUwNg==&mid=2651492644&idx=1&sn=c876782454865fd4aa6e8f77856f798f",
+      "reason": "直读遇到微信环境验证/浏览器验证码，未能取得可核验的全文/图片，未保存任何该文图片；只把搜索摘要作为线索性文字，详见observations。"
+    },
+    {
+      "source": "《新生入学指南|乐学成长篇》（2025-09-02检索摘要）及2025级新生入学攻略",
+      "reason": "直读环境验证未取得正文图片；无可用下载影像，不作为照片证据。"
+    },
+    {
+      "source": "医学院实训综合楼开工报道（2025-11-28）所附5张图",
+      "url": "http://slmc.zjsru.edu.cn/info/1031/7150.htm",
+      "reason": "已下载目视：均为开工仪式/奠基现场与参会人群，无建筑方案效果图、无已建成立面；仅作为『项目刚开工、不能当已建成外观』的文字证据。"
+    },
+    {
+      "source": "后勤处2022《对“隐秘的角落”进行深度保洁》两张拼图及正文",
+      "url": "https://sdhq.zjsru.edu.cn/info/1065/3093.htm",
+      "reason": "已目视：为水池/玻璃雨棚/大厅保洁拼图，未逐图注明具体楼，无法将某张面板可靠配给行政楼/图信楼/礼堂；未保留原图，只在observations引用其官方文字。"
+    },
+    {
+      "source": "老站“校园风光/原创图片”旧图库",
+      "url": "http://old.zjsru.edu.cn/sdgk/xyfg.htm",
+      "reason": "混有杨汛桥新校区风光及年代久远低清图，且许多不逐图标校区；整组未纳入最终交付，避免跨校区污染。"
+    }
+  ],
+  "additional_text_sources": [
+    {
+      "id": "TXT-01",
+      "publisher": "浙江树人学院后勤保障处",
+      "title": "物业会务中心对“隐秘的角落”进行深度保洁",
+      "url": "https://sdhq.zjsru.edu.cn/info/1065/3093.htm",
+      "pub_date": "2022-03-18",
+      "use": "官方文字称对行政楼、图信楼和树人礼堂等建筑入口位置的玻璃雨棚进行高空清洁；对北校区9号楼公共区域内外玻璃墙清洁；对图信大楼西面花园、树人礼堂正门口室外铺地机械刷洗。支持这些入口有玻璃雨棚/维护，不等于逐栋立面照片。"
+    },
+    {
+      "id": "TXT-02",
+      "publisher": "浙江树人学院后勤保障处",
+      "title": "【物业会务中心】全力以赴，迎接校庆——物业会务中心积极整治校园环境",
+      "url": "http://sdhq.zjsru.edu.cn/info/1068/16648.htm",
+      "pub_date": "2024-10-09",
+      "use": "正文列出清洗重点覆盖拱宸桥校区图书馆裙楼、教学主楼两侧、体育馆及田径场；同日拼图见HZ-IMG-019。"
+    },
+    {
+      "id": "TXT-03",
+      "publisher": "浙江树人学院树兰国际医学院",
+      "title": "我校“一校一策”标志性工程|拱宸桥校区医学院实训综合楼工程正式开工",
+      "url": "http://slmc.zjsru.edu.cn/info/1031/7150.htm",
+      "pub_date": "2025-11-28",
+      "use": "2025-11-27在北校区举行开工仪式。所附照片仅活动，无建筑外观；截至访问日不能把医学院实训综合楼当已建成，也无官方外观图落盘。"
+    },
+    {
+      "id": "TXT-04",
+      "publisher": "浙江树人学院人文与外国语学院",
+      "title": "【70期】〖校庆专题〗悠悠三十载 新颜换旧貌",
+      "url": "https://rwxy.zjsru.edu.cn/info/1085/1789.htm",
+      "pub_date": "2014-06-30",
+      "use": "官方文字回忆北校区『致勤双楼』为两座十八层宿舍、女寝。无可用配图；与2020官微高层双塔照可能相关，但不能据此排他定名。"
+    },
+    {
+      "id": "TXT-05",
+      "publisher": "浙江树人大学官方微信公众号（仅搜索索引摘要，原文被环境验证拦截）",
+      "title": "两校区游园指南，请查收",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAwMzQwMzUwNg==&mid=2651492644&idx=1&sn=c876782454865fd4aa6e8f77856f798f",
+      "retrieved_context": "搜索摘要标注2022-09-07；可见『拱宸桥校区 图信中心 位于南校区的中心…标志性建筑…十一层的建筑』『树人广场 图信中心门前那块广场…通往教学楼的必经路』『图信中心六楼…树兰国际医学院…在它的对面…树人礼堂』等片段。",
+      "use": "仅作线索性文字（未取得全文/图片），不单独定立面；十一层亦由2020官微全文坐实。"
+    },
+    {
+      "id": "TXT-06",
+      "publisher": "浙江树人大学官方微信公众号（已取全文）",
+      "title": "前浪 + 后浪 = 拱宸桥校区",
+      "url": "https://mp.weixin.qq.com/s/62O4AsKJkRWxEZtYw_8uzw",
+      "pub_date": "2020-08-12 00:00",
+      "use": "正文图信中心十一层、树人广场在其门前；教学主楼A1 A2 A3 A4 B1 B2；生环实验楼（第一/第三/第二），北校区26号楼及图信中心六楼医学院；树人礼堂人气打卡点；住宿致勤北（综合楼）/致勤东/致勤西铁三角+南校区22/23号+清乐园/致和园；北校区共享空间；交叉科学研究院六层由2021新闻补充。全文HTML与逐图顺序仅本机工作缓存，最终以本manifest/observations为准。"
+    }
+  ],
+  "warnings": [
+    "HZ-IMG-001官网航拍标题只写『拱宸桥校区』，无逐栋图注/日期；本manifest对体育馆、交叉院等配名是照片比对+官方图邻接关系判定，须保留为高可信推定而非逐图点名。",
+    "HZ-IMG-005/007/009等为2020或更早官微照片，色调/临时横幅/招牌可变，不等同2026现场现状。",
+    "2025医学院实训综合楼是开工项目（2025-11-27开工），无已建成外观证据；不得用旧校舍/其他校区代替。",
+    "任何图都不能证明背立面。主楼A1–A4/B1–B2逐栋立面、树人礼堂外立面、行政楼整体立面均无足够逐栋照片。",
+    "部分官微图拍摄日期早于发布日；所有日期仅作来源发布日/页面标注，访问日统一2026-12-24。"
+  ],
+  "collaborator_derived_zooms": [
+    {
+      "file": "hz_position_map_north_zoom.png",
+      "bytes": 374894,
+      "sha256": "2d22de557ed1cf0e72494a9abf442affb188536938cb16ff40012307646a61aa",
+      "relationship": "非Agent C创建；约2026-12-24 21:31:38已出现在research/imagery/，目视为HZ-IMG-002官方位置图的局部放大裁切（北/南）；不是新增独立来源，不计入19个主文件。"
+    },
+    {
+      "file": "hz_position_map_south_zoom.png",
+      "bytes": 730695,
+      "sha256": "502f8ae2042f8c6c7bc04a85b2f408f23bb527e45434fb36dd7f1c6b2adb2640",
+      "relationship": "非Agent C创建；约2026-12-24 21:31:38已出现在research/imagery/，目视为HZ-IMG-002官方位置图的局部放大裁切（北/南）；不是新增独立来源，不计入19个主文件。"
+    }
+  ]
+}
